@@ -1,246 +1,1299 @@
 {
-  "collected_at": "2026-12-10T14:38:49.431343+09:00",
+  "collected_at": "2026-12-11T07:26:39.567183+09:00",
   "posts": [
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61931",
+      "posted_at": "2026-12-11T07:22:05+09:00",
+      "views": 111,
+      "url": "https://t.me/kwusa/61931",
+      "text": "https://www.youtube.com/live/Xttd1ZaNKsE?si=F0gGsxz3K8u07-S_"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83090",
+      "posted_at": "2026-12-11T07:22:00+09:00",
+      "views": 423,
+      "url": "https://t.me/tazastock/83090",
+      "text": "✅\n11일 금요일\n1️⃣\n엔키화이트햇 신규 상장\n- 정보보안 전문업체 엔키화이트햇이 11일 코스닥시장에 신규 상장할 예정\n- 주관사 : 신영증권\n- 시장구분 : 코스닥\n- 확정공모가 : 16,500원\n- 총공모주식수 : 1,700,000주(상장예정주식수 10,598,414주)\n- 액면가 : 100원\n- 기업개요\n공격형(오펜시브) 보안 기술을 기반으로 사이버 위협 대응 솔루션을 개발, 공급하는 정보보안 전문업체. 침투 테스트, 취약점 연구, 공격 표면 관리 등의 핵심 기술을 바탕으로 금융, 공공, 국방 및 주요 기간산업 전반에 실질적"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71460",
+      "posted_at": "2026-12-11T07:20:20+09:00",
+      "views": 701,
+      "url": "https://t.me/insidertracking/71460",
+      "text": "오늘 새벽 새로 취임한 아이젠코트에 대해서 영상으로 풀어봤습니다.\n📺\nhttps://youtu.be/9aSGOOGC9Mw"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25289",
+      "posted_at": "2026-12-11T07:19:23+09:00",
+      "views": 2240,
+      "url": "https://t.me/FastStockNewsUSA/25289",
+      "text": "✅\n[속보] 이스라엘 아이젠코트 연정 신임투표 통과… 네타냐후 실각\nhttps://n.news.naver.com/article/005/0001890642?sid=104"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83089",
+      "posted_at": "2026-12-11T07:10:17+09:00",
+      "views": 1120,
+      "url": "https://t.me/tazastock/83089",
+      "text": "삼성 파운드리 점유율 5.4%로 하락…中 SMIC와 0.3%P 차\nhttps://n.news.naver.com/mnews/article/011/0004691758"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83088",
+      "posted_at": "2026-12-11T07:09:33+09:00",
+      "views": 965,
+      "url": "https://t.me/tazastock/83088",
+      "text": "‘中 스페이스X’ 갤럭시스페이스, IPO 초읽기… 美·中 우주 패권 가속\nhttps://www.g-enews.com/article/World/2026/12/2026121020185249040c8c1c064d_1"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83087",
+      "posted_at": "2026-12-11T07:08:58+09:00",
+      "views": 934,
+      "url": "https://t.me/tazastock/83087",
+      "text": "엔스케일, 앤트로픽용 데이터센터 구축 일시중단…자금조달 애로\nhttps://www.yna.co.kr/view/AKR20261210131600009"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83086",
+      "posted_at": "2026-12-11T07:06:55+09:00",
+      "views": 904,
+      "url": "https://t.me/tazastock/83086",
+      "text": ""
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83085",
+      "posted_at": "2026-12-11T07:04:31+09:00",
+      "views": 875,
+      "url": "https://t.me/tazastock/83085",
+      "text": "*특징 종목: 브로드컴 상승 Vs. 엔비디아, AMD, MS, 알파벳, 아마존 하락\n메모리 반도체: AI 자본지출 지연 우려에 하락 전환\n마이크론(-3.97%)은 브로드컴의 견조한 AI 반도체 매출 전망과 TSMC의 11월 매출 급증에 힘입어 장 초반 5% 넘게 상승했으나 엔스케일의 데이터센터 건설 중단에 따른 투자 지연 우려로 하락 전환. 특히 콜옵션 거래가 더 많아 여타 종목에 비해 견조했으나 장 후반 풋옵션 거래 급증에 따른 수급 영향에 하락이 확대. SK하이닉스 ADR(-6.85%), 샌디스크(-8.54%) 등도 부진. 씨게"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83084",
+      "posted_at": "2026-12-11T07:04:25+09:00",
+      "views": 785,
+      "url": "https://t.me/tazastock/83084",
+      "text": "12/10 미 증시, 연준 풋 기대 약화와 AI 자금조달 불안, 경기 위축 우려에 3% 내외 하락\n미 증시는 소비자물가지수가 추가 금리 인상 우려를 완화하지 못하자 하락 출발. 다만 브로드컴(+1.99%)의 견조한 실적과 AI 매출 전망에 반도체 중심으로 매수세가 유입되며 나스닥은 장 초반 상승 전환. 그러나 엔스케일의 데이터센터 건설 중단으로 AI 자금조달 불안이 확대되자 매물 확대. 특히 AI 자본지출 지연에 따른 경기 둔화 우려에도 연준의 긴축 기조가 지속될 수 있다는 점이 부각되며 국채 금리 하락, 달러 강세가 진행. 여기에"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83082",
+      "posted_at": "2026-12-11T07:03:18+09:00",
+      "views": 905,
+      "url": "https://t.me/tazastock/83082",
+      "text": ""
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71459",
+      "posted_at": "2026-12-11T07:00:04+09:00",
+      "views": 1770,
+      "url": "https://t.me/insidertracking/71459",
+      "text": "이스라엘의 가디 아이젠코트는 “이란 정권이 핵 역량뿐만 아니라 기타 전략적 역량을 확보하는 것도 막을 것입니다”라고 발언."
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83081",
+      "posted_at": "2026-12-11T06:59:14+09:00",
+      "views": 1100,
+      "url": "https://t.me/tazastock/83081",
+      "text": ""
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71458",
+      "posted_at": "2026-12-11T06:58:22+09:00",
+      "views": 1890,
+      "url": "https://t.me/insidertracking/71458",
+      "text": "💡\n💡\n💡\n12월 11일 영국 파이낸셜타임스가 3명의 소식통을 인용한 보도에 따르면, 영국 AI 클라우드 컴퓨팅 기업 엔스케일(Nscale) 이사회가 이번 주 긴급 자금 조달 방안 중 하나로 미국 웨스트버지니아주에 위치한 모나크(Monarch) 데이터센터 단지 매각을 논의할 예정. 다만 현재 매각은 최후의 수단으로 고려 중.\n소식통에 따르면 엔스케일은 브릿지 파이낸싱과 엔비디아와의 신용보증 체계 재구축도 검토 중이며, 양측은 수주간 관련 협의를 진행 중.\n엔스케일은 수요일 해당 데이터센터 단지의 건설 중단과 함께 16억 5,000만"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71457",
+      "posted_at": "2026-12-11T06:57:44+09:00",
+      "views": 1800,
+      "url": "https://t.me/insidertracking/71457",
+      "text": "미국 연방의원들이 오늘 열린 비공개 의회 청문회 이후에도 엔비디아 CEO 젠슨 황과 관련된 국가안보 위험에 대한 우려를 지속하고 있으며, 중국 정보기관과의 연계 의혹 역시 해소되지 않은 상황.\n• 댄 크렌쇼 하원의원: “청문회를 마치고 나면 우려가 줄어들기를 기대했지만, 우려는 전혀 줄어들지 않았습니다.”\n• 젠슨 황의 증언: 크렌쇼 의원은 젠슨 황이 관련 정보를 기억하지 못한다고 답변한 횟수가 상당히 많았다고 지적.\n• 중국 정보기관 연계 의혹: 크렌쇼 의원은 조사 대상 인물이 중국 정보기관의 정보 자산이었는지에 대한 근본적인 의"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71456",
+      "posted_at": "2026-12-11T06:40:10+09:00",
+      "views": 2190,
+      "url": "https://t.me/insidertracking/71456",
+      "text": "12월 09일 미주인 브리핑\n🎧\n출근길에 부담 없이 들으실 수 있도록 오늘 미국 증시의 주요 이슈와 시장 흐름을 팟캐스트로 준비했습니다.\n📌\n자막 안내\n유튜브 영상에서 자막 버튼을 누르시면 자동으로 생성되는 자막과 함께 시청하실 수 있습니다.\n🕖\n시간이 부족하신 분들을 위해 영상 설명란에 오늘의 시황을 요약했으며, 타임스탬프도 같이 넣어드렸습니다.\n📺\nhttps://youtu.be/z1E2BgX92k4"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71455",
+      "posted_at": "2026-12-11T06:18:44+09:00",
+      "views": 2380,
+      "url": "https://t.me/insidertracking/71455",
+      "text": "Costco (COST) 2027 회계연도 1분기 실적 요약\n📍\n실적\n• 매출 758억 달러, YoY +13%, 예상 750.4억 달러 상회\n• 순매출 744억 달러, YoY +13%\n• EPS 5.66달러, YoY +26%, 예상 4.95달러 상회\n• 영업이익 29억 달러, YoY +19%, 예상 28.2억 달러 상회\n• 영업이익률 약 3.8%\n• 순이익 25억 달러, YoY +26%, 예상 22.1억 달러 상회\n• 회원제 수수료 매출 14억 달러, YoY +6%\n• 전체 창고형 매장 수 951개\n지역별 동일점포 매출 성장률\n• "
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71454",
+      "posted_at": "2026-12-11T06:11:08+09:00",
+      "views": 2160,
+      "url": "https://t.me/insidertracking/71454",
+      "text": "로켓랩이 록히드마틴의 차세대 미사일 방어 시스템 실증을 위한 HASTE 발사 임무를 수행할 예정.\n이번 임무는 장거리 위협에 대응하는 차세대 통합 방공·미사일 방어 시스템의 성능을 검증하기 위한 준궤도 비행으로, 2027년 2월 미국 버지니아주에 위치한 로켓랩 제2발사단지에서 발사 예정.\n실제 비행 데이터를 확보해 미국의 차세대 미사일 방어 기술 개발과 실전 배치를 가속화하는 것이 주요 목표."
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71453",
+      "posted_at": "2026-12-11T06:10:22+09:00",
+      "views": 2040,
+      "url": "https://t.me/insidertracking/71453",
+      "text": "💬\n💬\n💬\n💬\n💬\n💬\n금일 실적 발표 & 경제지표는 특이사항 없습니다"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71452",
+      "posted_at": "2026-12-11T06:09:26+09:00",
+      "views": 2040,
+      "url": "https://t.me/insidertracking/71452",
+      "text": "Planet Labs (PL) 2027 회계연도 3분기 실적 요약\n📍\n실적\n• 매출 1.071억 달러, YoY +32%, 예상 1.04억 달러 상회\n• 조정 EPS 0.01달러, 예상 -0.03달러 상회\n• 조정 EBITDA 930만 달러, YoY +66%, 예상 -150만 달러 상회\n• 조정 EBITDA 마진 8.7%\n• 조정 매출총이익률 61%, YoY +100bps\n• 수주잔고 약 7.781억 달러\n• 연간 계약가치(ACV) 중 반복 매출 비중 98%\n• 연간 누적 잉여현금흐름(FCF) -5,080만 달러\n• 현금 7.846억"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71451",
+      "posted_at": "2026-12-11T06:07:37+09:00",
+      "views": 1610,
+      "url": "https://t.me/insidertracking/71451",
+      "text": "시에나(CIEN) Q4 2026 어닝콜 요약\n🟢\n긍정 요인:\n• 강력한 연간 성장. FY26 매출은 65억달러로 36% 증가, 조정 EPS는 6.98달러로 164% 급증. FCF는 6억8,400만달러 기록. 4분기 매출도 18억달러로 33% 증가했으며 직접 클라우드 매출은 68% 성장.\n• 백로그 사상 최대. 수주잔고는 전년 대비 2배 이상 증가한 109억달러로 확대됐으며 출하는 2028년, 고객 계약은 2029년까지 확보. Hyper-Rail은 정식 출시 전 3개 하이퍼스케일러로부터 5억달러 이상 수주.\n• FY27 가이던스 상향"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71450",
+      "posted_at": "2026-12-11T06:06:17+09:00",
+      "views": 1430,
+      "url": "https://t.me/insidertracking/71450",
+      "text": "미국 기업 섹터별 소식 정리 (실적 제외)\n━━━━━━━━━━━━━━\n🤖\nAI · 클라우드 · 소프트웨어 · 양자컴퓨팅\n• 알파벳 (GOOGL) — 딥마인드가 세포 내 단백질 활성화 및 신호 전달 과정을 예측하는 AI 모델 ‘알파폴드 키놈(AlphaFold Kinome)’ 공개. 인간을 포함한 6개 생물종에 대한 1억5,000만 건 이상의 예측 데이터를 비상업적 연구용으로 무료 제공하며, 신약 개발 과정에서 실험해야 할 후보군을 약 3분의 2까지 줄일 수 있을 것으로 기대.\n• 알파벳 (GOOGL) — 실시간 음성 인식 모델 ‘Tr"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71449",
+      "posted_at": "2026-12-11T06:04:29+09:00",
+      "views": 1280,
+      "url": "https://t.me/insidertracking/71449",
+      "text": "52주 신고가 (시총 $1B 이상)\n━━━━━━━━━━━━━━\n📡\n커뮤니케이션 서비스\n· AMC Entertainment Holdings\n· Chunghwa Telecom\n· Liberty Media\n· Madison Square Garden Sports\n· Magnite\n· QuinStreet\n━━━━━━━━━━━━━━\n🏦\n금융\n· Affiliated Managers Group\n· Freedom Holding\n· Porch Group\n━━━━━━━━━━━━━━\n🧬\n헬스케어\n· MBX Biosciences\n· Rhythm Pharm"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71448",
+      "posted_at": "2026-12-11T06:04:22+09:00",
+      "views": 1370,
+      "url": "https://t.me/insidertracking/71448",
+      "text": "🇺🇸\n미국 증시 마감 브리핑\n📅\n2026년 12월 11일 (금요일)\n━━━━━━━━━━━━━━━━━━\n📊\n1. 미국 증시 마감 현황\n•\n🔴\n다우 30: 49,287.05 (-2.85%)\n•\n🔴\nS&P 500: 7,070.27 (-2.59%)\n•\n🔴\n나스닥: 23,428.82 (-2.64%)\n•\n🔴\n러셀 2000: 2,655.86 (-2.89%)\n•\n🟢\nVIX: 26.07 (+25.77%)\n━━━━━━━━━━━━━━━━━━\n💵\n2. 금리 및 주요 자산\n•\n🔴\n미국 10년물 국채금리: 4.9290 (-0.16%)\n•\n🔴\n금: 3,719"
+    },
+    {
+      "channel": "shmstory",
+      "name": "시황맨의 주식이야기",
+      "post_id": "9320",
+      "posted_at": "2026-12-11T06:02:50+09:00",
+      "views": 3760,
+      "url": "https://t.me/shmstory/9320",
+      "text": "12월 11일 시황. 엔스케일 자금난 보도에 하락\n◎ 해외 증시\n엔스케일 자금 조달 문제 불거지며 하락\n11개 업종 모두 하락하며 AI 우려 확산\n증시를 흔든 것은 엔스케일 자금난 문제\n앤트로픽에 공급할 데이터센터 프로젝트 중단\n웨스트버지니아주 건설되던 총 690억달러 규모\n앤트로픽이 6년간 446억달러 임차 계약한 시설\n건설 위한 자금 확보가 어려워 일시 중단한다고\n전력 확보, 외관 건설, 칩과 서버 구매비 등 부족\n엔비디아 신용 보증 통한 자금 조달 논의 중\n자금 조달 완료되면 재개. 내년 1분기 예상\n만약 기한 못 맞추면 앤트"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71447",
+      "posted_at": "2026-12-11T06:02:39+09:00",
+      "views": 1280,
+      "url": "https://t.me/insidertracking/71447",
+      "text": "미국 레딧 관심도는 엔비디아, 앤트로픽에 집중"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71446",
+      "posted_at": "2026-12-11T06:02:20+09:00",
+      "views": 1310,
+      "url": "https://t.me/insidertracking/71446",
+      "text": "코스피 야간선물 -2.6% 하락 마감"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71445",
+      "posted_at": "2026-12-11T06:01:46+09:00",
+      "views": 1430,
+      "url": "https://t.me/insidertracking/71445",
+      "text": "공포 탐욕지수는 FEAR 28에서 EXTREME FEAR 25로 이동"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71444",
+      "posted_at": "2026-12-11T06:01:42+09:00",
+      "views": 1790,
+      "url": "https://t.me/insidertracking/71444",
+      "text": "미장 히트맵 동향\n🟢\n양전 우세 섹터 없음\n🔴\n기술주 전반 약세\n🔴\n반도체 급락\n🔴\n반도체 장비 급락\n🔴\n소프트웨어 급락\n🔴\n사이버보안 급락\n🔴\n컴퓨터 하드웨어 급락\n🔴\n통신장비 음전\n🔴\n커뮤니케이션 대체로 음전\n🔴\n금융 전반 약세\n🔴\n헬스케어 전반 약세\n🔴\n바이오테크 대체로 음전\n🔴\n경기소비재 전반 약세\n🔴\n필수소비재 음전\n🔴\n자동차 대체로 음전\n🔴\n산업재 전반 약세\n🔴\n항공우주·방산 대체로 음전\n🔴\n에너지 대체로 음전\n🔴\n소재 전반 약세\n🔴\n금·구리 관련주 약세\n🔴\n유틸리티 음전\n🔴\n부동산 대체로 음전"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71443",
+      "posted_at": "2026-12-11T06:01:40+09:00",
+      "views": 1770,
+      "url": "https://t.me/insidertracking/71443",
+      "text": "⚡️\n⚡️\n⚡️\n⚡️\n⚡️\n⚡️\n2026년 12월 11일 미장 마감\n📉\nS&P 500 - 7,070.27 -2.59%\n📉\n다우 30 - 49,287.05 -2.85%\n📉\n나스닥 - 23,428.82 -2.64%\n📉\n러셀 2000 - 2,655.86 -2.89%\n📉\n10년물 국채 - 4.9290 -0.16%\n📈\nVIX - 26.07 +25.77%\n📉\n금 - 3,719.40 -2.17%\n📉\n비트코인 USD - 47,443.00 -5.37%\n📉\nWTI유 (1월물) - 81.54 -0.57%"
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71442",
+      "posted_at": "2026-12-11T05:54:24+09:00",
+      "views": 1500,
+      "url": "https://t.me/insidertracking/71442",
+      "text": "이란 혁명수비대(IRGC) 해군이 미국의 세 번째 무인 잠수정을 나포. 이번에 나포한 잠수정은 두 번째 레무스 600(REMUS 600) 기종으로, 수중 항법 및 통신 장비와 함께 이란 측이 ‘가치 있는 작전 데이터’라고 표현한 자료도 확보했다는 보도."
+    },
+    {
+      "channel": "insidertracking",
+      "name": "미국 주식 인사이더",
+      "post_id": "71441",
+      "posted_at": "2026-12-11T05:53:48+09:00",
+      "views": 1490,
+      "url": "https://t.me/insidertracking/71441",
+      "text": "취임 선서중"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83080",
+      "posted_at": "2026-12-11T02:54:04+09:00",
+      "views": 2390,
+      "url": "https://t.me/tazastock/83080",
+      "text": "[美특징주]아마존, 내년 휴대용 AI 기기 판매 가능성…주가는 하락\nhttps://www.edaily.co.kr/news/read?newsId=01187366645677536"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83079",
+      "posted_at": "2026-12-11T02:48:08+09:00",
+      "views": 2390,
+      "url": "https://t.me/tazastock/83079",
+      "text": ""
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83078",
+      "posted_at": "2026-12-11T02:45:33+09:00",
+      "views": 2230,
+      "url": "https://t.me/tazastock/83078",
+      "text": "젠슨 황 세 번째 미 의회 출석⋯하원 정보위 ‘중국 스파이’ 추궁\n젠슨 황 엔비디아(NVDA) 최고경영자(CEO)가 중국 스파이 연루 의혹과 첨단 인공지능(AI) 반도체의 중국 유출 문제를 둘러싸고 미국 의회에 세 번째로 출석한다. 이번 청문회는…\n기사 보기\n👉\nhttps://www.blockmedia.co.kr/archives/1177607?utm_source=telegram&utm_medium=social"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83077",
+      "posted_at": "2026-12-11T02:44:08+09:00",
+      "views": 2170,
+      "url": "https://t.me/tazastock/83077",
+      "text": ""
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83076",
+      "posted_at": "2026-12-11T02:43:41+09:00",
+      "views": 2029,
+      "url": "https://t.me/tazastock/83076",
+      "text": "엔스케일, 앤트로픽용 데이터센터 구축 일시중단…자금조달 애로\nhttps://www.yna.co.kr/view/AKR20261210131600009"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83075",
+      "posted_at": "2026-12-11T02:40:48+09:00",
+      "views": 2120,
+      "url": "https://t.me/tazastock/83075",
+      "text": "트럼프, 셧다운 앞두고 해외 미군 철수 재차 거론…中과 무역 휴전 연장 시사\nhttps://n.news.naver.com/article/277/0005854933"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83074",
+      "posted_at": "2026-12-11T02:40:27+09:00",
+      "views": 2120,
+      "url": "https://t.me/tazastock/83074",
+      "text": "📌\n26.12.10 목요일 경제 방송 종목\nRFHIC\n대한광통신\n한라캐스트\n마녀공장\n아이티센글로벌\n에스투더블유\n제닉스로보틱스\n티엘비\nM 경제 방송에서 10일 오후에 언급된 종목입니다\n매매에 참고 하시라고 올립니다"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120934",
+      "posted_at": "2026-12-11T02:08:38+09:00",
+      "views": 2280,
+      "url": "https://t.me/YeouidoStory2/120934",
+      "text": "美 11월 CPI 0.1% 하락…5개월 만에 상승세 꺾였다\nhttps://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100214&t=NN"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25288",
+      "posted_at": "2026-12-11T01:38:22+09:00",
+      "views": 7080,
+      "url": "https://t.me/FastStockNewsUSA/25288",
+      "text": "🔴\n🇺🇸\n🤖\n엔스케일, 앤스로픽의 대규모 프로젝트 중단…AI 업계에 타격\n엔비디아의 투자를 받은 데이터센터 개발업체 엔스케일(Nscale)이 앤스로픽을 위해 웨스트버지니아에 건설 중이던 450억 달러 규모의 프로젝트 자금 조달이 완료되지 않아 공사를 중단했습니다. 더불어 애니스케일(Anyscale)의 16억 5천만 달러 인수 계획도 포기했습니다.\n이 소식은 클라우드 컴퓨팅 업계에 큰 충격을 주었고, 시장 전반에 파장을 일으켰습니다. 이미 14개월 만에 최고치를 기록한 근원 인플레이션과 더욱 매파적인 연준의 정책으로 압박을 받고 있던"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120933",
+      "posted_at": "2026-12-11T01:12:00+09:00",
+      "views": 2750,
+      "url": "https://t.me/YeouidoStory2/120933",
+      "text": "이래서 짱깨 이길수 있겠나..."
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120932",
+      "posted_at": "2026-12-11T01:11:51+09:00",
+      "views": 2680,
+      "url": "https://t.me/YeouidoStory2/120932",
+      "text": "https://youtube.com/shorts/6Z3qRnFx-zo?si=xVViXRgnW5-BQRzZ"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120931",
+      "posted_at": "2026-12-11T01:11:37+09:00",
+      "views": 2560,
+      "url": "https://t.me/YeouidoStory2/120931",
+      "text": "https://youtube.com/shorts/3BsJxiiekw8?si=GSmpJUIvYGuaJw76"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66534",
+      "posted_at": "2026-12-10T23:59:24+09:00",
+      "views": 3740,
+      "url": "https://t.me/gaoshoukorea/66534",
+      "text": "셧다운? 드루와"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66533",
+      "posted_at": "2026-12-10T23:42:39+09:00",
+      "views": 4310,
+      "url": "https://t.me/gaoshoukorea/66533",
+      "text": ""
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25287",
+      "posted_at": "2026-12-10T23:42:30+09:00",
+      "views": 4720,
+      "url": "https://t.me/FastStockNewsUSA/25287",
+      "text": "파이낸셜 타임스\n: 트럼프, 미국과 중국 간 무역 휴전 연장 발표"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25286",
+      "posted_at": "2026-12-10T23:36:37+09:00",
+      "views": 4620,
+      "url": "https://t.me/FastStockNewsUSA/25286",
+      "text": "트럼프: 나는 새 이스라엘 총리가 훌륭하게 직무를 수행할 것이라고 생각한다\n..."
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25285",
+      "posted_at": "2026-12-10T23:36:30+09:00",
+      "views": 4500,
+      "url": "https://t.me/FastStockNewsUSA/25285",
+      "text": "트럼프, 정부 셧다운에 대해 \"우리는 셧다운을 피할 수 있을 거라고 생각한다\"\n..."
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25284",
+      "posted_at": "2026-12-10T23:35:52+09:00",
+      "views": 5440,
+      "url": "https://t.me/FastStockNewsUSA/25284",
+      "text": "🏠\n기업들이 비트코인 ​​보호를 위해 힘을 합치다\n블랙록\n,\n코인베이스\n,\n피델리티\n,\n갤럭시\n,\n스트래티지\n가\n인공지능\n과\n양자 컴퓨터\n로부터\n비트코인\n을 보호하기 위해 힘을 모았습니다. 이 기업들은 네트워크의 암호화 보안 강화를 위한 자금 지원 및 테스트를 약속했으며, 개발자들은\n2027년 1월 말\n까지 첫 번째 제안을 제출할 예정입니다.\n비트코인\n의 탈중앙화된 특성 때문에 배포 과정은 어려울 것입니다. 전 세계 사용자, 채굴자, 기업들 간의 합의가 필요하며, 잠재적으로\n수백만\n명의 비트코인 ​​보유자가 새로운 보안이 적용된 주"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25283",
+      "posted_at": "2026-12-10T23:35:09+09:00",
+      "views": 3930,
+      "url": "https://t.me/FastStockNewsUSA/25283",
+      "text": "트럼프, 중국과의 무역 휴전 관련 발언: \"연장할 것\""
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61930",
+      "posted_at": "2026-12-10T23:32:11+09:00",
+      "views": 883,
+      "url": "https://t.me/kwusa/61930",
+      "text": "제목 : 타겟, ‘26년 주가 호조 기록했지만 성장 전망 불안 - GS                                                                                *연합인포맥스*\n골드만삭스의 Kate McShane 애널리스트는 타겟(NYS: TGT) 주가가 ‘26년 크게 상승했지만, 실적 성장세에 대한 불안이 커지고 있다고 경고했다.   “소매 섹터의 경쟁이 심화되면서 타겟의 전망은 밝다고 하기 어렵다. 소셜미디어에서의 부정적인 여론 등 소비자 인식은 악화되고 있으며,불리한 기저효과"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21531",
+      "posted_at": "2026-12-10T23:06:57+09:00",
+      "views": 4750,
+      "url": "https://t.me/bornlupin/21531",
+      "text": "아마존, 2027년부터 ‘알렉사 에이전트’용 모바일 기기 대거 출시 계획\n- 블룸버그\n새로운 모바일 하드웨어 생태계 구축:\n아마존(Amazon)은\n가정용 기기에 머물던 알렉사(Alexa) 어시스턴트를 에이전트 형태로 고도화해 외부로 확장\n하고,\n새로운 하드웨어 생태계를 구축하기 위해 2027년 출시를 목표로 다양한 모바일 기기를 개발\n하고 있습니다.\n향후 신제품 대거 출시 예고:\n킨들(Kindle) 전자책 리더기, 에코(Echo) 스피커, 파이어 TV(Fire TV) 기기 등을 보유한 아마존 하드웨어 부문은\n향후 몇 년간 \"엄청나게"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25282",
+      "posted_at": "2026-12-10T22:53:24+09:00",
+      "views": 4480,
+      "url": "https://t.me/FastStockNewsUSA/25282",
+      "text": "[미국 신규 실업수당 청구 건수 소폭 증가, 노동 시장 안정세 유지] 12월 10일 진시데이터에 따르면, 지난주 미국의 신규 실업수당 청구 건수가 소폭 증가해, 11월 비농업 부문 고용이 예상치 못하게 감소했음에도 불구하고 노동 시장은 안정세를 유지하고 있다는 경제 전문가들의 견해를 뒷받침하고 있다. 목요일 발표된 자료에 따르면, 12월 5일로 끝나는 주간의 계절 조정 신규 실업수당 청구 건수는 1만 2천 건 증가한 19만 3천 건으로, 시장 예상치인 19만 1천 건을 상회하며 1969년 이후 최저 수준에 근접했다. 11월 비농업 "
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25281",
+      "posted_at": "2026-12-10T22:52:57+09:00",
+      "views": 4080,
+      "url": "https://t.me/FastStockNewsUSA/25281",
+      "text": "나스닥, 발행사 중심의 토큰화 주식 거래 플랫폼 출시 예정, 2027년 2분기 목표..."
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25280",
+      "posted_at": "2026-12-10T22:44:35+09:00",
+      "views": 4250,
+      "url": "https://t.me/FastStockNewsUSA/25280",
+      "text": "MU\n: AI 구현을 위한 역량: 메모리는 차세대 에너지 효율 혁신의 핵심입니다."
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25279",
+      "posted_at": "2026-12-10T22:44:05+09:00",
+      "views": 4210,
+      "url": "https://t.me/FastStockNewsUSA/25279",
+      "text": "💱\n외환 시장 데이터 요약\n• 미국 달러 지수는 단기적으로 소폭 상승하여 현재 104.9에 거래되고 있습니다.\n#미국\n주식\n#선물은\n단기적으로 소폭 하락했으며,\n#나스닥\n100 선물은 1.1% 하락했습니다. 10년 만기 미국 국채 수익률은 단기적으로 상승하여 현재 4.962%에 거래되고 있습니다."
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39318",
+      "posted_at": "2026-12-10T22:37:19+09:00",
+      "views": 2440,
+      "url": "https://t.me/Yeouido_Lab/39318",
+      "text": "<\n미국 11월 CPI 예상 부합\n>\n- 헤드라인 MoM:\n-0.1%\n(예상 -0.1%, 이전 +0.4%)\n- 근원 MoM :\n+0.2%\n(예상 +0.2%, 이전 +0.3%)\n- 헤드라인 YoY 기준: +3.7%\n- 근원 YoY 기준: +2.9%"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83073",
+      "posted_at": "2026-12-10T22:36:03+09:00",
+      "views": 3240,
+      "url": "https://t.me/tazastock/83073",
+      "text": "미국 11월 소비자물가지수(CPI)가 예상치와 일치했습니다.\n미국의 4대 주요 CPI 지표 모두 월가 전망치와 부합했습니다.\n🔸\n헤드라인 소비자물가지수(CPI) 전년 동기 대비: +3.7% (추정치 +3.7%)\n🔸\n근원 CPI 전년 동기 대비: +2.9% (추정치 +2.9%)\n🔸\n헤드라인 CPI 전월 대비: -0.1% (추정치 -0.1%)\n🔸\n근원 CPI 전월 대비: +0.2% (추정치 +0.2%)\n11월 물가 분석:\n🔸\n에너지: -4.6%\n🔸\n휘발유: -8.6%\n🔸\n식품: +0.5%\n🔸\n주택: +0.4%\n🔸\n자가주택 임대료: +0"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25278",
+      "posted_at": "2026-12-10T22:35:20+09:00",
+      "views": 17500,
+      "url": "https://t.me/FastStockNewsUSA/25278",
+      "text": "미국 11월 소비자물가지수(CPI)가 예상치와 일치했습니다.\n미국의 4대 주요 CPI 지표 모두 월가 전망치와 부합했습니다.\n🔸\n헤드라인 소비자물가지수(CPI) 전년 동기 대비: +3.7% (추정치 +3.7%)\n🔸\n근원 CPI 전년 동기 대비: +2.9% (추정치 +2.9%)\n🔸\n헤드라인 CPI 전월 대비: -0.1% (추정치 -0.1%)\n🔸\n근원 CPI 전월 대비: +0.2% (추정치 +0.2%)\n11월 물가 분석:\n🔸\n에너지: -4.6%\n🔸\n휘발유: -8.6%\n🔸\n식품: +0.5%\n🔸\n주택: +0.4%\n🔸\n자가주택 임대료: +0"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25277",
+      "posted_at": "2026-12-10T22:35:09+09:00",
+      "views": 4540,
+      "url": "https://t.me/FastStockNewsUSA/25277",
+      "text": "미국 신규 실업수당 청구 건수(12월 5일): 19만 3천 건(추정치 19만 4천 건, 이전치 18만 1천 건)\n- 계속 실업수당 청구 건수: 166만 1천 건(추정치 171만 건, 이전치 173만 건, 이전치 추정치 171만 2천 건)"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66532",
+      "posted_at": "2026-12-10T22:33:56+09:00",
+      "views": 3220,
+      "url": "https://t.me/gaoshoukorea/66532",
+      "text": "<\n미국 11월 CPI 예상 부합\n>\n- 헤드라인 MoM:\n-0.1%\n(예상 -0.1%, 이전 +0.4%)\n- 근원 MoM :\n+0.2%\n(예상 +0.2%, 이전 +0.3%)\n- 헤드라인 YoY 기준: +3.7%\n- 근원 YoY 기준: +2.9%"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21530",
+      "posted_at": "2026-12-10T22:32:26+09:00",
+      "views": 8020,
+      "url": "https://t.me/bornlupin/21530",
+      "text": "미국 11월 CPI\nCore CPI MoM: 0.2% (Est. 0.2%, 이전 0.3%)\nCPI MoM: -0.1% (Est. -0.1%, 이전 0.4%)\nCore CPI YoY: 2.9% (Est. 2.9%, 이전 2.6%)\nCPI YoY: 3.7% (Est. 3.7%, 이전 3.7%)"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61929",
+      "posted_at": "2026-12-10T22:04:07+09:00",
+      "views": 1250,
+      "url": "https://t.me/kwusa/61929",
+      "text": "제목 : 브로드컴, 중국과 네오클라우드 비중 낮은 것은 강점  씨티                                                                              *연합인포맥스*\n씨티의 애널리스트는 중국 시장과 네오클라우드 관련 비중이 낮다는 점이 브로드컴(NAS: AVGO)의 투자매력이 될 수 있다고 분석했다.   “브로드컴의 인공지능 반도체는 중국 시장, 그리고 네오클라우드 익스포저가 낮은 편이다. 중국으로의 반도체 수출규제 강화나 네오클라우드 기업들의 자금조달 리스크에 대해 브로드컴이"
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39317",
+      "posted_at": "2026-12-10T21:58:56+09:00",
+      "views": 3140,
+      "url": "https://t.me/Yeouido_Lab/39317",
+      "text": "스페이스X, 500억 달러 규모 애리조나 슈퍼컴퓨터 캠퍼스 승인 획득 - Reuters\n일론 머스크가 이끄는\n스페이스X(\n$SPCX\n)는 미국 애리조나주 코치스 카운티로부터 약 500억 달러 규모의 슈퍼컴퓨터 캠퍼스 건설 계획을 승인\n받았다고 발표했다.\nAI 컴퓨팅 인프라 확장을 본격화하기 위한 행보다.\n■ 대규모 AI 인프라 투자\n스페이스X는 지난달 텍사스 스타베이스와\n애리조나 코치스 카운티에 위치한 두 곳의 슈퍼컴퓨터 캠퍼스에 총 740억 달러 이상을 투자할 계획이라고 발표.\n애리조나 캠퍼스에만 약 500억 달러 투자 예정.\n건"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21529",
+      "posted_at": "2026-12-10T21:57:30+09:00",
+      "views": 11100,
+      "url": "https://t.me/bornlupin/21529",
+      "text": "스페이스X, 500억 달러 규모 애리조나 슈퍼컴퓨터 캠퍼스 승인 획득 - Reuters\n일론 머스크가 이끄는\n스페이스X(\n$SPCX\n)는 미국 애리조나주 코치스 카운티로부터 약 500억 달러 규모의 슈퍼컴퓨터 캠퍼스 건설 계획을 승인\n받았다고 발표했다.\nAI 컴퓨팅 인프라 확장을 본격화하기 위한 행보다.\n■ 대규모 AI 인프라 투자\n스페이스X는 지난달 텍사스 스타베이스와\n애리조나 코치스 카운티에 위치한 두 곳의 슈퍼컴퓨터 캠퍼스에 총 740억 달러 이상을 투자할 계획이라고 발표.\n애리조나 캠퍼스에만 약 500억 달러 투자 예정.\n건"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48030",
+      "posted_at": "2026-12-10T21:52:00+09:00",
+      "views": 5980,
+      "url": "https://t.me/corevalue/48030",
+      "text": "꿈꾸던 민주사회 되었나요\nhttps://www.sisajournal.com/news/articleView.html?idxno=397161"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61928",
+      "posted_at": "2026-12-10T21:36:08+09:00",
+      "views": 1200,
+      "url": "https://t.me/kwusa/61928",
+      "text": "제목 : [개장 전 특징주] 어도비, 실망스러운 매출 가이던스에 주가 하락                                                                        *연합인포맥스*\n▲ 어도비(NAS: ADBE): 경영진이 제시한 매출 가이던스가 월가 컨센서스를  하회했다. 프리마켓에서 6.3% 하락하고 있다.   ▲ 가상화폐 섹터: 비트코인이 4.8만 달러대로 다시 하락하면서 코인베이스(NAS: COIN) -2.8%, 로빈후드(NAS: HOOD) -2.1%, 스트래티지(NAS: MSTR) -3."
+    },
+    {
+      "channel": "ym_research",
+      "name": "YM리서치",
+      "post_id": "6605",
+      "posted_at": "2026-12-10T21:31:24+09:00",
+      "views": 3240,
+      "url": "https://t.me/ym_research/6605",
+      "text": "[ 배터리/IT하드웨어 SK증권 박형우, 정영환 ]\nCATL, 나트륨이온 ESS 시스템 양산 돌입…첫 제품 출하\n(CnEVPost, 26.12.10)\n▶️\n한 줄 요약\n-\nCATL, 나트륨이온 셀 안정적 양산에 이어 ESS 시스템까지 배치 생산 시작\n→ 中 100MW/400MWh LFP·나트륨이온 하이브리드 프로젝트에 첫 제품 공급\n▶️\n주요 내용\n- CATL은 나트륨이온 ESS 시스템의 배치 생산을 시작하고 첫 제품 출하 완료. 셀 양산에서 시스템 통합·프로젝트 납품 단계로 진입\n- 첫 공급처는 중국 Renqiu Zhihong 1"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61927",
+      "posted_at": "2026-12-10T21:05:15+09:00",
+      "views": 1150,
+      "url": "https://t.me/kwusa/61927",
+      "text": "2026년 12월 10일(목)\n#뉴욕증시\n#장전시황\nhttps://blog.naver.com/101ancha/224511618565\n#소비자물가지수\n#엔비디아\n#분기보고서\n#FOMC\n#기준금리인상"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61926",
+      "posted_at": "2026-12-10T21:02:08+09:00",
+      "views": 1040,
+      "url": "https://t.me/kwusa/61926",
+      "text": "제목 : 샌디스크, 중국발 경쟁심화와 점유율 하락 우려돼                                                                                       *연합인포맥스*\n벤징가는 중국발 경쟁심화 등으로 인해 글로벌 NAND 매출에서 샌디스크(NAS: SNDK)의 점유율이 하락하고 있다고 보도했다.   “카운터포인트 리서치 조사에 따르면, ‘26년 3분기 글로벌 NAND 매출에서 샌디스크가 차지하는 비중은 11%였다. 전분기와는 동일하나, 전년 동기 12%에서 축소된 것이다. "
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61925",
+      "posted_at": "2026-12-10T20:39:07+09:00",
+      "views": 1020,
+      "url": "https://t.me/kwusa/61925",
+      "text": "제목 : 딥시크, 2,500억 달러 가치에 IPO 예상돼                                                                                               *연합인포맥스*\n시킹 알파는 중국의 인공지능 모델 기업 딥시크(DeepSeek)가 2,500억 달러의 기업가치를 목표로 IPO를 준비하고 있다고 보도했다.   “딥시크가 상하이 증시 상장을 준비하고 있는 것으로 알려졌다. 관계자에 따르면, 딥시크는 ‘27년 2월 초까지 상장을 위한 서류를 제출하는 것을 목표로 "
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61924",
+      "posted_at": "2026-12-10T20:25:12+09:00",
+      "views": 950,
+      "url": "https://t.me/kwusa/61924",
+      "text": "제목 : 화이자, 항암제 포트폴리오 저평가 상태 - HSBC                                                                                         *연합인포맥스*\nHSBC의 애널리스트는 화이자(NYS: PFE)의 항암제 포트폴리오가 시장에서 저평가되어 있다고 분석했다.   “화이자의 항암제 포트폴리오 성장기회가 시장에서 저평가되어 있는 것으로 보인다. 특히 CDK4 억제제, VEGF 표적 이중특이성 항체 프로그램이 충분한 관심을 받지 못하고 있다”고 언급했다. "
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31938",
+      "posted_at": "2026-12-10T20:03:01+09:00",
+      "views": 3230,
+      "url": "https://t.me/growthresearch/31938",
+      "text": "✅\n[탐방노트] 에스피지, 북미 3개사와 로봇 손가락 관절 개발...내년 상용화 기대\n📌\n북미 휴머노이드 진출 |\n북미 3개사와 NDA 체결, 1개사와 손가락 관절용 액추에이터 공동 개발 진행\n📌\n액추에이터 기술 경쟁력 |\n중국 제품 대비 발열 30도 낮추고 감속기 무게 10% 이상 경량화, 연 12만 대 생산능력 확보\n📌\n로봇 감속기 공급 확대 |\n레인보우로보틱스 RB-Y1에 감속기 20개 공급, 2026년 정밀 감속기 매출 약 200억 원 예상\n🔥\n노트 전문 보기\nhttps://contents.premium.naver.com/g"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120930",
+      "posted_at": "2026-12-10T20:01:01+09:00",
+      "views": 4290,
+      "url": "https://t.me/YeouidoStory2/120930",
+      "text": "https://v.daum.net/v/20261210195451703"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25276",
+      "posted_at": "2026-12-10T19:14:07+09:00",
+      "views": 5550,
+      "url": "https://t.me/FastStockNewsUSA/25276",
+      "text": "연준은 더 올린다는데, 장기금리는 왜 내려갈 수 있을까\n-12월 FOMC의 메시지는 매파적. 기준금리를 25bp 인상(4.00~4.25%, 12-0 만장일치)했고, 2027년 점도표 중간값도 4.1%에서 4.6%(추가 2회 인상 시사)로, 장기 중립금리 전망도 3.2%에서 3.4%로 높였음.\n-연준이 금리를 더 올린다는 전망과 장기금리가 먼저 고점을 형성한다는 전망은 양립할 수 있음.\n-9월 이후 금융여건은 긴축됐지만, 경제 전체를 충분히 제약하는 수준이라고 보기는 어렵다는 것은 앞으로는 누적된 인상이 소비·투자·고용에 얼마나 전달"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120929",
+      "posted_at": "2026-12-10T18:56:52+09:00",
+      "views": 4059,
+      "url": "https://t.me/YeouidoStory2/120929",
+      "text": "https://www.thelec.kr/news/articleView.html?idxno=66666"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61923",
+      "posted_at": "2026-12-10T18:55:11+09:00",
+      "views": 1060,
+      "url": "https://t.me/kwusa/61923",
+      "text": "제목 : 어도비 경영진, 저조한 성장 전망 제시… 투자의견 하향  번스타인                                                                       *연합인포맥스*\n번스타인의 애널리스트는 어도비(NAS: ADBE) 경영진이 제한적인 성장 전망만을 제시하면서, 투자의견을 하향 조정한다고 밝혔다.   “어도비의 FY26 4분기(9~11월) 실적은 컨센서스를 상회했지만, 경영진이 제시한 FY27 매출 가이던스는 컨센서스를 크게 하회했다. 경영진은기업 전체 매출 증가율 가이던스를 약 6%"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83072",
+      "posted_at": "2026-12-10T18:49:22+09:00",
+      "views": 5390,
+      "url": "https://t.me/tazastock/83072",
+      "text": "속보 조희대, 탄핵 가결에 \"유감… 소추 사유 부당함 심판서 밝힐 것\"  https://www.hankookilbo.com/news/article/A2026121018110003633?dtypecode=pancode_main"
+    },
+    {
+      "channel": "tazastock",
+      "name": "타점 읽어주는 여자",
+      "post_id": "83071",
+      "posted_at": "2026-12-10T18:48:15+09:00",
+      "views": 5020,
+      "url": "https://t.me/tazastock/83071",
+      "text": "속보 조희대, 탄핵 가결에 \"유감… 소추 사유 부당함 심판서 밝힐 것\"\nhttps://www.hankookilbo.com/news/article/A2026121018110003633?dtypecode=pancode_main"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48029",
+      "posted_at": "2026-12-10T18:47:56+09:00",
+      "views": 13800,
+      "url": "https://t.me/corevalue/48029",
+      "text": "전 세계에서 대법원장이 탄핵 또는 탄핵시도된 국가 : 필리핀, 네팔, 스리랑카 그리고 대한민국\nhttps://naver.me/FNtF8F3M"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61922",
+      "posted_at": "2026-12-10T18:46:14+09:00",
+      "views": 1090,
+      "url": "https://t.me/kwusa/61922",
+      "text": "제목 : 앤트로픽, 기업 시장 입지 강력하고 성장세 기대돼  로젠블랫                                                                            *연합인포맥스*\n로젠블랫의 애널리스트는 앤트로픽(NAS: ANT)의 강력한 기업 시장 입지와 성장 전망을 고려했을 때, 주가 상승여력이 기대된다고 분석했다.  “앤트로픽은 기업용 인공지능 솔루션 시장에서 강력한 입지를 확보했고, 다양한 성장동력을 가지고 있다. 코드 작성, 데이터 분석, 여러 단계에 걸친 복잡한 작업 수행 등에 있어"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48028",
+      "posted_at": "2026-12-10T18:42:38+09:00",
+      "views": 6200,
+      "url": "https://t.me/corevalue/48028",
+      "text": "이젠 안털린곳 찾기가 더 힘들겟는데\n롯데온 “회원 714만 명 개인정보 유출…통관고유부호·공동현관 비번 포함”\nhttps://n.news.naver.com/mnews/article/056/0012310756?sid=101"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31937",
+      "posted_at": "2026-12-10T18:26:50+09:00",
+      "views": 3920,
+      "url": "https://t.me/growthresearch/31937",
+      "text": "✅\n[탐방노트] 로보티즈, 작년 매출 389억인데 내년 목표 1,000억이 보수적? 로봇 관절 부품 50만 대→100만 대\n📌\n주문 급증 |\n2026년 누적 주문 100만 대 돌파, 11월 말까지 선적 50만 대로 작년 23만 대의 2배 이상\n📌\n생산능력 확대 |\n우즈베키스탄 공장 2027년 2월 말 완공 예상, 양산 시 월 8만~10만 대 생산 가능\n📌\n휴머노이드 신제품 |\n보행용 액추에이터 Q 시리즈 개발 완료, 탑재 휴머노이드 K1 2027년 1월 공급 예정\n🔥\n노트 전문 보기\nhttps://contents.premium.na"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66531",
+      "posted_at": "2026-12-10T18:22:05+09:00",
+      "views": 5100,
+      "url": "https://t.me/gaoshoukorea/66531",
+      "text": "해커들아, 내 개인정보는 그만 털고 내 물린 종목이나 좀 털어다오.\n수익까지 내주면 소주 한잔 사마.\n- 국장 소주아저씨"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66530",
+      "posted_at": "2026-12-10T18:16:56+09:00",
+      "views": 4800,
+      "url": "https://t.me/gaoshoukorea/66530",
+      "text": "https://www.newsis.com/view/NISX20261210_0003903945\n코로나 때는 매일 확진자 수를 확인했는데,\n요즘은 매일 어느 기업이 뚫렸는지 확인하는구나.\n그때는 백신이 필수였고,\n이제는 보안 투자가 필수란다.\n기업들 보안 예산도 이제 선택이 아니라 의무접종이 되겠구나.\n- 국장 소주아저씨"
+    },
+    {
+      "channel": "ym_research",
+      "name": "YM리서치",
+      "post_id": "6604",
+      "posted_at": "2026-12-10T17:54:48+09:00",
+      "views": 5030,
+      "url": "https://t.me/ym_research/6604",
+      "text": "롯데온, 회원 714만명 개인정보 유출...“일부 고객의 계좌번호도, 주소도 포함”\nhttps://n.news.naver.com/mnews/article/025/0003571670\n롯데온에 따르면 유출 항목은 회원번호와 이름, 휴대전화 번호, 생년월일,\n환불 계좌\n, 배송지 주소와 연락처, 공동현관 비밀번호, 주문상품 내역, CI 등이다. 다만 고객별로 유출된 정보의 종류와 범위는 다르다.\n이날 생활가전 렌털기업 코웨이도 고객 약 7만8000명의 개인정보가 유출됐다고 밝혔다. 코웨이에 따르면 지난 9일 외부의 비정상적인 접근으로 판"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66528",
+      "posted_at": "2026-12-10T17:52:47+09:00",
+      "views": 4260,
+      "url": "https://t.me/gaoshoukorea/66528",
+      "text": "뮤즈 가입 감사합니다\n꾸벅"
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39316",
+      "posted_at": "2026-12-10T17:49:13+09:00",
+      "views": 10800,
+      "url": "https://t.me/Yeouido_Lab/39316",
+      "text": "이젠 안털린곳 찾기가 더 힘들겟는데\n롯데온 “회원 714만 명 개인정보 유출…통관고유부호·공동현관 비번 포함”\nhttps://n.news.naver.com/mnews/article/056/0012310756?sid=101"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61921",
+      "posted_at": "2026-12-10T17:39:12+09:00",
+      "views": 1220,
+      "url": "https://t.me/kwusa/61921",
+      "text": "제목 : TSMC 11월 매출, 전년 동기 대비 64% 증가                                                                                              *연합인포맥스*\n시킹 알파는 TSMC(NYS: TSM)가 11월에도 전년 동기 대비 64%에 달하는 강력한 매출 성장을 발표했다고 보도했다.   “TSMC는 11월에 5,619억 신타이완달러(미국 달러 기준 약 170억 달러)의 매출을 기록했다고 밝혔다. 이는 전년 동기 대비 63.5% 증가한 것이나, 전월 "
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25275",
+      "posted_at": "2026-12-10T17:35:09+09:00",
+      "views": 5210,
+      "url": "https://t.me/FastStockNewsUSA/25275",
+      "text": "😎\n26년 12월 4일\n토큰 물량 지수: 100.00\n전주 대비: +13.50%\n* 빠졌던 Q가 ANT의 흥행으로 재차 ATH 달성\n🆓\nhttps://badonion.co.kr/ai-revenue"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120928",
+      "posted_at": "2026-12-10T17:33:21+09:00",
+      "views": 4340,
+      "url": "https://t.me/YeouidoStory2/120928",
+      "text": "https://www.newspim.com/news/view/20261210000898"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31936",
+      "posted_at": "2026-12-10T17:33:04+09:00",
+      "views": 3520,
+      "url": "https://t.me/growthresearch/31936",
+      "text": "✅\n[단독] \"양자컴퓨터 해킹 막아라\"…금융권, 연내 '양자내성암호' 전환 논의 착수\nhttps://www.fnnews.com/news/202612091046032957\n금융보안원이 이억원 금융위원장 지시로\n양자내성암호(PQC) 도입 준비에 들어갔습니다.\n연내 첫 회의를 열고 금융권 전환 로드맵을 논의할 예정이라고\n합니다.\n📌\n지금 훔쳐서 나중에 푼다, '선수집 후해독' 공포\n암호화된 금융 정보를 미리 빼돌린 뒤 양자컴퓨터로 해독하는 공격\nPQC는 양자컴퓨터로도 풀기 어렵게 설계한\n차세대 암호 기술\n📌\n5대 은행 모두 준비 중, 내"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25274",
+      "posted_at": "2026-12-10T17:29:05+09:00",
+      "views": 5300,
+      "url": "https://t.me/FastStockNewsUSA/25274",
+      "text": ">>미국 국채, 이미 변곡점을 넘어섰다\n•연준은 12월 기준금리를 25bp 인상하고 2027년 추가 금리 인상 가능성을 시사했지만, 미국 10년물 국채금리는 오히려 상승하지 않고 하락했음. 그 배경에는 시장이 현재 4.00~4.25%의 금리 수준을 인플레이션을 억제하기에 충분히 강한 긴축적 수준으로 판단하고 있다는 점이 있음. 점도표는 단순한 금리 전망을 넘어 연준이 시장에 전달하는 인플레이션 억제 의지를 나타내며, 단기금리와 미국 국채 수익률 곡선에도 영향을 미침\n>美债已经越过拐点\nhttps://wallstreetcn.com/ar"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31934",
+      "posted_at": "2026-12-10T17:26:00+09:00",
+      "views": 2800,
+      "url": "https://t.me/growthresearch/31934",
+      "text": "✅\n[12/10 마감쓰] \"큰 산 하나 넘었다\"\nFOMC라는 큰 산을 브로드컴과 함께 잘 넘었습니다.\n코스피는 장 초반 3% 넘게 올랐다가\n상승 폭을 절반가량 반납하며 +1.7%로 마감했는데요.\n조금 아쉽지만,\n당장 오늘 밤 발표될 미국 11월 CPI를 의식한 모습\n입니다.\n케빈 워시 의장의 소통이 불투명한 만큼,\n지표 하나하나의 중요성도 커지고 있습니다.\nCPI까지 잘 넘긴다면\n확실한 바닥을\n다질 수 있지 않을까 기대\n해봅니다.\n📌\n매크로 및 섹터 이슈\nFOMC 안도에\n🔼\n코스피 장중 +3.5% 이후 +1.7% 마감\n브로드컴\n\"부"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120927",
+      "posted_at": "2026-12-10T17:23:51+09:00",
+      "views": 4140,
+      "url": "https://t.me/YeouidoStory2/120927",
+      "text": "https://www.etoday.co.kr/news/view/2659550?trc=main_newsflash"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61920",
+      "posted_at": "2026-12-10T17:12:11+09:00",
+      "views": 1280,
+      "url": "https://t.me/kwusa/61920",
+      "text": "제목 : 마이크론, 반도체 밸류에이션 축소에 목표주가 하향 - RBC                                                                               *연합인포맥스*\nRBC 캐피털의 애널리스트는 반도체 섹터 밸류에이션 축소를 반영하여 마이크론 테크놀로지(NAS: MU) 목표주가를 하향 조정했으나, 상승 사이클은 장기간 유지될 수 있다고 예상했다.   “DRAM 상승 사이클은 역사적으로 8~9개 분기 지속되는 경향이 있었다. 그러나 인공지능 인프라에서의 메모리 수요를 바탕으로"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31933",
+      "posted_at": "2026-12-10T17:10:24+09:00",
+      "views": 2340,
+      "url": "https://t.me/growthresearch/31933",
+      "text": "💻\n엔스케일, 앤트로픽 데이터센터 공사 중단…GPU·서버 220억 달러 투자도 지연 위기\nhttps://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic\n📌\n6년 450억 달러 계약 따놓고도 공사비가 없다\n엔비디아(NVDA)가 투자한 네오클라우드, 엔스케일\n→ 美 모나크 캠퍼스 작업 축소 시작\n채용 중단·대금 지급 지연에 16.5억 달러 규모\n애니스케일 인수도 철회\n2월까지 자금을 못 구하면 "
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66526",
+      "posted_at": "2026-12-10T17:03:01+09:00",
+      "views": 4580,
+      "url": "https://t.me/gaoshoukorea/66526",
+      "text": "🛞\n주요 AI 모델 업데이트\n1️⃣\nOpenAI\n1. GPT-6.2 Astra 및 Sol 출시 (11/17)\n① 고난도 추론·코딩·전문 지식 업무에 특화된 GPT-6.2 Astra 출시\n② 속도 및 비용 효율성에 특화된 GPT-6.2 Sol 출시\n③ 이전 세대 대비 복잡한 업무 수행 능력 향상 및 출력 토큰 사용량 절감 (\nOpenAI\n)\n2. 상시 작동하는 개인 AI 에이전트 Dots 확대 (12/2)\n① 개인 AI 에이전트 Dots를 ChatGPT Plus 이용자에게 확대\n② 사용자가 직접 대화하지 않는 동안에도 자율적으로 업무"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61919",
+      "posted_at": "2026-12-10T17:02:15+09:00",
+      "views": 1240,
+      "url": "https://t.me/kwusa/61919",
+      "text": "[키움 미국 전략/주식 김승혁]\n시스코 시스템즈 (\nCSCO.US\n): 안보가 된 네트워크 교체\n▶\n실적 직후 사이버 보안 이슈 속 조정을 되돌린 주가\n-FY1Q27 매출 185.2억 달러(YoY +24.4%), EPS 1.40달러(YoY +40.0%)로 컨센서스를 각각 2.1%, 5.3% 상회하며 15년 만의 최고 성장률 기록\n-발표 다음 날 6.2% 하락했으나 이후 반등해 12월 9일 기준 발표 직전 대비 18.2% 상승\n-수주 증가율이 35%에서 21%로 둔화되고 하반기 분기 평균 EPS는 1.38달러로 1Q 하회 예상, 수익"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25273",
+      "posted_at": "2026-12-10T17:01:59+09:00",
+      "views": 5300,
+      "url": "https://t.me/FastStockNewsUSA/25273",
+      "text": "MU\n: 세계 최초의 PCIe\n®\nGen6 SSD인 Micron 9650 SSD가 새로운 출하량 이정표를 달성했습니다!"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120926",
+      "posted_at": "2026-12-10T16:51:20+09:00",
+      "views": 4730,
+      "url": "https://t.me/YeouidoStory2/120926",
+      "text": "https://www.etoday.co.kr/news/view/2659481?trc=main_top_sub"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66524",
+      "posted_at": "2026-12-10T16:26:23+09:00",
+      "views": 3980,
+      "url": "https://t.me/gaoshoukorea/66524",
+      "text": "싱 수석부사장은 “2020~2022년 가격 수준으로 돌아가기를 기다린다면 그런 시대는 이미 지나갔다”며 “현재 우리가 추구하는 건 메모리 가격 안정성과 예측 가능성”이라고 말했다.\nhttps://naver.me/5ulEYWoW"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66523",
+      "posted_at": "2026-12-10T16:24:22+09:00",
+      "views": 3950,
+      "url": "https://t.me/gaoshoukorea/66523",
+      "text": "https://youtu.be/l_Cbkb0mVXI?si=gxO1JQufOmUmj8yS\n해요?\n#음악\n#해요"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31932",
+      "posted_at": "2026-12-10T16:21:29+09:00",
+      "views": 2810,
+      "url": "https://t.me/growthresearch/31932",
+      "text": "✅\n[단독] 10조원 로열티 끊을 'K-화물창', 대형선 발주 연내 사실상 불발\nhttps://www.kukinews.com/article/view/kuk202612100183\n📌\n가스공사 \"추후 발주 계획은 미정\"\n17만 4,000㎥급 LNG선 1척에 국산 화물창을 실어 검증하려던 사업\nHD현대·한화오션·삼성중공업\n3사가 입찰에 참여할 예정\n이었음\n가스공사는 \"정부 측 사유\", 산업부는 \"일정은 발주사가 결정할 문제\"\n📌\nLNG선 한 척 팔 때마다 선가의 약 5%가 프랑스로\n영하 163도를 견디는 화물창 기술,\n프랑스 GTT가 8"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66522",
+      "posted_at": "2026-12-10T16:19:36+09:00",
+      "views": 4130,
+      "url": "https://t.me/gaoshoukorea/66522",
+      "text": "CPI 걱정은 왜"
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39315",
+      "posted_at": "2026-12-10T16:17:24+09:00",
+      "views": 4970,
+      "url": "https://t.me/Yeouido_Lab/39315",
+      "text": "속보: 구글이 양자컴퓨팅에 대한 공포·불확실성·의혹(FUD)을 공식적으로 종식했다.\n구글의 가장 진보된 양자 칩은 현재 큐비트 105개에 불과하다.\n비트코인의 타원곡선 암호(ECC)를 실질적으로 공격하려면 수십만 개의 큐비트가 필요하다.\n양자컴퓨터로 암호를 해독하기까지는 아직 수년이 남았다.\nhttps://x.com/dom_kwok/status/2130640167719354649"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120925",
+      "posted_at": "2026-12-10T16:15:56+09:00",
+      "views": 3920,
+      "url": "https://t.me/YeouidoStory2/120925",
+      "text": "https://v.daum.net/v/20261210145318949"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31931",
+      "posted_at": "2026-12-10T16:12:36+09:00",
+      "views": 2660,
+      "url": "https://t.me/growthresearch/31931",
+      "text": "✅\n세계 100대 방산 기업 매출 1010조 원 돌파…유럽연합 조달 규제에 길 바뀐 한국 K2·K9 수출\nhttps://www.g-enews.com/article/World/2026/12/202612101402364950fbbec65dfb_1\n📌\n글로벌 방산 시장 역대 최대 규모\n• 2025년 세계 100대 방산기업 합산 매출 7,660억 달러(약 1,010조 원)\n• 전년 대비 실질 기준 7.7% 증가\n• 유럽 방산기업 27개사 매출 13% 증가\n•\n한국 방산기업 4개사 매출 18% 증가\n📌\n유럽 무기 수입 시장에서 한국 2위\n2"
+    },
+    {
+      "channel": "shmstory",
+      "name": "시황맨의 주식이야기",
+      "post_id": "9319",
+      "posted_at": "2026-12-10T16:12:20+09:00",
+      "views": 7520,
+      "url": "https://t.me/shmstory/9319",
+      "text": "주식 시황. 증시 상승 이끈 호재들 정리. 자칫 돌발 뉴스 하나에 급락할 뻔. FOMC, 10-Q 등 뉴스들. 이벤트 끝? 고비 또 온다. 지수와 수급 분석. 특이하게 움직인 종목\n방송 요약\n증시 상승 이끈 호재들 정리.\nFOMC 후 시장 반응은\n엔비디아 재무 보고서 내용\n브로드컴 실적 후 평가\n자칫 돌발 뉴스 하나에 급락할 뻔.\n만기까지 이벤트 끝? 고비 또 온다.\n지수와 수급 분석.\n특이하게 움직인 종목들\nhttps://youtu.be/g_AWc_p0j_4"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120924",
+      "posted_at": "2026-12-10T16:06:43+09:00",
+      "views": 3600,
+      "url": "https://t.me/YeouidoStory2/120924",
+      "text": "https://n.news.naver.com/mnews/article/586/0000144053"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120923",
+      "posted_at": "2026-12-10T16:03:31+09:00",
+      "views": 3360,
+      "url": "https://t.me/YeouidoStory2/120923",
+      "text": "https://yeouidonews.com/p/998882"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120922",
+      "posted_at": "2026-12-10T16:02:11+09:00",
+      "views": 3170,
+      "url": "https://t.me/YeouidoStory2/120922",
+      "text": "https://n.news.naver.com/mnews/article/018/0006423471"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120920",
+      "posted_at": "2026-12-10T15:54:20+09:00",
+      "views": 2980,
+      "url": "https://t.me/YeouidoStory2/120920",
+      "text": ""
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61918",
+      "posted_at": "2026-12-10T15:48:12+09:00",
+      "views": 1380,
+      "url": "https://t.me/kwusa/61918",
+      "text": "제목 : 마이크로소프트, AI 수익화 및 클라우드 수주 우려  클리블랜드                                                                          *연합인포맥스*\n클리블랜드 리서치가 마이크로소프트(NAS: MSFT)의 코파일럿 및 마이크로소프트 365 사업에 대한 우려를 제기하면서 9일(수) 동사 주가는 전장 대비 3.98% 하락 마감했다.   동 투자기관은 “마이크로소프트의 FY27 2분기(’26년 10~12월) 실적은 기존 계획에 부합하는 흐름을 보이고 있다. 다만 최근 "
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25272",
+      "posted_at": "2026-12-10T15:48:07+09:00",
+      "views": 15300,
+      "url": "https://t.me/FastStockNewsUSA/25272",
+      "text": "✅\n[자막뉴스] \"지금 장난 아니에요\" 밤 8시 신촌...기자가 본 충격 상황 / JTBC News  https://www.youtube.com/watch?v=EB0MXLiFnfw"
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25271",
+      "posted_at": "2026-12-10T15:46:30+09:00",
+      "views": 15900,
+      "url": "https://t.me/FastStockNewsUSA/25271",
+      "text": "✅\n[자막뉴스] \"지금 장난 아니에요\" 밤 8시 신촌...기자가 본 충격 상황 / JTBC News\nhttps://www.youtube.com/watch?v=EB0MXLiFnfw"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120918",
+      "posted_at": "2026-12-10T15:44:35+09:00",
+      "views": 3250,
+      "url": "https://t.me/YeouidoStory2/120918",
+      "text": "▶️\n광고. 제휴문의\nhttps://yeouidonews.com/contact/\n▶️\n전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n<12월 10일 보고서‧기사‧특징주>\n▶️\n보고서\n로보틱스 : CES는 시작일뿐. 2027년 로봇 부품 업체들에 주목(KB)\n-CES 2027, 국내 주요 대기업들의 휴머노이드 각축전을 예상\nhttps://bit.ly/4tPTUon\n삼화콘덴서 : MLCC 판가인상 시작(메리츠)\n- 2027년 기대되는 업사이드,  필름 커패시터(FC)도 호황 지속\nhttps://buly.kr/"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120919",
+      "posted_at": "2026-12-10T15:44:35+09:00",
+      "views": 3970,
+      "url": "https://t.me/YeouidoStory2/120919",
+      "text": "삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나 - 중기이코노미\nhttps://www.junggi.co.kr/news/articleView.html?idxno=38843\n드림시큐리티, 국가과학기술연구망 양자내성암호(PQC) 전환 시험 성공\nhttps://n.news.naver.com/mnews/article/030/0003495587?rc=N&ntype=RANKING&sid=001\n한국정보인증, 양자내성암호(PQC) 적용한 OTP 인증 서비스 27년 내 출시\nhttps://n.news.naver.com/m"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31930",
+      "posted_at": "2026-12-10T15:42:09+09:00",
+      "views": 2490,
+      "url": "https://t.me/growthresearch/31930",
+      "text": "🧬\n알츠하이머 접고 54조 원 규모 베팅…사노피, 핵심 3개 사업에 연구비 80% 쏟는다\nhttps://www.g-enews.com/article/Economy/2026/12/202612101512228033fda4f5ab74_1\n💊\nR&D 전략 전면 재편\n• 2026년 임상시험 프로그램 16개 중단\n• 면역학·희귀질환·백신 등 3대 핵심 사업에 R&D 예산 약 80% 집중\n• 초기 단계 주력 연구 프로그램의 약 절반이 기대에 미치지 못한 것이 구조조정 배경\n💊\n신경계·항암제 파이프라인 구조조정\n• 알츠하이머병·파킨슨병 관련 모든 "
+    },
+    {
+      "channel": "faststocknewsusa",
+      "name": "급등일보 미국주식 속보",
+      "post_id": "25270",
+      "posted_at": "2026-12-10T15:37:04+09:00",
+      "views": 6510,
+      "url": "https://t.me/FastStockNewsUSA/25270",
+      "text": "#인공지능\n구글이 ChatGPT Dots 및 Claude Duet과 유사한 업무용 에이전트인 Google Minis를 출시했습니다. 하지만 현재는 기업 사용자만 이용할 수 있습니다.\n기업 및 팀은 개인 직원용 Minis와 팀용 Minis 두 가지 버전의 Minis를 내부적으로 생성할 수 있습니다.\n개인 직원용 Minis는 직원 데이터에 접근하여 업무를 처리할 수 있는 반면, 팀용 Minis는 주로 여러 구성원 간의 협업을 위해 사용됩니다."
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66521",
+      "posted_at": "2026-12-10T15:35:35+09:00",
+      "views": 4700,
+      "url": "https://t.me/gaoshoukorea/66521",
+      "text": "CPI? 드루와"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21528",
+      "posted_at": "2026-12-10T15:30:29+09:00",
+      "views": 27000,
+      "url": "https://t.me/bornlupin/21528",
+      "text": "닉 티미라오스 – 미국 11월 CPI 전망\n11월 휘발유 가격 하락으로 인해 목요일 오전 발표 예정인 헤드라인 소비자물가지수(CPI)가 전월 대비 하락할 것\n으로 예상됩니다.\n근원 CPI 상승률도\n최근 수개월보다 다소 완만해질 것으로 추정\n됩니다.\n11월 미국 CPI 시장 컨센\n헤드라인 CPI 전월 대비:\n-0.14%\n(10월 +0.35%)\n헤드라인 CPI 전년 대비:\n+3.6%\n근원 CPI 전월 대비:\n+0.22%\n(10월 +0.30%)\n근원 CPI 전년 대비:\n+2.9%"
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39314",
+      "posted_at": "2026-12-10T15:20:10+09:00",
+      "views": 4720,
+      "url": "https://t.me/Yeouido_Lab/39314",
+      "text": "🔋\n[DATA] TSMC 26년 11월 매출\nTSMC의 2026년 11월 연결 매출은 5,619억 대만달러로, YoY 63.5% 증가, MoM 4.3% 감소.\n사상 최대였던 10월보다는 줄었지만, 전년 대비 성장률은 59.7%에서 63.5%로 높아졌습니다.\n#DATA\n#TSMC"
+    },
+    {
+      "channel": "gaoshoukorea",
+      "name": "재야의 고수들",
+      "post_id": "66520",
+      "posted_at": "2026-12-10T15:18:16+09:00",
+      "views": 9300,
+      "url": "https://t.me/gaoshoukorea/66520",
+      "text": "🔋\n[DATA] TSMC 26년 11월 매출\nTSMC의 2026년 11월 연결 매출은 5,619억 대만달러로, YoY 63.5% 증가, MoM 4.3% 감소.\n사상 최대였던 10월보다는 줄었지만, 전년 대비 성장률은 59.7%에서 63.5%로 높아졌습니다.\n#DATA\n#TSMC"
+    },
+    {
+      "channel": "kwusa",
+      "name": "키움증권 미국주식 톡톡",
+      "post_id": "61917",
+      "posted_at": "2026-12-10T15:18:14+09:00",
+      "views": 1450,
+      "url": "https://t.me/kwusa/61917",
+      "text": "제목 : 엔비디아·코어위브, AI 성장세 지속에 따른 주가 반등 기대  캐너코드                                                                   *연합인포맥스*\n캐너코드 제뉴이티는 엔비디아(NAS: NVDA)와 코어위브(NAS: CRWV)에 대한 커버리지를 다음과 같이 개시했다.   ▲ 엔비디아: 투자의견 매수, 목표주가 180달러   ▲ 코어위브: 투자의견 매수, 목표주가 80달러   킹슬리 크레인 애널리스트는 “AI 관련 기업들의 자금조달 문제 및 사이버보안 사고 등으로 투자"
+    },
+    {
+      "channel": "growthresearch",
+      "name": "그로쓰리서치",
+      "post_id": "31929",
+      "posted_at": "2026-12-10T15:14:13+09:00",
+      "views": 3030,
+      "url": "https://t.me/growthresearch/31929",
+      "text": "✅\n중 BOE, 비전옥스 인수…K-OLED 위협\n,\n인수 시 삼성과 점유율 격차 4%\nhttps://www.newstomato.com/realtime/RealTimeDetail.aspx?no=1323712\n📌\n생산능력을 넘어 기술력까지 확보\n비전옥스는 미세금속마스크(FMM) 없이 OLED 화소를 형성하는 차세대 제조 기술 'ViP' 보유\n인수 성사 시 스마트폰 중심의 BOE가 노트북·태블릿 등 IT용 OLED 시장 공략에 속도를 낼 전망\n📌\n고부가 OLED는 여전히 한국이 주도\n2026년 상반기 글로벌 OLED 매출 점유율\n• 삼성"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48027",
+      "posted_at": "2026-12-10T15:10:00+09:00",
+      "views": 6840,
+      "url": "https://t.me/corevalue/48027",
+      "text": "코히어런트(\n$COHR\n) | Barclays 글로벌 테크 컨퍼런스\nAI 데이터센터의 광통신 수요 둔화는 전혀 관찰되지 않고 있으며,\n2027년 생산 물량은 사실상 모두 예약\n된 상태임. 대형 고객들은 이미 2028년 물량을 확보하고 있으며,\n일부 장기공급계약은 2030년대 초반\n까지 이어지고 있음.\nInP 생산능력을 두 배 이상 추가 확대하더라도 향후 12~18개월간 공급 부족이 지속될 것으로 예상\n하고 있으며, 최근\n4개 분기 동안 고객사로부터 받은 선급금이 전체 CapEx 집행액을 초과\n했음.\n고객사가 사실상 Coherent의"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48026",
+      "posted_at": "2026-12-10T15:08:43+09:00",
+      "views": 7400,
+      "url": "https://t.me/corevalue/48026",
+      "text": "속보: 드림시큐리티가 우리넷, 드림티원과 꾸린 컨소시엄을 통해 국가과학기술연구망(KREONET) 전송장비에 양자내성암호(PQC)를 적용하는 데 성공했다.  컨소시엄은 직접 만든 키 관리 장비 2종을 연구망 전송장비(PTN, OTN)에 연결했다. 이를 통해 기존 암호와 PQC를 결합한 키 교환, PQC 인증서, PQC 전자서명이 정상 작동하는 것을 확인했다.  시험은 연구망의 두 구간에서 전송 거리와 장비 특성에 맞춰 진행됐다.  KISTI 대전 본원과 한국생명공학연구원…"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48025",
+      "posted_at": "2026-12-10T15:07:50+09:00",
+      "views": 6680,
+      "url": "https://t.me/corevalue/48025",
+      "text": "속보: 드림시큐리티가 우리넷, 드림티원과 꾸린 컨소시엄을 통해 국가과학기술연구망(KREONET) 전송장비에 양자내성암호(PQC)를 적용하는 데 성공했다.\n컨소시엄은 직접 만든 키 관리 장비 2종을 연구망 전송장비(PTN, OTN)에 연결했다. 이를 통해 기존 암호와 PQC를 결합한 키 교환, PQC 인증서, PQC 전자서명이 정상 작동하는 것을 확인했다.\n시험은 연구망의 두 구간에서 전송 거리와 장비 특성에 맞춰 진행됐다.\nKISTI 대전 본원과 한국생명공학연구원 오창분원을 잇는 80km 구간에는 기존 암호와 PQC를 결합한 하이브"
+    },
+    {
+      "channel": "shmstory",
+      "name": "시황맨의 주식이야기",
+      "post_id": "9318",
+      "posted_at": "2026-12-10T15:07:47+09:00",
+      "views": 10800,
+      "url": "https://t.me/shmstory/9318",
+      "text": "마감 시황. 하루 이벤트 4개 소화한 날\n금리인상 불구 미 증시 반도체 강세에 상승\n양시장 상승, 하락 종목수 큰 차이 없었음\n시장 전체 반등 보다 업종별 차이 컸던 하루\n연준은 예상대로 0.25%p 금리 인상 단행\n점도표상 내년 추가 2~3회 인상 전망\n일부 매파적 평가도 있었지만 예상 범위 평가\n시마 샤. 금융 긴축, 고용 부진 영향 없었어\n2회 추가 인상으로 마무리될 것\n케빈 고든. 두 번 인상해도 경제 버틸 것\n블랙록. 워시의 인상 영향있다는 발언 주목\n매파적 점도표 완화시켜주는 역할\n바이런 앤더슨. 워시의 통제력에 의구심\n"
+    },
+    {
+      "channel": "corevalue",
+      "name": "가치투자클럽",
+      "post_id": "48024",
+      "posted_at": "2026-12-10T15:03:43+09:00",
+      "views": 5910,
+      "url": "https://t.me/corevalue/48024",
+      "text": "https://magazine.hankyung.com/business/article/202612102085b\n강북 매매가와 서울 전셋값은 상승"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120917",
+      "posted_at": "2026-12-10T14:59:18+09:00",
+      "views": 3480,
+      "url": "https://t.me/YeouidoStory2/120917",
+      "text": "https://n.news.naver.com/mnews/article/092/0002449049"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120916",
+      "posted_at": "2026-12-10T14:55:25+09:00",
+      "views": 3320,
+      "url": "https://t.me/YeouidoStory2/120916",
+      "text": "https://www.theguru.co.kr/news/article.html?no=110901"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21527",
+      "posted_at": "2026-12-10T14:53:57+09:00",
+      "views": 7750,
+      "url": "https://t.me/bornlupin/21527",
+      "text": "로젠블랫(Rosenblatt), 앤트로픽(\n$ANT\n) 투자의견 매수(Buy), 목표주가 145달러로 커버리지 개시\n앤트로픽은 기업, 개발자 및 개인이 코드 작성, 복잡한 데이터 분석, 다단계 업무 수행에 활용하는 최첨단 AI 모델인 ‘클로드(Claude)’를 개발하고 있습니다.\n앤트로픽은 자체 플랫폼과 애플리케이션, 제3자 클라우드 마켓플레이스를 통해 클로드를 판매하고 있습니다.\n2026년 1~9월 누적 매출은 332억 달러로, 2025년 연간 매출 46억 달러를 크게 넘어섰습니다.\n앤트로픽은 기업용 AI 시장을 선도하는 프런티어"
+    },
+    {
+      "channel": "yeouidostory2",
+      "name": "여의도스토리 Ver2.0",
+      "post_id": "120915",
+      "posted_at": "2026-12-10T14:50:33+09:00",
+      "views": 3290,
+      "url": "https://t.me/YeouidoStory2/120915",
+      "text": "TSMC, 강력한 AI 수요 모멘텀 속 매출 64% 급증\nhttps://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum"
+    },
+    {
+      "channel": "bornlupin",
+      "name": "루팡",
+      "post_id": "21526",
+      "posted_at": "2026-12-10T14:50:14+09:00",
+      "views": 11200,
+      "url": "https://t.me/bornlupin/21526",
+      "text": "TSMC, 강력한 AI 수요 모멘텀 속 매출 64% 급증\n11월 매출:\n5,619억 대만달러(약 170억 달러)로 64% 증가\n성장 배경: AI 컴퓨팅 파워에 대한 견조한 수요\n(엔비디아·애플 주요 공급사)\n추세 및 전망:\n10월과 유사한 성장세를 유지 중이며, 시장에서는 2026년 4분기 매출이 평균 63% 증가할 것으로 예상\nTSMC가 AI 컴퓨팅 파워에 대한 견조한 수요에 힘입어 11월 매출이 64% 증가했다고 발표했다.\n엔비디아(Nvidia)와 애플(Apple)의 반도체를 제조하는 TSMC는 11월 매출이 5,619억 대만달"
+    },
+    {
+      "channel": "yeouido_lab",
+      "name": "Yeouido Lab",
+      "post_id": "39313",
+      "posted_at": "2026-12-10T14:40:14+09:00",
+      "views": 5740,
+      "url": "https://t.me/Yeouido_Lab/39313",
+      "text": "美 평가기관 “단일종목·레버리지, 올해 나온 최악의 ETF”\nhttps://n.news.naver.com/article/009/0005776026\n이번 발표는 미국 ETF만이 대상이었다. 다만 미국의 단일종목 레버리지 ETF 중 상당수는 한국의 ‘서학개미’가 거래한다.\n올해 모닝스타의 분석으로 불명예를 안은 ETF 회사들은 서학개미를 주요 고객으로 생각하고 상품을 설계한다. 올해 이들 회사의 방한이 잦았던 이유이기도 하다. 한편 한국에서도 지난 5월 삼성전자와 SK하이닉스를 기초자산으로 하는 단일종목 레버리지 ETF가 출시된 바 있"
+    },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21525",
       "posted_at": "2026-12-10T14:36:32+09:00",
-      "views": 784,
+      "views": 19100,
       "url": "https://t.me/bornlupin/21525",
       "text": "TSMC 26년 11월 매출\n5,619억 1,000만 대만달러\nYoY +63.5%, MoM -4.3%\n2026년 1~11월 누적 매출: 5조 475억 2,000만 대만달러\n- 전년 동기 대비(YoY):\n+45.3%"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83056",
-      "posted_at": "2026-12-10T14:35:04+09:00",
-      "views": 1060,
-      "url": "https://t.me/tazastock/83056",
-      "text": "꿈을 참 소소하게 꿨나...\n다시 반등은 나오는 중인데 요새 종목들 계속 저러니까 빡심"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120912",
-      "posted_at": "2026-12-10T14:30:44+09:00",
-      "views": 904,
-      "url": "https://t.me/YeouidoStory2/120912",
-      "text": "[한투증권 로보틱스 | 최건] 로보틱스 업종 상승 Comment: 상승 속 보이는 공통점\n: 12/10 로보틱스 업종은 시장을 아웃퍼폼 하는 중(코스닥 +1.3% vs 삼현 +24%, 한국피아이엠 +22%, 한라캐스트 19% 등)\n: 공급망 확보 경쟁과 함께 미국의 대중 로봇 제재 공식화에 따른 수혜 기대감 지속\n:\n정밀금속 가공 기업이 업종을 상승을 주도. 상승 속 보이는 공통점은 ‘양산성”과 “고객 확보”\n: 휴머노이드용 정밀 금속 부품은 다품종 소량생산으로 진행. 즉, 물량 보전이 안되기 때문에 부품사 입장에서 단일 고객사 공"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83055",
-      "posted_at": "2026-12-10T14:28:19+09:00",
-      "views": 1900,
-      "url": "https://t.me/tazastock/83055",
-      "text": "드림컴트루~\n😎\n드림시큐리티 vi"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120911",
-      "posted_at": "2026-12-10T14:25:20+09:00",
-      "views": 1210,
-      "url": "https://t.me/YeouidoStory2/120911",
-      "text": "https://n.news.naver.com/mnews/article/079/0004218993?sid=103"
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21524",
       "posted_at": "2026-12-10T14:24:54+09:00",
-      "views": 2020,
+      "views": 7550,
       "url": "https://t.me/bornlupin/21524",
       "text": "클라우드플레어(\n$NET\n) 바클레이즈 글로벌 기술 컨퍼런스\n(26.12.10)\n① 해킹 및 내부 침해 루머 전면 부인\n\"해킹 루머는 근거가 전혀 없다(Zero Merit).\"\n클라우드플레어는 정상적으로 운영 중이며, 해킹당한 사실도 없고 이를 뒷받침하는 신뢰할 만한 보고도 없음.\n하루 약 2,800억 건의 사이버 위협과 1,000만 건 이상의 L7 DDoS 공격을 차단하는 것이 일상적인 업무.\n② 인터넷 시장점유율 25% → 30% 확대\n지난 실적 발표 당시 25%였던 시장점유율이 현재 보수적 기준으로도 30%까지 상승.\n최근 1"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83054",
-      "posted_at": "2026-12-10T14:24:51+09:00",
-      "views": 2060,
-      "url": "https://t.me/tazastock/83054",
-      "text": "개인정보 유출 예방 '긴급 기술지원' 가동…중소기업·공공기관 대상\nhttps://n.news.naver.com/mnews/article/079/0004218993?sid=103"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25265",
-      "posted_at": "2026-12-10T14:22:47+09:00",
-      "views": 1420,
-      "url": "https://t.me/FastStockNewsUSA/25265",
-      "text": "AI에 돈을 버는 기업은 많아졌지만, AI를 써서 돈을 더 버는 기업은 아직 많지 않음.\n지난 3년간 AI가 기업 생산성에 미친 영향을 조사한 결과, 약 83%의 기업이 생산성 개선 효과가 없었다고 응답했음. 5% 이상의 개선 효과를 경험한 기업은 약 3%에 불과함.\nAI 인프라 공급기업의 폭발적인 이익 성장과 실제 AI 도입 기업의 경제적 성과 사이에 상당한 괴리가 존재함.\n문제는 고금리 환경에서 생산성 개선이 지연될수록 AI 투자의 경제적 정당성을 입증하기 어려워진다는 점임.\nAI 관련주의 다음 상승을 정당화하는 것은 더 많은 "
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83053",
-      "posted_at": "2026-12-10T14:22:45+09:00",
-      "views": 2090,
-      "url": "https://t.me/tazastock/83053",
-      "text": "드림시큐리티 1분봉 , 아까 짧게 3% 전후로 먹을 자리는 나왔고\n다시 눌림 - 횡보 중\n크게 움직이지는 않는데 자리는 유지 중"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25264",
-      "posted_at": "2026-12-10T14:22:00+09:00",
-      "views": 1330,
-      "url": "https://t.me/FastStockNewsUSA/25264",
-      "text": "제목 : 스포티파이, 인력 5% 감축··’27년 추가 구조조정 추진                                                                                *연합인포맥스*\nCNBC는 “스포티파이 테크놀로지(NYS:SPOT)가 전체 인력의 약 5%를 감축하고, 일부 국가에서 ‘27년 추가 구조조정을 추진한다”고 보도했다.    “동사는 약 400명의 직원을 감원하기로 했다. 이와 별도로 일부 국가에서는 노사 협의 절차를 거쳐 ‘27년 약 250개 직무에 영향을 미칠 수있는 추가 조"
     },
     {
       "channel": "kwusa",
       "name": "키움증권 미국주식 톡톡",
       "post_id": "61916",
       "posted_at": "2026-12-10T14:18:14+09:00",
-      "views": 413,
+      "views": 1450,
       "url": "https://t.me/kwusa/61916",
       "text": "제목 : 사우스웨스트, 덴버에 美 최대 공항 라운지 건설 추진                                                                                   *연합인포맥스*\nCNBC는 “사우스웨스트 에어라인스(NYS:LUV)는 미국 콜로라도주 덴버 국제공항에 약 7만 제곱피트 규모의 공항 라운지를 건설할 계획이다”고 보도했다.   “신규 라운지는 사우스웨스트의 첫 라운지 네트워크인 &#39;아이콘&#39;의 일부로, 신용카드 제휴사 JP모건체이스(NYS:JPM)와 함께 추진된다”고"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71388",
-      "posted_at": "2026-12-10T14:14:47+09:00",
-      "views": 2340,
-      "url": "https://t.me/insidertracking/71388",
-      "text": "브리스톨마이어스스퀴브, 할리아 테라퓨틱스를 20억 달러에 인수하기 위한 협상이 상당히 진전된 단계에 있다는 보도."
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71387",
-      "posted_at": "2026-12-10T14:14:13+09:00",
-      "views": 2420,
-      "url": "https://t.me/insidertracking/71387",
-      "text": "국장 히트맵 (14:10 기준)\n🔴\n반도체 양전\n🔴\n전기·전자 양전\n🔴\n2차전지 양전\n🔴\n전력기기 대체로 양전\n🔴\n자동차 양전\n🔴\nIT 서비스 양전\n🔴\n화학 대체로 양전\n🔴\n유통 대체로 양전\n🔴\n금속 대체로 양전\n🔴\n증권 양전\n🔴\n건설 대체로 양전\n🔴\n전기·가스 대체로 양전\n🟡\n제약·바이오 혼조\n🟡\n방산 혼조\n🟡\n보험 혼조\n🟡\n통신 혼조\n🟡\n운송·창고 혼조\n🟡\n음식료·담배 혼조\n🟡\n오락·문화 혼조\n🔵\n금융지주 대체로 음전\n🔵\n은행 음전\n🔵\n조선 대체로 음전\n🔵\n기계·장비 대체로 음전\n🔵\n일반서비스 대체로 음전"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71385",
-      "posted_at": "2026-12-10T14:13:03+09:00",
-      "views": 2029,
-      "url": "https://t.me/insidertracking/71385",
-      "text": "🇺🇸\n미국 증시 프리마켓 브리핑\n📅\n2026년 12월 10일 (목요일)\n━━━━━━━━━━━━━━━━━━\n📊\n1. 미국 증시 선물 현황\n🔴\n다우: 50,405.10 (-0.65%)\n🔴\nS&P500: 7,204.90 (-0.73%)\n🔴\n나스닥100: 26,549.70 (-1.13%)\n🔴\n러셀2000: 2,718.10 (-0.61%)\n🟢\nVIX: 21.03 (+2.35%)\n━━━━━━━━━━━━━━━━━━\n📅\n2. 주요 경제지표 및 연준 일정\n금일 12월 10일(목) | 한국시간\n• 오후 22:30 — 근원 소비자물가지수 (MoM, 1"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71384",
-      "posted_at": "2026-12-10T14:08:53+09:00",
-      "views": 1790,
-      "url": "https://t.me/insidertracking/71384",
-      "text": "🌎\n글로벌 뉴스 브리핑 - 2026년 12월 10일\n오전 6시~오후 2시 기준\n━━━━━━━━━━━━━━\n🇺🇸\n아메리카\n• 미국 하원은 중국산 자동차의 미국 시장 진입을 금지하는 법안을 통과.\n• 미국 상원은 정부 셧다운 방지를 위한 예산안 처리에 실패. 공화당의 연내 대규모 종합 법안 처리 계획에도 차질 발생.\n• 미국 하원은 대통령, 부통령, 연방의회 의원 및 연방대법관의 개별 주식 신규 매수를 금지하는 법안을 통과. 기존 보유 주식의 강제 매각 의무는 없으며, 법제화를 위해 상원 승인 필요.\n• 트럼프 대통령은 백악관 AI 태"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120910",
-      "posted_at": "2026-12-10T14:05:20+09:00",
-      "views": 3110,
-      "url": "https://t.me/YeouidoStory2/120910",
-      "text": "https://www.junggi.co.kr/news/articleView.html?idxno=38843"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83052",
-      "posted_at": "2026-12-10T14:03:46+09:00",
-      "views": 3150,
-      "url": "https://t.me/tazastock/83052",
-      "text": "나스닥 선물 1분봉"
     },
     {
       "channel": "kwusa",
       "name": "키움증권 미국주식 톡톡",
       "post_id": "61915",
       "posted_at": "2026-12-10T14:03:06+09:00",
-      "views": 2220,
+      "views": 6040,
       "url": "https://t.me/kwusa/61915",
       "text": "제목 : 스포티파이, 인력 5% 감축··’27년 추가 구조조정 추진                                                                                *연합인포맥스*\nCNBC는 “스포티파이 테크놀로지(NYS:SPOT)가 전체 인력의 약 5%를 감축하고, 일부 국가에서 ‘27년 추가 구조조정을 추진한다”고 보도했다.    “동사는 약 400명의 직원을 감원하기로 했다. 이와 별도로 일부 국가에서는 노사 협의 절차를 거쳐 ‘27년 약 250개 직무에 영향을 미칠 수있는 추가 조"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83051",
-      "posted_at": "2026-12-10T14:02:13+09:00",
-      "views": 3180,
-      "url": "https://t.me/tazastock/83051",
-      "text": "요새 시장 힘든게 한눈 팔면 꿀밤 맞음"
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48023",
       "posted_at": "2026-12-10T14:01:56+09:00",
-      "views": 2180,
+      "views": 6070,
       "url": "https://t.me/corevalue/48023",
       "text": "최근 두 달간 핀테크 40곳 해킹 피해... 60억원 무단이체\nhttps://www.hankyung.com/article/202612101753i"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25263",
-      "posted_at": "2026-12-10T14:01:09+09:00",
-      "views": 1880,
-      "url": "https://t.me/FastStockNewsUSA/25263",
-      "text": "엔스케일, 자금 조달 지연으로 앤트로픽향 데이터센터 건설 일시 중단\n■ 데이터센터 건설 일시 중단\n: 미국 웨스트버지니아주 모나크 컴퓨트 캠퍼스의 건설 작업을 단계적으로 축소한다고 발표\n: 2027년 1분기 프로젝트 자금 조달 완료를 예상하며, 이후 건설을 재개하고 속도를 높일 계획\n■ 프로젝트 자금 조달 차질\n: 엔비디아와 첫 460MW 규모 시설의 전력 및 건설 관련 신용 지원을 협상 중이나 당초 예상보다 장기화. 아직 계약 미체결 상태\n: 엔스케일은 2027년 2월까지 데이터센터 건설 및 GPU 구매에 필요한 자금을 확보해야 "
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83050",
-      "posted_at": "2026-12-10T14:01:07+09:00",
-      "views": 3150,
-      "url": "https://t.me/tazastock/83050",
-      "text": ""
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25262",
-      "posted_at": "2026-12-10T14:00:56+09:00",
-      "views": 1880,
-      "url": "https://t.me/FastStockNewsUSA/25262",
-      "text": "바클레이즈는 연준의 금리 인상 사이클이 2027년 3월까지 지속될 것으로 예상합니다.\n연준이 금리를 인상하고 추가적인 통화 긴축을 시사한 후,\n바클레이즈는 연준이 내년 1월 금리 인상을 예상했던 기존 전망에서 3월에 25bp 금리 인상을 단행할 것으로 예상한다고 밝혔습니다.\n바클레이즈는 보고서에서 연준이 2028년 말까지 두 차례 금리 인하를 단행하기 전까지 장기간 금리를 동결할 것으로 예상한다고 덧붙였습니다."
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83049",
-      "posted_at": "2026-12-10T13:58:52+09:00",
-      "views": 3150,
-      "url": "https://t.me/tazastock/83049",
-      "text": "3거래일 연속 밑꼬리 만들고 더 밀리지는 않음, 드림시큐리티"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120909",
-      "posted_at": "2026-12-10T13:58:21+09:00",
-      "views": 2020,
-      "url": "https://t.me/YeouidoStory2/120909",
-      "text": "https://www.datatooza.com/article/202612101346482303197fd7ab08_80"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120908",
-      "posted_at": "2026-12-10T13:58:18+09:00",
-      "views": 1870,
-      "url": "https://t.me/YeouidoStory2/120908",
-      "text": "씨메스로보틱스, 삼성家 레인보우로보틱스와 양팔 로봇 협력…200억 조달해 휴머노이드 양산 대응\nhttps://www.financialpost.co.kr/news/articleView.html?idxno=306115"
     },
     {
       "channel": "kwusa",
       "name": "키움증권 미국주식 톡톡",
       "post_id": "61914",
       "posted_at": "2026-12-10T13:48:08+09:00",
-      "views": 749,
+      "views": 1410,
       "url": "https://t.me/kwusa/61914",
       "text": "제목 : 로빈후드, 과도한 주가 하락에 매수 기회  파이퍼 샌들러                                                                                *연합인포맥스*\n파이퍼 샌들러는 로빈후드 마켓츠(NAS:HOOD)에 대한 투자의견을 비중확대로 유지하고, 목표주가를 145달러에서 110달러로 하향 조정했다.   패트릭 몰리 애널리스트는 “최근 동사 주가 하락이 과도하다. 투자자들에게 매수 기회가 될 수 있다”고 언급했다.   “개인투자자의 거래 참여가 둔화할 수 있다는 우려가"
     },
@@ -249,88 +1302,34 @@
       "name": "그로쓰리서치",
       "post_id": "31928",
       "posted_at": "2026-12-10T13:46:16+09:00",
-      "views": 1390,
+      "views": 2900,
       "url": "https://t.me/growthresearch/31928",
       "text": "💻\n두산, SK실트론 M&A '9부 능선' 넘었다\nhttps://www.fnnews.com/news/202612100806433372\n📌\nSK실트론 인수 막바지 진입\n한국을 포함한 각국 경쟁당국의 심사에 문제없이 통과\n미국 외국인투자심의위원회(CFIUS) 승인만 남은 상황\n인수에 필요한 2조 5,000억 원 규모의 금융 패키지도 마련\n📌\nSK실트론 인수 구조 및 일정\n• 인수 지분: SK 보유 지분 70.6%\n• 인수 금액: 2조 3,000억 원\n• 계약금: 인수 금액의 10% 지급 완료\n• 잔금 납입 예정일: 2027년 1월 31"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25261",
-      "posted_at": "2026-12-10T13:36:42+09:00",
-      "views": 1850,
-      "url": "https://t.me/FastStockNewsUSA/25261",
-      "text": "팔로알토 네트웍스(PANW) CEO CNBC 인터뷰\n니케시 아로라 CEO: “암호체계 전환은 Y2K 사태에 버금가는 대규모 작업이 될 것”\nAI가 기존 암호체계에 미치는 위험이 커지면서 JP모건과 IBM의 CEO를 비롯한 주요 기업 경영진이 백악관 사이버보안 원탁회의에 참석할 예정. 최근 이러한 우려가 사이버보안 관련주들의 상승을 견인하고 있음.\n1. 최첨단 AI 모델이 기존 암호체계를 무력화할 가능성\n오픈AI와 앤트로픽은 널리 사용되는 암호체계의 기반이 되는 수학적 원리에서 취약점을 발견한 것으로 알려짐.\n차세대 AI 모델이 암호"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120907",
-      "posted_at": "2026-12-10T13:35:58+09:00",
-      "views": 2290,
-      "url": "https://t.me/YeouidoStory2/120907",
-      "text": "https://yeouidonews.com/p/997321"
     },
     {
       "channel": "kwusa",
       "name": "키움증권 미국주식 톡톡",
       "post_id": "61913",
       "posted_at": "2026-12-10T13:33:10+09:00",
-      "views": 1070,
+      "views": 1870,
       "url": "https://t.me/kwusa/61913",
       "text": "제목 : 리비안, 앤트로픽 AI 도입 및 신규 자율주행 기술 공개                                                                                  *연합인포맥스*\nCNBC는 “리비안 오토모티브(NAS:RIVN)는 앤트로픽(NAS:ANT)의 인공지능(AI) 모델 클로드를 차량용 음성 비서에 통합하고, 새로운 자율주행보조 기술을 공개했다”고 보도했다.   “리비안은 목적지를 설정하면 도심 도로와 교차로, 고속도로 등을 주행하는 &#39;포인트 투 포인트&#39; 기능을 공"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83048",
-      "posted_at": "2026-12-10T13:31:06+09:00",
-      "views": 3570,
-      "url": "https://t.me/tazastock/83048",
-      "text": ""
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83047",
-      "posted_at": "2026-12-10T13:28:44+09:00",
-      "views": 3600,
-      "url": "https://t.me/tazastock/83047",
-      "text": "등등"
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48022",
       "posted_at": "2026-12-10T13:27:02+09:00",
-      "views": 3270,
+      "views": 6530,
       "url": "https://t.me/corevalue/48022",
       "text": "SFA반도체\n(036540)\n실적 추이 및 전망\n작성일: 2026.12.09\n작성자: 삼성증권 (박세웅)\n투자의견: 매수 (BUY)\n목표주가: 12,000원 (유지)\n작성일 주가: 8,070원\n목표주가 수익률: +48.7%\n- 범용 메모리 외주 확대와 HBM 전환에 따른 고마진 디램 테스트 외주 비중 확대로 구조적 실적 개선 기대\n- 필리핀 공장의 DDR5 테스트 외주 물량 증가로 4Q26 분기 흑자전환 및 2027년 가파른 실적 턴어라운드 전망\n자세히보기 (원문 1p)\nhttps://www.butler.works/ko/compan"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83046",
-      "posted_at": "2026-12-10T13:26:16+09:00",
-      "views": 3540,
-      "url": "https://t.me/tazastock/83046",
-      "text": "미국, 중국산 로봇 규제 휴머노이드 넘어 AMR·AGV까지 확대\nhttps://www.irobotnews.com/news/articleView.html?idxno=50045"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120906",
-      "posted_at": "2026-12-10T13:22:00+09:00",
-      "views": 2480,
-      "url": "https://t.me/YeouidoStory2/120906",
-      "text": "https://www.thelec.kr/news/articleView.html?idxno=66644"
     },
     {
       "channel": "kwusa",
       "name": "키움증권 미국주식 톡톡",
       "post_id": "61912",
       "posted_at": "2026-12-10T13:18:09+09:00",
-      "views": 859,
+      "views": 1370,
       "url": "https://t.me/kwusa/61912",
       "text": "제목 : 펩시코, 美 경영진 개편 및 식품·음료 공급망 통합 계획 중단                                                                           *연합인포맥스*\nCNBC는 “펩시코(NAS:PEP)가 북미 사업의 경쟁력을 회복하기 위해 미국 식품&middot;음료 부문 경영진을 개편하고, 양 사업의 공급망 통합 계획을 중단한다”고 보도했다.   “동사는 미국 식품 부문 책임자로 마이클 포초를, 음료 부문 책임자로 브라이언 샌티를 각각 임명했다. 또한 카일 폴코너를 미국 최고상"
     },
@@ -339,25 +1338,16 @@
       "name": "가치투자클럽",
       "post_id": "48021",
       "posted_at": "2026-12-10T13:17:09+09:00",
-      "views": 2790,
+      "views": 5010,
       "url": "https://t.me/corevalue/48021",
       "text": "■ 국내 휴머노이드 밸류체인(iM증권)\n현대차, LG, 삼성전자\n정리 가장 잘되어있는 자료네요.\n저장해두시면 될듯싶슴다"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120905",
-      "posted_at": "2026-12-10T13:12:28+09:00",
-      "views": 4040,
-      "url": "https://t.me/YeouidoStory2/120905",
-      "text": "https://www.irobotnews.com/news/articleView.html?idxno=50045"
     },
     {
       "channel": "growthresearch",
       "name": "그로쓰리서치",
       "post_id": "31927",
       "posted_at": "2026-12-10T13:10:17+09:00",
-      "views": 1930,
+      "views": 3230,
       "url": "https://t.me/growthresearch/31927",
       "text": "✅\nEU, 영구자석·인버터 '중국 의존' 줄인다… 영구자석 92%가 한 나라에서\nhttps://www.koreaittimes.com/news/articleView.html?idxno=160009\nEU 집행위원회가 12월 9일 공급망 다변화 정책 패키지\n'DiversifyEU'를 발표\n로봇·전기차·재생에너지의 핵심 부품인 영구자석과 인버터를 우선 분야로 꼽았는데요, 빠르면\n2027년 중반부터 관련 조치가 시행\n될 수 있습니다.\n📌\n희토류 수입 88%, 영구자석 92%가 단일 공급처\n영구자석은 산업용 로봇 서보모터, 전기차 구동모터, "
     },
@@ -366,268 +1356,70 @@
       "name": "Yeouido Lab",
       "post_id": "39312",
       "posted_at": "2026-12-10T13:08:54+09:00",
-      "views": 2430,
+      "views": 4800,
       "url": "https://t.me/Yeouido_Lab/39312",
       "text": ".\n■ 올 가을 이미 독일 자동차 기업과 톤당 4억에 계약\nhttps://news.einfomax.co.kr/news/articleView.html?idxno=4437143\n#제이에스링크"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120904",
-      "posted_at": "2026-12-10T13:08:28+09:00",
-      "views": 2510,
-      "url": "https://t.me/YeouidoStory2/120904",
-      "text": "https://www.datatooza.com/article/202612101251442990afd33d0cda_80"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83045",
-      "posted_at": "2026-12-10T13:07:52+09:00",
-      "views": 3780,
-      "url": "https://t.me/tazastock/83045",
-      "text": "시장 반등하니 다시 로봇주 움직임"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120903",
-      "posted_at": "2026-12-10T13:05:13+09:00",
-      "views": 2380,
-      "url": "https://t.me/YeouidoStory2/120903",
-      "text": "https://n.news.naver.com/mnews/article/003/0014375247?rc=N&ntype=RANKING&sid=104"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61911",
-      "posted_at": "2026-12-10T13:03:08+09:00",
-      "views": 2490,
-      "url": "https://t.me/kwusa/61911",
-      "text": "제목 : 팔로알토 CEO, 양자내성암호 전환에 보안 수요 급증 전망                                                                                *연합인포맥스*\n팔로알토 네트웍스(NAS:PANW)의 니케시 아로라 CEO는 “양자컴퓨팅 시대에 대비한 양자내성암호(PQC) 전환이 대규모 보안 투자 수요를 창출할 전망이다”고 언급했다.   “기존 암호화 체계를 양자내성암호로 바꾸는 작업이 인터넷에 연결된 하드웨어와 소프트웨어 전반에 걸쳐 진행돼야 한다”고 설명했다.   이어"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25258",
-      "posted_at": "2026-12-10T13:02:43+09:00",
-      "views": 2720,
-      "url": "https://t.me/FastStockNewsUSA/25258",
-      "text": ">>미 연준은 내년 두 차례 금리 인상을 전망? Citi는 오히려 세 차례 금리 인하 예상\n•미 연준의 점도표는 기준금리 4.6%와 추가 긴축 가능성을 시사하고 있지만, Citi는 1월 금리 정점을 예상하며 연간 세 차례 금리 인하를 통해 기준금리가 3.50%까지 내려갈 것으로 전망\n•Citi는 근원 인플레이션의 파급 효과가 기존 우려보다 훨씬 제한적이라고 판단함. GDP 성장률은 2026년 2.5%에서 2027년 2.3%로 둔화될 것으로 예상\n•한편 현재의 금리 인상은 신호를 보내기 위한 성격의 금리 인상이며, 디스인플레이션이 완"
     },
     {
       "channel": "growthresearch",
       "name": "그로쓰리서치",
       "post_id": "31926",
       "posted_at": "2026-12-10T12:57:55+09:00",
-      "views": 1780,
+      "views": 3110,
       "url": "https://t.me/growthresearch/31926",
       "text": "✅\n1조원대 제2우주센터, 고흥 확정…2035년 이후 연 20회 이상 발사\nhttps://www.kukinews.com/article/view/kuk202612100106\n📌\n나로우주센터 옆 250만 평, 로켓 회수해 다시 쏘는 발사장\n9일 국가우주위원회, 제주 중문 해상 대신 고흥 봉래면 선택\n발사패드는 중·대형 3개, 민간 소형 4개 등 총 7개\n재사용 로켓\n이 내려앉을 육상착륙장과 연소시험시설도 조성\n📌\n착공은 2030년, 돈은 로켓 개발에 먼저 풀린다\n2027년 사업 심사 → 2028년 보상 → 2030년 착공 → 2034년"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83044",
-      "posted_at": "2026-12-10T12:56:01+09:00",
-      "views": 3870,
-      "url": "https://t.me/tazastock/83044",
-      "text": ""
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39309",
       "posted_at": "2026-12-10T12:55:49+09:00",
-      "views": 5280,
+      "views": 8510,
       "url": "https://t.me/Yeouido_Lab/39309",
       "text": "EU, 중국산 영구자석·인버터 의존 줄인다…한국 제조업에 새 기회\nhttps://www.koreaittimes.com/news/articleView.html?idxno=160009\nEU, 대체 영구자석 공급망에 5000만 유로 지원 추진\nEU 집행위원회는 2027년 단일 공급국에 의존하지 않는 희토류 영구자석의 구매를 촉진하기 위해 5000만 유로 규모의 가격 지원 제도를 마련할 계획이다. 희토류 금속화 공정 등 생산 역량 강화를 위해 연구개발 프로그램인 호라이즌 유럽(Horizon Europe)을 통해 2500만 유로 규모의 별도"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120902",
-      "posted_at": "2026-12-10T12:52:30+09:00",
-      "views": 2380,
-      "url": "https://t.me/YeouidoStory2/120902",
-      "text": "https://www.koreaittimes.com/news/articleView.html?idxno=160009"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25257",
-      "posted_at": "2026-12-10T12:52:12+09:00",
-      "views": 2700,
-      "url": "https://t.me/FastStockNewsUSA/25257",
-      "text": "팔로알토 CEO \"양자내성암호 전환은 Y2K\"\n아로라 수요일 CNBC의 '스쿼크 온 더 스트리트'에 출연해 \"암호 체계를 바꾸는 일은 Y2K 사태 같은 일이 될 것\"이라고 말했다.\n2000년이 시작되면 컴퓨터가 멈출 것이라며 광범위한 공포가 퍼졌던 Y2K 때와 이번 흐름이 비슷하다는 뜻이다.\n그는 \"인터넷에 연결된 모든 하드웨어와 소프트웨어 전반에 걸쳐 엄청난 노력이 들 것\"이라고 말했다.\n→ 사이버보안, Y2K 이벤트 급이라는 기대감 형성 중\nhttps://www.cnbc.com/2026/12/09/palo-alto-post-qu"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61910",
-      "posted_at": "2026-12-10T12:52:06+09:00",
-      "views": 927,
-      "url": "https://t.me/kwusa/61910",
-      "text": "제목 : 오픈AI, 챗GPT 유해 대화 차단 및 계정 접근 제한 등 안전조치 강화                                                                      *연합인포맥스*\nCNBC는 “오픈AI는 챗GPT에서 폭력 위험이 감지되는 대화를 조기에 차단하고, 필요할 경우 계정 접근을 일시적으로 제한하는 새로운 안전조치를 도입했다”고 보도했다.   “이번 조치는 폭력과 관련한 우려가 지속적으로 나타나는 대화에 경고를 표시하거나 대화를 종료하는 방식으로 작동한다”고 설명했다.   이어 “기존"
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21523",
       "posted_at": "2026-12-10T12:49:52+09:00",
-      "views": 8690,
+      "views": 16000,
       "url": "https://t.me/bornlupin/21523",
       "text": "팔로알토 네트웍스(PANW) CEO CNBC 인터뷰\n니케시 아로라 CEO: “암호체계 전환은 Y2K 사태에 버금가는 대규모 작업이 될 것”\nAI가 기존 암호체계에 미치는 위험이 커지면서 JP모건과 IBM의 CEO를 비롯한 주요 기업 경영진이 백악관 사이버보안 원탁회의에 참석할 예정. 최근 이러한 우려가 사이버보안 관련주들의 상승을 견인하고 있음.\n1. 최첨단 AI 모델이 기존 암호체계를 무력화할 가능성\n오픈AI와 앤트로픽은 널리 사용되는 암호체계의 기반이 되는 수학적 원리에서 취약점을 발견한 것으로 알려짐.\n차세대 AI 모델이 암호"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61909",
-      "posted_at": "2026-12-10T12:42:05+09:00",
-      "views": 948,
-      "url": "https://t.me/kwusa/61909",
-      "text": "제목 : 비트코인, 구글 보고서에 양자컴퓨팅 위협 우려 완화...$5만 회복                                                                        *연합인포맥스*\nCNBC는 “알파벳(NAS:GOOG, GOOGL) 산하 구글 연구진의 양자컴퓨팅 관련 보고서가 비트코인 보안에 대한 시장의 우려를 완화하면서 비트코인가격이 5만 달러를 회복했다”고 보도했다.   “구글 퀀텀 인공지능(AI)과 스웨덴 왕립공과대학 연구진은 비트코인의 개인키를 해독하는 데 필요한 계산 자원을 추정했다”고"
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48020",
       "posted_at": "2026-12-10T12:40:57+09:00",
-      "views": 4220,
+      "views": 6540,
       "url": "https://t.me/corevalue/48020",
       "text": "https://naver.me/FXnBJje8"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25256",
-      "posted_at": "2026-12-10T12:34:10+09:00",
-      "views": 2720,
-      "url": "https://t.me/FastStockNewsUSA/25256",
-      "text": "씨티:\n미국 경제\nFOMC – 지금의 매파적 기조는 향후 비둘기파적 전환을 의미한다 (앤드류 홀렌호스트)\n25bp(0.25%p) 금리 인상은 시장에서 충분히 예상되었던 바이나, ‘점도표(dots)’와 워시(Warsh) 의장의 발언은 컨센서스(시장 예상치)보다 더 매파적이었다. 그러나 정책 금리가 이미 미국 성장의 핵심 동력인 AI 관련 투자를 둔화시킬 만한 수준에 도달함에 따라, 시장은 이제 추가적인 금리 인상을 선반영하기를 꺼리고 있다. 당사는 내년 1월에도 25bp 금리 인상이 단행될 것으로 계속 전망하지만, 인플레이션이 둔화되"
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66519",
       "posted_at": "2026-12-10T12:25:33+09:00",
-      "views": 2660,
+      "views": 5610,
       "url": "https://t.me/gaoshoukorea/66519",
       "text": ">>미국 주식시장은 Capex와 이익 전망 하향을 얼마나 반영했나? (중국 화타이)   •화타이증권은 주가에서 역산한 바이사이드 측 기대치를 기준으로 볼 때, 미국 주식시장은 기술 하드웨어 업종의 이익과 Capex가 더 빠르게 하향 조정될 가능성을 이미 반영했다고 판단. 즉 향후 셀사이드의 실적 전망 하향 조정이 반드시 주가의 추가 급락으로 이어지는 것은 아닐것  •필라델피아 반도체지수의 2027년 EPS 증가율은 28.7%로, 셀사이드 애널리스트들의 전망치의…"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61908",
-      "posted_at": "2026-12-10T12:25:10+09:00",
-      "views": 1300,
-      "url": "https://t.me/kwusa/61908",
-      "text": "제목 : 알파벳, 기업용 AI 에이전트 ‘미니’ 출시··AI 에이전트 경쟁 본격화                                                                  *연합인포맥스*\nCNBC는 “알파벳(NAS:GOOG, GOOGL) 산하 구글이 기업용 인공지능(AI) 에이전트인 ‘미니’를 공개했다”고 보도했다.   “미니는 직원들이 반복적으로 수행하는 업무를 맡아 여러 애플리케이션과 시스템에서 작업을 처리하는 AI 협업 도구다”고 설명했다.   이어 “구글 워크스페이스에 통합되며, 사용자는 단계별 지"
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66518",
       "posted_at": "2026-12-10T12:24:51+09:00",
-      "views": 2460,
+      "views": 5140,
       "url": "https://t.me/gaoshoukorea/66518",
       "text": ">>미국 주식시장은 Capex와 이익 전망 하향을 얼마나 반영했나? (중국 화타이)\n•화타이증권은 주가에서 역산한 바이사이드 측 기대치를 기준으로 볼 때, 미국 주식시장은 기술 하드웨어 업종의 이익과 Capex가 더 빠르게 하향 조정될 가능성을 이미 반영했다고 판단. 즉 향후 셀사이드의 실적 전망 하향 조정이 반드시 주가의 추가 급락으로 이어지는 것은 아닐것\n•필라델피아 반도체지수의 2027년 EPS 증가율은 28.7%로, 셀사이드 애널리스트들의 전망치의 절반에도 미치지 못함. 클라우드 서비스 기업들의 Capex 증가율은 36%로 "
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120901",
-      "posted_at": "2026-12-10T12:22:16+09:00",
-      "views": 2660,
-      "url": "https://t.me/YeouidoStory2/120901",
-      "text": "https://www.datatooza.com/article/202612101214356279afd33d0cda_80"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120900",
-      "posted_at": "2026-12-10T12:22:03+09:00",
-      "views": 2570,
-      "url": "https://t.me/YeouidoStory2/120900",
-      "text": "https://www.tokenpost.kr/news/cryptocurrency/452542"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71383",
-      "posted_at": "2026-12-10T12:05:32+09:00",
-      "views": 5860,
-      "url": "https://t.me/insidertracking/71383",
-      "text": "💡\n💡\n💡\n12월 10일 미국 연방의회 민주당 의원들이 인공지능(AI) 특별합동위원회 신설을 추진 중.\n미시간주 민주당 소속 엘리사 슬롯킨 상원의원은 수요일 저녁 소셜미디어를 통해 민주당 상원의원들이 관련 절차에 착수했다고 밝힘.\n슬롯킨 의원은 “이번 표결을 통해 미국 국민에게 강력한 메시지를 전달했습니다. 미국 경제와 국가안보를 보호하기 위해 실효성 있는 AI 규제 체계를 마련해 달라는 국민들의 절박한 요구를 들었습니다. 찬성표를 던진 동료 의원들에게 감사하며, 내년 1월 초 공화당 상원의원들과 하원의 지지를 확보하기를 기대합니다"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71382",
-      "posted_at": "2026-12-10T12:03:47+09:00",
-      "views": 5570,
-      "url": "https://t.me/insidertracking/71382",
-      "text": "일정에 정통한 관계자에 따르면 캐시 파텔 FBI 국장은 목요일 버지니아주 콴티코에 위치한 FBI 아카데미에서 트럼프 대통령과 함께 공식 행사에 참석할 예정이며, 이 자리에서 명예 특별수사관으로 임명될 전망.\n???"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71381",
-      "posted_at": "2026-12-10T11:57:34+09:00",
-      "views": 4700,
-      "url": "https://t.me/insidertracking/71381",
-      "text": "JPM 2027, 1월 11일-14일 개최\nAI 섹션은 독립적인 산업의 핵심 축으로 나누어 1월 13일 발표\nKey note는\n11일 Open AI, 연사 그렉\n13일 microsoft ai, 연사는 술레이만\n첫날 빅파마들 발표하는 날인데 키 메신저가 openAI라는 점도 인상적\n이번 JPM은 AI가 제약·바이오 산업 내 기술 트렌드에서 나아가\n산업의 생산함수와 가치 배분 구조 자체를 바꾸는 변수일지 확인하는 용도\n로 보셔야할 것 같습니당\n저도 이번에는 pharma들 발표 하나하나를 트래킹하며 개별 기업에 집중하는 보고서 대신, J"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71380",
-      "posted_at": "2026-12-10T11:52:07+09:00",
-      "views": 4490,
-      "url": "https://t.me/insidertracking/71380",
-      "text": "이걸로 이제 코드는 끝!"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71377",
-      "posted_at": "2026-12-10T11:51:55+09:00",
-      "views": 4430,
-      "url": "https://t.me/insidertracking/71377",
-      "text": "[ MUSE 초대 코드 공유]\nMuse는 그냥 챗봇이 아니라, 자기 컴퓨터를 가지고 일을 대신 처리해주는 개인 AI 에이전트예요. 승인만 해주면 이메일, 캘린더 같은 앱도 관리해줘요.\n🎁\n혜택\n아래 코드로 가입하면 가입한 분도, 저도 각각 Muse 토큰 10억개를 받아요. 한쪽만 받는 게 아니라 둘 다 10억개씩이에요.\n✅\n받는 방법\n1. 아래 링크에서 Muse에 가입하기\nhttps://muse.ai/join\n2. 가입 후 48시간 안에 설정 > Redeem token으로 들어가기\n3. 코드 입력하기\n코드 모음 (클릭하면 복사됩니다"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25255",
-      "posted_at": "2026-12-10T11:49:18+09:00",
-      "views": 3640,
-      "url": "https://t.me/FastStockNewsUSA/25255",
-      "text": "일정이 밀렸을 뿐이지 셧다운은 연례행사(정부 셧다운이 어쩌다 연례행사가 돼버린)\n매년 9-10월에 하던거 12월에 하는 것일 뿐\n11일까지 잘 마무리하길\n------\n[미국 하원, 셧다운 방지 임시예산안 통과…상원 절차 표결 부결로 불확실성 지속]\n* 하원 임시예산안 통과\n- 미국 하원은 12월 9일 찬성 344표, 반대 74표로 임시예산안(CR) 통과\n- 연방정부 운영 예산을 2027년 3월 19일까지 기존 수준으로 연장하는 내용\n- 군사시설 건설, 보훈부 및 입법부의 예산은 2027년 9월까지 확보\n- 국방수권법(NDAA)과 농"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25254",
-      "posted_at": "2026-12-10T11:48:57+09:00",
-      "views": 3450,
-      "url": "https://t.me/FastStockNewsUSA/25254",
-      "text": "속보: 네타냐후의 측근인 모셰 페이글린은 내일 아이젠코트 신임 정부에 항의하기 위해 예비군을 포함한 모든 이스라엘 국민에게 도로를 봉쇄하고 전국적인 시위를 벌일 것을 촉구했습니다. 그는 \"공공질서를 파괴하지 않고는 효과적인 시위가 없다. 도로를 봉쇄하고 전국을 마비시켜야 한다. 나는 이스라엘 방위군과 예비군이 동참할 것을 촉구한다\"고 말했습니다. 이는 벤 그비르가 \"우리는 나라를 마비시킬 것이다\"라고 선언한 직후에 나온 발언입니다.  오 미친놈.."
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25253",
-      "posted_at": "2026-12-10T11:48:33+09:00",
-      "views": 3420,
-      "url": "https://t.me/FastStockNewsUSA/25253",
-      "text": "속보: 네타냐후의 측근인 모셰 페이글린은 내일 아이젠코트 신임 정부에 항의하기 위해 예비군을 포함한 모든 이스라엘 국민에게 도로를 봉쇄하고 전국적인 시위를 벌일 것을 촉구했습니다. 그는 \"공공질서를 파괴하지 않고는 효과적인 시위가 없다. 도로를 봉쇄하고 전국을 마비시켜야 한다. 나는 이스라엘 방위군과 예비군이 동참할 것을 촉구한다\"고 말했습니다. 이는 벤 그비르가 \"우리는 나라를 마비시킬 것이다\"라고 선언한 직후에 나온 발언입니다.\n오 미친놈.."
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66516",
       "posted_at": "2026-12-10T11:47:44+09:00",
-      "views": 3280,
+      "views": 4970,
       "url": "https://t.me/gaoshoukorea/66516",
       "text": "피지컬 AI 사이클은 옵니다"
     },
@@ -636,25 +1428,16 @@
       "name": "재야의 고수들",
       "post_id": "66515",
       "posted_at": "2026-12-10T11:46:55+09:00",
-      "views": 2450,
+      "views": 3900,
       "url": "https://t.me/gaoshoukorea/66515",
       "text": "[국민성장펀드 年 40조원 투자···피지컬AI·로봇 등 6대 분야 집중]\n:\n국민성장펀드가 내년 연간 지원 규모를 40조원 이상으로 확대하고 피지컬AI·로봇·AI보안 등 6대 분야에 자금을 집중\n: 국민성장펀드의 연간 공급 목표는 기존 30조원에서 40조원 이상으로 증가. 5년간 총 공급 규모는 200조원으로 확대\n: 지원 방식별로는 직접투자를 3조원에서 5조원으로, 간접투자를 7조원에서 10조원으로 확대\n: 금융위는 적기 자금 지원이 필요한 제3차 주력 프로젝트도 공개\n: 선정 분야는 △피지컬AI △로봇 △AI보안 △AI 인프라 "
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83043",
-      "posted_at": "2026-12-10T11:44:40+09:00",
-      "views": 4190,
-      "url": "https://t.me/tazastock/83043",
-      "text": "오전장 테마동향\n📌\n테마 동향 주요 테마\n😶\n강세 테마\n캐릭터상품, 전자결제(전자화폐), 귀금속(금/은), 딥페이크(deepfake), NI(네트워크통합), 웹툰, 지역화폐, 반도체 대표주(생산), 스테이블코인, 핀테크(FinTech), 뉴로모픽 반도체, 퓨리오사AI, IT 대표주, 게임, 피지컬 AI/휴머노이드 로봇, SI(시스템통합), 증강현실(AR), 면세점, 애플페이, 마이데이터, 엔젤산업, 재택근무/스마트워크, 메타버스(Metaverse), 쿠팡(coupang), S7(삼성전자/SK하이닉스 등), 무선충전기술, 보안주(정보"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39308",
       "posted_at": "2026-12-10T11:41:28+09:00",
-      "views": 3370,
+      "views": 4340,
       "url": "https://t.me/Yeouido_Lab/39308",
       "text": "보안주 시황"
     },
@@ -663,7 +1446,7 @@
       "name": "Yeouido Lab",
       "post_id": "39306",
       "posted_at": "2026-12-10T11:38:20+09:00",
-      "views": 3550,
+      "views": 4650,
       "url": "https://t.me/Yeouido_Lab/39306",
       "text": "✅\n아이티센엔텍(+18.64%)\n❗️\n52주 최대 거래량  돌파를 이어가는 중\n거래대금 : 254억\n시가총액 : 1,385억\n- 현재가 : 10,630원\n(2026-12-10 11:37 기준)"
     },
@@ -672,259 +1455,79 @@
       "name": "Yeouido Lab",
       "post_id": "39307",
       "posted_at": "2026-12-10T11:38:20+09:00",
-      "views": 3740,
+      "views": 4860,
       "url": "https://t.me/Yeouido_Lab/39307",
       "text": "✅\n아이티센엔텍(+18.64%)\n- 최근 장중 22%대 급등세를 보이며 주목받고 있는 상황.\n- 주요 공공사업 수주와 디지털 혁신 사업 강화에 따른 성장 기대감.\n* 증권사 보고서(최근 1개월) - 2건\n2026-11-19 [밸류파인더]전우빈\n- 투자의견 : --(-)\n- PBR 말고 PER이 1.7배..., 수주 확대와 실적 성장을 동시에 맞이한 구간(4페이지)\n2026-11-16 [유진투자증권]박종선\n- 투자의견 : --(-)\n- 3Q26 Review: 수익성 개선 지속. 절대적 저평가주(8페이지)\n📊\n최근실적(매출/영업익/순익"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120898",
-      "posted_at": "2026-12-10T11:32:49+09:00",
-      "views": 2890,
-      "url": "https://t.me/YeouidoStory2/120898",
-      "text": "https://yeouidonews.com/news/26?ref=p83f841fc12bfb&from=copy"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71376",
-      "posted_at": "2026-12-10T11:31:58+09:00",
-      "views": 6900,
-      "url": "https://t.me/insidertracking/71376",
-      "text": "미국 상원이 정부 예산안을 통과시키지 못함."
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66513",
       "posted_at": "2026-12-10T11:26:31+09:00",
-      "views": 3420,
+      "views": 4830,
       "url": "https://t.me/gaoshoukorea/66513",
       "text": "소붐온!\n소비재의 붐은 온다\n🔥"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120897",
-      "posted_at": "2026-12-10T11:26:08+09:00",
-      "views": 2940,
-      "url": "https://t.me/YeouidoStory2/120897",
-      "text": "중국 휴머노이드..언제 따라가냐..\nhttps://youtube.com/shorts/6wlVU2KJkkA?si=4UMAQYX8cQkSGkKd"
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66512",
       "posted_at": "2026-12-10T11:25:50+09:00",
-      "views": 3220,
+      "views": 4590,
       "url": "https://t.me/gaoshoukorea/66512",
       "text": "•중국 증시 소비주 다시 강세\n•음식료, 여행, 소매 관련 다수 대형주 상한가\n>【大消费板块涨势扩大 十余只成分股涨停】大消费板块日内涨势扩大，旅游、食品饮料、零售方向领涨，合百集团直线涨停，此前峨眉山A、西藏旅游、舍得酒业、南宁百货等多股涨停，西域旅游、欧福蛋业涨超10%。"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25252",
-      "posted_at": "2026-12-10T11:25:02+09:00",
-      "views": 3930,
-      "url": "https://t.me/FastStockNewsUSA/25252",
-      "text": "제목 : 오라클, 주가 매력적이나 성과 입증 이루어져야  오펜하이머                                                                             *연합인포맥스*\n오라클(NYS: ORCL)은 오는 12월 14일에 FY27 2분기(9~11월) 실적을 발표할 예정이다.   오펜하이머의 Brian Schwartz 애널리스트는 오라클(NYS: ORCL) 주가가 매력적이라고 평가했으나, 리스크 요인들을 열거하며 성과를 입증할 필요가 있다고 정리했다.   “오라클에 대한 투자심리가 매우"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61907",
-      "posted_at": "2026-12-10T11:24:05+09:00",
-      "views": 4970,
-      "url": "https://t.me/kwusa/61907",
-      "text": "제목 : 오라클, 주가 매력적이나 성과 입증 이루어져야  오펜하이머                                                                             *연합인포맥스*\n오라클(NYS: ORCL)은 오는 12월 14일에 FY27 2분기(9~11월) 실적을 발표할 예정이다.   오펜하이머의 Brian Schwartz 애널리스트는 오라클(NYS: ORCL) 주가가 매력적이라고 평가했으나, 리스크 요인들을 열거하며 성과를 입증할 필요가 있다고 정리했다.   “오라클에 대한 투자심리가 매우"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61906",
-      "posted_at": "2026-12-10T11:20:14+09:00",
-      "views": 1180,
-      "url": "https://t.me/kwusa/61906",
-      "text": "제목 : IBM, 양자 컴퓨팅 수익화 ‘28년으로 앞당겨질 수 있어 - BofA                                                                           *연합인포맥스*\n뱅크오브아메리카의 Wamsi Mohan 애널리스트는 IBM(NYS: IBM)의 양자 컴퓨팅 기술 발달 상황이 주목받을 것이라고 예상했다.   “금일 IBM의 Quantum Day 행사가 예정되어 있다. IBM은 이전에 오류내성 양자 컴퓨터인 Starling을 ‘29년에 출시하는 것을 목표로 양자 컴퓨팅 기술"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120896",
-      "posted_at": "2026-12-10T11:18:52+09:00",
-      "views": 2810,
-      "url": "https://t.me/YeouidoStory2/120896",
-      "text": "https://www.goodkyung.com/news/articleView.html?idxno=294373"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120895",
-      "posted_at": "2026-12-10T11:18:47+09:00",
-      "views": 2780,
-      "url": "https://t.me/YeouidoStory2/120895",
-      "text": "https://www.financialpost.co.kr/news/articleView.html?idxno=306060"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71374",
-      "posted_at": "2026-12-10T11:17:35+09:00",
-      "views": 5400,
-      "url": "https://t.me/insidertracking/71374",
-      "text": "금일 실적 발표 리스트\n목요일 장전: 시에나(CIEN), 우라늄 에너지(UEC)\n목요일 장후: 코스트코(COST), 플래닛 랩스(PL), RH(RH)"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71373",
-      "posted_at": "2026-12-10T11:14:35+09:00",
-      "views": 5630,
-      "url": "https://t.me/insidertracking/71373",
-      "text": "브로드컴(AVGO) Q4 2026 어닝콜 요약\n🟢\n긍정 요인:\n• 폭발적인 실적 성장. 4분기 매출은 354억달러로 전년 대비 97% 증가하며 가이던스 348억달러 상회. 비GAAP EPS는 3.91달러로 2배 증가. FY26 매출은 1,065억달러로 67%, FCF는 453억달러로 68% 증가.\n• AI 반도체 매출 급증. 4분기 AI 반도체 매출은 223억달러로 245% 증가. 인프라 소프트웨어 매출도 89억달러로 28% 성장. 5개 주요 프런티어 AI 기업 모두와 협력 중이며 FY28에는 4개 고객 대상으로 최소 5개 차세대 "
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48019",
       "posted_at": "2026-12-10T11:07:56+09:00",
-      "views": 5620,
+      "views": 7340,
       "url": "https://t.me/corevalue/48019",
       "text": "올해의 사자성어\nhttps://naver.me/xcg8K62B"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83042",
-      "posted_at": "2026-12-10T11:06:33+09:00",
-      "views": 4150,
-      "url": "https://t.me/tazastock/83042",
-      "text": ""
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120894",
-      "posted_at": "2026-12-10T11:04:09+09:00",
-      "views": 3110,
-      "url": "https://t.me/YeouidoStory2/120894",
-      "text": "오늘 저녁 CPI 만 괜찮게 나오면 다음주 크리스마스 렐리 오면 좋겠네요\n지금 하고 있는 외국인선물옵션 실시간 매매동향 추정해 보는 지수\nhttps://www.youtube.com/live/7eLyIn2SLC8"
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48018",
       "posted_at": "2026-12-10T11:02:01+09:00",
-      "views": 5240,
+      "views": 7230,
       "url": "https://t.me/corevalue/48018",
       "text": "https://www.youtube.com/live/GMVJ-obsk80?si=14DlWwyQngQi4SgX\n질의 : 경찰계급을 순서대로 말해보라\n한 : 순경, 경위....\n질의 : 투포환 1등한거, 수학경시대회 입상, 태권도 3단 맞나?\n한 : 투포환 출전했으나 기록없다, 수학경시대회 입상 아닌 참가, 태권도 3단 아님\n질의 : 어느 오케스트라에 있었나?\n한 : 제가 다닌 음악학원이 연말마다 연주회를 하는데 거기 참여함"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120893",
-      "posted_at": "2026-12-10T10:55:45+09:00",
-      "views": 2980,
-      "url": "https://t.me/YeouidoStory2/120893",
-      "text": "https://biz.heraldcorp.com/article/10965240?ref=naver"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25251",
-      "posted_at": "2026-12-10T10:53:08+09:00",
-      "views": 4610,
-      "url": "https://t.me/FastStockNewsUSA/25251",
-      "text": "✅\n미 하원, '중국차 판매 금지법' 만장일치 통과...최소 2042년까지 차단\n👉\n테슬라 가즈아?\nhttps://n.news.naver.com/article/052/0002444774"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39305",
       "posted_at": "2026-12-10T10:52:58+09:00",
-      "views": 4980,
+      "views": 6270,
       "url": "https://t.me/Yeouido_Lab/39305",
       "text": "국민성장펀드 年 40조원 투자···피지컬AI·로봇 등 6대 분야 집중\nhttps://www.seoulfn.com/news/articleView.html?idxno=645450\n선정 분야는 △피지컬AI △로봇 △AI보안 △AI 인프라 △미래형 모빌리티 △핵심광물 등 6개다. 국민성장펀드는 관련 기업 10여곳을 우선 검토해 내년 상반기까지 자금 지원을 완료할 계획이다."
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83041",
-      "posted_at": "2026-12-10T10:52:58+09:00",
-      "views": 4490,
-      "url": "https://t.me/tazastock/83041",
-      "text": "카페24 1분봉 요새 종목들 특 고점에서 하락을 했다가 바닥에서 이슈가 나오면서 반등을 하는 종목들이 대부분이다보니,  한 번에 기가 막히게 돌파를 하는 경우가 잘 없음  올라갈 때 마다 매물대를 만나면 이렇게 툭 처보고 밀렸다가 횡보, 이슈가 강하면 반등, 아니면 더 횡보 하는 식으로 움직임  어디서 지지를 받고 횡보를 하는지를 체크를 해봐야 함"
-    },
-    {
-      "channel": "yeouidostory2",
-      "name": "여의도스토리 Ver2.0",
-      "post_id": "120892",
-      "posted_at": "2026-12-10T10:51:26+09:00",
-      "views": 3160,
-      "url": "https://t.me/YeouidoStory2/120892",
-      "text": "https://n.news.naver.com/mnews/article/421/0009337222?sid=101"
     },
     {
       "channel": "gaoshoukorea",
       "name": "재야의 고수들",
       "post_id": "66511",
       "posted_at": "2026-12-10T10:49:17+09:00",
-      "views": 2790,
+      "views": 3650,
       "url": "https://t.me/gaoshoukorea/66511",
       "text": "지수 밀린 이유. 미 정부 셧다운 우려. 시황맨\n상원에서 예산을 포함한 패키지 법안 통과를 장담하지 못하는 상황이라는 보도\n국방수권법, 농업 관련 법안이 포함시켜 패키지로 통과시키려 했으나 일단 입장차가 여전해 무산\n이 때문에 금요일 자정 이 후 셧다운 가능성이 다시 제기된 점 불안으로 작용\n다만 셧다운은 '생각보다 자주' 발생했고 결국에는 임시 예산안으로 연장시키는 것이 대부분이라 이번에도 결국 비슷하게 전개될 것으로 보는 시각이 우세"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83040",
-      "posted_at": "2026-12-10T10:48:51+09:00",
-      "views": 4180,
-      "url": "https://t.me/tazastock/83040",
-      "text": "아직 출동 전"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83039",
-      "posted_at": "2026-12-10T10:43:11+09:00",
-      "views": 4260,
-      "url": "https://t.me/tazastock/83039",
-      "text": "코스닥 1분봉... ..."
     },
     {
       "channel": "ym_research",
       "name": "YM리서치",
       "post_id": "6603",
       "posted_at": "2026-12-10T10:40:18+09:00",
-      "views": 9920,
+      "views": 14300,
       "url": "https://t.me/ym_research/6603",
       "text": "국민성장펀드 '메가'→'주력' 프로젝트로… 3차에는 AI 보안·핵심광물\nhttps://biz.chosun.com/stock/finance/2026/12/10/DO3U6WAHQVHO7KDEWJQA4IVCII/"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83038",
-      "posted_at": "2026-12-10T10:40:05+09:00",
-      "views": 4230,
-      "url": "https://t.me/tazastock/83038",
-      "text": "3거래일 연속 밑꼬리 만들고 더 밀리지는 않음, 드림시큐리티"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66510",
-      "posted_at": "2026-12-10T10:38:09+09:00",
-      "views": 3930,
-      "url": "https://t.me/gaoshoukorea/66510",
-      "text": "https://v.daum.net/v/20261210094612644\n보안"
     },
     {
       "channel": "ym_research",
       "name": "YM리서치",
       "post_id": "6602",
       "posted_at": "2026-12-10T10:36:21+09:00",
-      "views": 3910,
+      "views": 5860,
       "url": "https://t.me/ym_research/6602",
       "text": "영국 정보당국 \"7월 英 발전소 공격 배후 이란일 가능성\"\nhttps://www.yna.co.kr/view/AKR20261210071100009\n- 우리나라 보안업체들의 수출문의도 대부분 중동향\n- 오프라인에서 빌런 국가들이 온라인에서도 빌런 포지션을 갖고 있음"
     },
@@ -933,7 +1536,7 @@
       "name": "그로쓰리서치",
       "post_id": "31925",
       "posted_at": "2026-12-10T10:35:34+09:00",
-      "views": 5800,
+      "views": 7150,
       "url": "https://t.me/growthresearch/31925",
       "text": "✅\n국민성장펀드, 내년 40조 푼다…피지컬 AI·로봇에 직접투자\nhttps://www.mt.co.kr/finance/2026/12/10/2026121009220696198\n📌\n내년 지원 규모 30조 → 40조원, 33% 증액\n올해는 11월까지 32.4조원 지원 결정\n💵\n연간 목표 30조원 조기 달성\n내년 1월부터\n우주항공·양자\n도 지원 대상에 추가\n📌\n3차 프로젝트는 로봇·AI 보안·핵심광물 등 6개 분야\n휴머노이드·사족보행 로봇 기업의 양산 자금 지원\n로봇의 두뇌인 피지컬 AI 모델 개발사는\n유상증자에 직접 참여\n희토류는 해외 광"
     },
@@ -942,7 +1545,7 @@
       "name": "Yeouido Lab",
       "post_id": "39304",
       "posted_at": "2026-12-10T10:30:39+09:00",
-      "views": 3960,
+      "views": 4950,
       "url": "https://t.me/Yeouido_Lab/39304",
       "text": "🇰🇷\n한국피아이엠 수주잔고\n발표일자 : 2026-11-16(24일전)\n대상기간 : 2026년 9월\n관련종목 : 한국피아이엠\n- 정기보고서 수주잔고 합계"
     },
@@ -951,25 +1554,16 @@
       "name": "가치투자클럽",
       "post_id": "48016",
       "posted_at": "2026-12-10T10:29:25+09:00",
-      "views": 4950,
+      "views": 6390,
       "url": "https://t.me/corevalue/48016",
       "text": "피델릭스\n분기별 실적과 수주잔고 추이"
-    },
-    {
-      "channel": "tazastock",
-      "name": "타점 읽어주는 여자",
-      "post_id": "83037",
-      "posted_at": "2026-12-10T10:28:58+09:00",
-      "views": 4310,
-      "url": "https://t.me/tazastock/83037",
-      "text": "기분 탓인가... vi 카페24"
     },
     {
       "channel": "growthresearch",
       "name": "그로쓰리서치",
       "post_id": "31923",
       "posted_at": "2026-12-10T10:16:09+09:00",
-      "views": 2730,
+      "views": 3300,
       "url": "https://t.me/growthresearch/31923",
       "text": "🤖\nMH머트리얼즈, 로봇 정밀 부품에 영구자석까지 '신사업 성장'…\"PER 0.5배 저평가 구간\"  https://www.newsprime.co.kr/news/article/?no=758542\n📌\n2027년, 인수 자회사가 온전히 잡히는 첫해 2027년 추정 매출 2,881억 원(전년 대비 +38.2%), 영업이익 196억 원  인수 자회사 온기 반영, 철강 판매량 회복, 원가구조 개선이 증익 요인  2027년부터 12월 결산 적용\n📌\n철강 회사에서…"
     },
@@ -978,7 +1572,7 @@
       "name": "그로쓰리서치",
       "post_id": "31922",
       "posted_at": "2026-12-10T10:13:44+09:00",
-      "views": 2230,
+      "views": 2870,
       "url": "https://t.me/growthresearch/31922",
       "text": "🤖\nMH머트리얼즈, 로봇 정밀 부품에 영구자석까지 '신사업 성장'…\"PER 0.5배 저평가 구간\"\nhttps://www.newsprime.co.kr/news/article/?no=758542\n📌\n2027년, 인수 자회사가 온전히 잡히는 첫해\n2027년 추정 매출 2,881억 원(전년 대비 +38.2%), 영업이익 196억 원\n인수 자회사 온기 반영, 철강 판매량 회복, 원가구조 개선이 증익 요인\n2027년부터 12월 결산 적용\n📌\n철강 회사에서 전장·로봇 부품 회사로\n차량·전장부품 매출 비중 2026년 22% → 2028년 41% "
     },
@@ -987,25 +1581,16 @@
       "name": "시황맨의 주식이야기",
       "post_id": "9317",
       "posted_at": "2026-12-10T10:12:55+09:00",
-      "views": 20500,
+      "views": 26500,
       "url": "https://t.me/shmstory/9317",
       "text": "지수 밀린 이유. 미 정부 셧다운 우려. 시황맨\n상원에서 예산을 포함한 패키지 법안 통과를 장담하지 못하는 상황이라는 보도\n국방수권법, 농업 관련 법안이 포함시켜 패키지로 통과시키려 했으나 일단 입장차가 여전해 무산\n이 때문에 금요일 자정 이 후 셧다운 가능성이 다시 제기된 점 불안으로 작용\n다만 셧다운은 '생각보다 자주' 발생했고 결국에는 임시 예산안으로 연장시키는 것이 대부분이라 이번에도 결국 비슷하게 전개될 것으로 보는 시각이 우세"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25250",
-      "posted_at": "2026-12-10T10:02:38+09:00",
-      "views": 5240,
-      "url": "https://t.me/FastStockNewsUSA/25250",
-      "text": "대만 증시 2% 이상 급등..."
     },
     {
       "channel": "growthresearch",
       "name": "그로쓰리서치",
       "post_id": "31921",
       "posted_at": "2026-12-10T09:57:35+09:00",
-      "views": 2070,
+      "views": 2720,
       "url": "https://t.me/growthresearch/31921",
       "text": "💻\n삼성전자, 세미콘 재팬서 '무인 팹' 전략 공개… 2030년 AI 자율공장 목표\nhttps://biz.heraldcorp.com/article/10964965\n📌\n주요 내용\n삼성전자, 12월 11일 세미콘 재팬 '스마트팩토리를 넘어' 세션에서 자율형 팹(Autonomous FAB) 전략 발표\n이공우 수석 엔지니어가 '자율형 팹을 위한 표준화 전략' 주제로 발표, 국내 기업 중 유일한 연사\n세미콘 재팬은 12월 9일 도쿄 개막, 올해 50회째, 1,500여 개 기업 참가\n📌\n자동화 다음은 '자율화'\n웨이퍼 이송 등 다수 공정은 이"
     },
@@ -1014,43 +1599,16 @@
       "name": "루팡",
       "post_id": "21522",
       "posted_at": "2026-12-10T09:52:42+09:00",
-      "views": 10200,
+      "views": 12900,
       "url": "https://t.me/bornlupin/21522",
       "text": "브로드컴(\n$AVGO\n) FY26 Q4 어닝콜 중 메모리 관련\n1. 메모리 공급 부족 지속\n혹 탄 CEO:\n“웨이퍼, 메모리, 기판 공급이 모두 매우 부족하고 귀중한 상황이다.\n우리는 이러한 귀중한 자원을 낭비하고 싶지 않다.”\n제한된 공급 물량을 효율적으로 배분하기 위해\n고객사의 데이터센터 건설 진행 상황을 독립적으로 실사하고 있으며, 고객사에 선급금 지급도 요구하고 있음.\n2. 2027~2028년 메모리 공급 확보를 위한 선급금 지급\nCFO:\n“2027년과 2028년 반도체 사업 성장을 지원하는 데 필요한 웨이퍼와 메모리 등의 "
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66509",
-      "posted_at": "2026-12-10T09:51:31+09:00",
-      "views": 2990,
-      "url": "https://t.me/gaoshoukorea/66509",
-      "text": "금일 로봇 강세 배경입니다.\n작년 12월에도 트럼프 행정부의 로봇 행정명령에 대한 검토 보도 이후 초강세를 보였던 기억이 있습니다.\n**\n[美 하원 외교위 청문회 \"The Rise of Robotics\" 증언 요약]\n① 보스턴다이나믹스 – Brendan Schulman 부사장\n- 과거 중국 DJI에 드론 시장의 주도권을 내줬던 전철을 로봇에서 반복해서는 안 된다고 강조\n- 국가 로봇위원회 설립 및 차기 의회의 신속한 입법 촉구\n- 미국 내 로봇 부품 생산에 대한 세제 혜택 및 자금 지원\n- 미국에 투자하는 동맹국 로봇 기업 적극 유"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25249",
-      "posted_at": "2026-12-10T09:49:07+09:00",
-      "views": 5550,
-      "url": "https://t.me/FastStockNewsUSA/25249",
-      "text": "트럼프, 이란 전쟁 승리가 미국에 가까워졌다고 밝혀\n..."
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71372",
-      "posted_at": "2026-12-10T09:47:45+09:00",
-      "views": 6490,
-      "url": "https://t.me/insidertracking/71372",
-      "text": "https://t.me/honeylifetip\n제 세컨채널에서 뮤즈 초대권 올려드릴게요. 받는대로!"
     },
     {
       "channel": "ym_research",
       "name": "YM리서치",
       "post_id": "6601",
       "posted_at": "2026-12-10T09:45:18+09:00",
-      "views": 3600,
+      "views": 4770,
       "url": "https://t.me/ym_research/6601",
       "text": "금일 로봇 강세 배경입니다.\n작년 12월에도 트럼프 행정부의 로봇 행정명령에 대한 검토 보도 이후 초강세를 보였던 기억이 있습니다.\n**\n[美 하원 외교위 청문회 \"The Rise of Robotics\" 증언 요약]\n① 보스턴다이나믹스 – Brendan Schulman 부사장\n- 과거 중국 DJI에 드론 시장의 주도권을 내줬던 전철을 로봇에서 반복해서는 안 된다고 강조\n- 국가 로봇위원회 설립 및 차기 의회의 신속한 입법 촉구\n- 미국 내 로봇 부품 생산에 대한 세제 혜택 및 자금 지원\n- 미국에 투자하는 동맹국 로봇 기업 적극 유"
     },
@@ -1059,7 +1617,7 @@
       "name": "Yeouido Lab",
       "post_id": "39303",
       "posted_at": "2026-12-10T09:44:45+09:00",
-      "views": 3890,
+      "views": 4770,
       "url": "https://t.me/Yeouido_Lab/39303",
       "text": "지투지가 제시한 본질가치보다 15원 더 내림"
     },
@@ -1068,7 +1626,7 @@
       "name": "YM리서치",
       "post_id": "6600",
       "posted_at": "2026-12-10T09:40:35+09:00",
-      "views": 4470,
+      "views": 6040,
       "url": "https://t.me/ym_research/6600",
       "text": "독일, 수일 내 테슬라 운전보조 기술에 대한 EU 합의 기대\n독일 슈테펜 빌거(Steffen Bilger) 교통부 장관은 수요일 테슬라의 완전자율주행(FSD) 시스템에 대해 유럽 차원의 합의가 이루어질 가능성이 높다고 밝힘.\n독일은 앞서 해당 기술의 명칭과 주행 속도 기능에 대해 우려를 제기한 바 있음.\n빌거 장관은 베를린에서 기자들에게 다음과 같이 발언함.\n“현재 기술적 차원에서 논의가 진행 중이며, 향후 수일 내에 결정이 내려질 것으로 예상함.”\n이어 다음과 같이 덧붙임.\n“지금까지 들은 모든 내용을 종합해 보면, 우리 교통부 "
     },
@@ -1077,79 +1635,25 @@
       "name": "가치투자클럽",
       "post_id": "48015",
       "posted_at": "2026-12-10T09:24:47+09:00",
-      "views": 4750,
+      "views": 6210,
       "url": "https://t.me/corevalue/48015",
       "text": "[메리츠증권 전기전자/IT부품 양승수]\n삼화콘덴서(001820):\nMLCC 판가인상 시작\n▶\n시작된 범용 MLCC에서의 판가 인상\n- 범용 MLCC의 판가 인상이 기대감을 넘어 현실화 단계에 진입\n- 당사의 기존 전망대로 삼성전기, Murata 등 선두권 업체들이 AI향으로 생산능력을 재배분하는 과정에서 범용 MLCC의 공급 부족이 심화되고 있기 때문\n- 범용 MLCC의 전방 수요가 부진한 것은 사실이나, AI향 수요의 가파른 확대와 고사양 제품의 높은 생산 난이도가 맞물리며 기존 범용 제품의 생산능력 잠식 효과가 수요 둔화 폭을 "
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71371",
-      "posted_at": "2026-12-10T09:24:11+09:00",
-      "views": 5750,
-      "url": "https://t.me/insidertracking/71371",
-      "text": "피클이랑 메타뮤즈 개인정보 걱정하는사람들은 범부다\n이미 우리의 개인정보는 해킹으로 인해 공공재가되었기때문이다...\n남이 털어갈바에는 내가 제공하는게 낫다"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71370",
-      "posted_at": "2026-12-10T09:18:45+09:00",
-      "views": 7600,
-      "url": "https://t.me/insidertracking/71370",
-      "text": "국장 히트맵 (09:15 기준)\n🔴\n반도체 양전\n🔴\n반도체 장비 양전\n🔴\n전기·전자 양전\n🔴\n2차전지 양전\n🔴\n전력기기 양전\n🔴\n자동차 양전\n🔴\n방산 대체로 양전\n🔴\n기계·장비 양전\n🔴\n화학 대체로 양전\n🔴\nIT 서비스 양전\n🔴\n유통 대체로 양전\n🔴\n금속 대체로 양전\n🔴\n증권 대체로 양전\n🔴\n통신 대체로 양전\n🔴\n건설 대체로 양전\n🟡\n조선 혼조\n🟡\n보험 혼조\n🟡\n운송·창고 보합권\n🟡\n오락·문화 혼조\n🟡\n전기·가스 혼조\n🔵\n금융지주 대체로 음전\n🔵\n은행 음전\n🔵\n제약·바이오 대체로 음전\n🔵\n음식료·담배 음전"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66508",
-      "posted_at": "2026-12-10T09:17:10+09:00",
-      "views": 3340,
-      "url": "https://t.me/gaoshoukorea/66508",
-      "text": ""
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71369",
-      "posted_at": "2026-12-10T09:15:51+09:00",
-      "views": 8540,
-      "url": "https://t.me/insidertracking/71369",
-      "text": "미국 상원이 정부 예산안을 통과시키지 못함."
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21521",
       "posted_at": "2026-12-10T09:12:15+09:00",
-      "views": 7560,
+      "views": 9300,
       "url": "https://t.me/bornlupin/21521",
       "text": "댄 아이브스(Dan Ives)\n-\n엔비디아 10-Q 관련\n지난 한 달간 현실이라고 믿기 어려울 정도로 기이했던 상황에서, 문제없는 재무 수치와 조사 과정에 대한 상세한 설명을 담은 10-Q를 기한 내에 제출한 것은 분명한 진전입니다.\n보고서를 한 줄 한 줄 검토한 결과, 이번 10-Q에서 중대한 새로운 악재는 발견하지 못했습니다.\n재무제표 재작성 없음\n기존 발표 실적 변경 없음\n앞서 제출된 12b-25(보고서 제출 지연 통지서)와 청문회를 통해 파악된 상황을 바꿀 만한 새로운 공시 내용 없음\n다만, 이번 사태를 완전히 극복하기까지는"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66506",
-      "posted_at": "2026-12-10T09:08:31+09:00",
-      "views": 3430,
-      "url": "https://t.me/gaoshoukorea/66506",
-      "text": "📅\n오늘의 주요 증시 일정 (12/10, 목)\n14:30 | TSMC 11월 매출 발표\n22:30 | 미국 11월 소비자물가지수(CPI) 발표\n※ 한국시간 기준\n#주요일정"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66505",
-      "posted_at": "2026-12-10T09:06:17+09:00",
-      "views": 4390,
-      "url": "https://t.me/gaoshoukorea/66505",
-      "text": "https://www.news1.kr/industry/general-industry/6381744\nAI 시대의 보안 투자 확대 여력은 여전히 크다고 판단. 다만 국내 보안 관련 기업 중 이러한 산업의 구조적 성장이 실질적인 매출과 이익 증가로 이어질 수 있는 기업은 제한적이라 판단.\n이에 테마보다는 실적 가시성과 사업 경쟁력에 초점을 맞춰, 국내와 해외 모두 선별적인 기업 선택이 중요."
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21520",
       "posted_at": "2026-12-10T09:04:05+09:00",
-      "views": 6540,
+      "views": 8300,
       "url": "https://t.me/bornlupin/21520",
       "text": "엔비디아, 지연됐던 분기보고서 제출 및 젠슨 황 보수 삭감…주가 상승 (시간외 +3.1%)\n엔비디아는 미국 증권거래위원회(SEC)에 제출이 지연됐던 분기보고서(10-Q)를 제출하고, 젠슨 황 CEO에 대한 대규모 보수 삭감 조치를 발표했습니다. 이에 시간외 거래에서 주가가 한때 3% 상승했습니다.\n1. 젠슨 황 CEO에 대한 징계 및 보수 삭감\n연간 기본급을 1달러로 삭감\n약\n1억 8,900만 달러(1,890억 원이 아닌 1.89억 달러)\n규모의 미확정 주식 보상 전액 몰수\n2027년 3월 진행되는 2028회계연도 임원 보상 절차에"
     },
@@ -1158,25 +1662,16 @@
       "name": "루팡",
       "post_id": "21519",
       "posted_at": "2026-12-10T08:50:28+09:00",
-      "views": 6370,
+      "views": 8200,
       "url": "https://t.me/bornlupin/21519",
       "text": "씨티(Citi), 메타\n$META\n, 목표주가 800달러 → 905달러 상향, 매수(Buy) 및 최선호주(Top Pick) 유지\nMuse의 글로벌 확장: 12월 7일 유럽연합(EU) 27개국과 스위스를 포함한 28개 시장에 추가 출시되면서 현재 전 세계 36개 시장에서 서비스 중.\n견조한 사용자 지표:\n글로벌 일간 활성 사용자(DAU)는 약 740만 명이며,\n미국 내 7일 사용자 유지율은 약 41%로 경쟁 서비스들을 크게 상회.\n커넥터(Connector) 생태계 확대:\n외부 서비스 및 데이터와의 연동 기능이 지속적으로 확대되고 있음"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25248",
-      "posted_at": "2026-12-10T08:47:24+09:00",
-      "views": 5220,
-      "url": "https://t.me/FastStockNewsUSA/25248",
-      "text": "[SK증권 반도체 한동희, 손 건/해외주식 박제민]\n메타 AI 비서 '뮤즈' 한국 상륙… 시장 쟁탈전 본격화\n▶️\n출시 개요\n메타, 개인용 AI 에이전트 '뮤즈(Muse)' 10일부터 국내 서비스 개시\n오픈AI에 이어 메타도 한국 시장 진출, AI 에이전트 시장 경쟁 본격화 전망\n▶️\n서비스 특징\n이용자 지시를 받아 업무를 대신 수행하는 AI 서비스\n기존 챗봇(정보 검색·답변 생성)과 달리 인터넷에 직접 접속해 상품 검색·여행 계획 수립·문서 작성 수행\n이용자가 서비스를 종료한 뒤에도 작업 지속 가능\n인스타그램·페이스북 연계로 차별"
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21518",
       "posted_at": "2026-12-10T08:42:41+09:00",
-      "views": 6350,
+      "views": 7810,
       "url": "https://t.me/bornlupin/21518",
       "text": "헛 30회 바로 끝났네요; 다른 채널 분들꺼 사용하시죠 다들 많이 만드시는군요ㅎ 괜히 추가로 해볼 수 있으니 코드 메시지는 지워놓을게요  코드 추가해주신분들 감사합니다^^"
     },
@@ -1185,7 +1680,7 @@
       "name": "그로쓰리서치",
       "post_id": "31920",
       "posted_at": "2026-12-10T08:36:53+09:00",
-      "views": 2570,
+      "views": 3030,
       "url": "https://t.me/growthresearch/31920",
       "text": "✅\n[12/10 모닝쓰] \"비둘기보다는 매가 멋있다\"\n간밤 FOMC는 금리 25bp 인상에 2027년 두 차례 추가 인상까지 시사하며\n매파적으로 나왔고, 나스닥은 장중 1.5% 가까이 밀렸습니다.\n그래도 워시 의장이 인플레이션을 잡겠다는 의지를 분명히 하면서\n장기 금리가 내려왔고, 급락했던 시장도 다시 말아 올렸는데요.\n여기에\n브로드컴 실적까지 잘 나오면서,\n연말 랠리에 한 걸음 더 가까워졌다고 생각합니다.\n📈\n📌\n매크로 이벤트\n연준, 기준금리 4.00~4.25%로 25bp 인상,\n12명 전원 찬성\n점도표 2027년 말 4.6%(9"
     },
@@ -1194,142 +1689,34 @@
       "name": "루팡",
       "post_id": "21516",
       "posted_at": "2026-12-10T08:35:46+09:00",
-      "views": 9750,
+      "views": 11900,
       "url": "https://t.me/bornlupin/21516",
       "text": "메타 뮤즈 한국 출시"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66502",
-      "posted_at": "2026-12-10T08:34:09+09:00",
-      "views": 3520,
-      "url": "https://t.me/gaoshoukorea/66502",
-      "text": "https://www.ajunews.com/view/20261210075624558"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66501",
-      "posted_at": "2026-12-10T08:33:20+09:00",
-      "views": 3460,
-      "url": "https://t.me/gaoshoukorea/66501",
-      "text": "https://n.news.naver.com/article/009/0005775842?sid=104\n젠슨황보다 연봉 높으신 분들 부럽다\n- 국장 소주아저씨"
-    },
-    {
-      "channel": "insidertracking",
-      "name": "미국 주식 인사이더",
-      "post_id": "71367",
-      "posted_at": "2026-12-10T08:28:04+09:00",
-      "views": 7220,
-      "url": "https://t.me/insidertracking/71367",
-      "text": "[ MUSE 사용해보세요 ]\nMuse는 그냥 챗봇이 아니라, 자기 컴퓨터를 가지고 일을 대신 처리해주는 개인 AI 에이전트예요. 승인만 해주면 이메일, 캘린더 같은 앱도 관리해줘요.\n🎁\n혜택\n아래 코드로 가입하면 가입한 분도, 저도 각각 Muse 토큰 10억개를 받아요. 한쪽만 받는 게 아니라 둘 다 10억개씩이에요.\n✅\n받는 방법\n1. 아래 링크에서 Muse에 가입하기\nhttps://muse.ai/join\n2. 가입 후 48시간 안에 설정 > Redeem token으로 들어가기\n3. 코드 입력하기\n코드: IL4OEE (클릭하면 복"
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25247",
-      "posted_at": "2026-12-10T08:21:27+09:00",
-      "views": 5620,
-      "url": "https://t.me/FastStockNewsUSA/25247",
-      "text": "인공지능(AI) 관련 신용 위험이 사상 최고치를 기록했습니다."
     },
     {
       "channel": "growthresearch",
       "name": "그로쓰리서치",
       "post_id": "31918",
       "posted_at": "2026-12-10T08:20:15+09:00",
-      "views": 2500,
+      "views": 3050,
       "url": "https://t.me/growthresearch/31918",
       "text": "🎬\n잠시 후 8시 30분 탐방보고서 LIVE 시작합니다\nhttps://youtube.com/live/DR7KeJ0UMe0?feature=share\n오늘 소개해 드릴 기업은\n와이바이오로직스\n입니다.\nSITC 2026에서 삼중항체 AR170·AR166의 전임상 데이터를 공개했는데요.\nPD-1 저항성 모델에서\n완전관해가 확인\n됐고,\n영장류 고용량 투여에서도 안전성\n을 보였습니다.\nPD-1×VEGF 계열은 전임상 단계에서도\n조 단위 계약\n이 나오고 있는 만큼, 이번 데이터가 기술이전으로 이어질 수 있을지가 핵심입니다.\n’27년 1분기에 확"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66499",
-      "posted_at": "2026-12-10T08:12:36+09:00",
-      "views": 3200,
-      "url": "https://t.me/gaoshoukorea/66499",
-      "text": "🛞\n비탈릭 부테린의 블록체인 거버넌스\n1️⃣\n블록체인 거버넌스란?  비탈릭은 블록체인 거버넌스를 단순히 “코인 가진 사람이 투표해서 결정하는 것”으로 보지 않습니다. 그는 진짜 거버넌스는 사람들이 어떤 규칙을 따를지 함께 맞춰가는 사회적 조정 과정이라고 봅니다. 즉, 프로토콜에 적힌 규칙이나 투표 시스템 자체보다도, 실제로 사용자·개발자·커뮤니티가 어떤 소프트웨어를 실행하고 어떤 방향에 동의하느냐가 더 중요하다는 뜻입니다.\n2️⃣\n온체인 코인 투표만으로는…"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66498",
-      "posted_at": "2026-12-10T08:09:25+09:00",
-      "views": 3220,
-      "url": "https://t.me/gaoshoukorea/66498",
-      "text": "🛞\n비트코인·이더리움, 양자내성 보안 업그레이드 추진 전망\n1. 비트코인, 2027년 중반 양자내성 업그레이드 가능성 제기\n① 미즈호에 따르면 Strategy는 비트코인의 양자내성 업그레이드에 2027년 중반까지 시간이 소요될 가능성 제기\n② 장기간 이동하지 않은 비트코인의 보안 확보 및 처리 방식이 주요 해결 과제\n③ 다만 비트코인 개발자 커뮤니티 차원에서 공식적으로 확정된 업그레이드 일정은 부재 (\nTheBlock\n)\n2. 이더리움 재단, 양자내성 보안 업그레이드 가속화\n① 이더리움 재단, 2027년 1분기를 양자내성 보안 관련"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66497",
-      "posted_at": "2026-12-10T08:05:23+09:00",
-      "views": 3590,
-      "url": "https://t.me/gaoshoukorea/66497",
-      "text": "🛞\n비트코인, 현물 ETF 순유입 반전 및 사이클 저점 형성 가능성\n1. 비트코인 현물 ETF 자금 순유입 반전\n① 일일 순유입액 4.18억 달러 기록, 최근 한 달여 만에 최대 규모\n② 월·화요일 이틀간 누적 순유입액 6억 달러 상회\n③ 블랙록과 피델리티의 비트코인 현물 ETF가 자금 유입 주도 (\nTheBlock\n)\n2. 기관투자자의 저가 매수세 유입\n① 암호체계 보안 우려로 발생했던 대규모 ETF 자금 유출 이후 순유입 반전\n② 비트코인 가격 급락 이후 ETF를 통한 저가 매수세 유입\n③ 비트코인 가격 5만 달러선 회복 (\nW"
-    },
-    {
-      "channel": "growthresearch",
-      "name": "그로쓰리서치",
-      "post_id": "31912",
-      "posted_at": "2026-12-10T08:01:02+09:00",
-      "views": 2340,
-      "url": "https://t.me/growthresearch/31912",
-      "text": ""
-    },
-    {
-      "channel": "growthresearch",
-      "name": "그로쓰리서치",
-      "post_id": "31911",
-      "posted_at": "2026-12-10T08:00:41+09:00",
-      "views": 2610,
-      "url": "https://t.me/growthresearch/31911",
-      "text": "✅\n그로쓰리서치 기업탐방 보고서\n📌\n와이바이오로직스 (338840)\n보고서 발간일: 26.12.10\n시가총액: 1,790억 원\n현재주가: 11,620원\n🔥\nSITC에서확인한삼중항체의효능, 이제기술이전을향한다\nSITC 2026에서 삼중항체 AR170·AR166이 기존 면역항암제 저항성 동물모델에서 완전관해와 초기 안전성을 확인했습니다.\n2027년 1분기 기술이전에 필요한 데이터를 확보하고, 중순 AR170의 기술이전을 목표\n로 하고 있습니다.\n📌\n보고서 요약\n- AR170, 대장암 마우스 50% 완전관해 및 55일까지 생존율 약 80"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61905",
-      "posted_at": "2026-12-10T07:45:39+09:00",
-      "views": 1270,
-      "url": "https://t.me/kwusa/61905",
-      "text": "[키움 글로벌 ETF 김진영]\n🌏\n글로벌 ETF Daily (12/10)\n(12/9 종가기준)\n(Daily Return)\n📈\n주요 ETF 수익률 (전일대비)\n*시장 대표 ETF\nQQQ 0.61%\nSPY 0.05%\nDIA 0.02%\nIWM 0.72%\n*미국 상승 업종\nXLB (원자재) 1.27%\nXLI (산업재) 1.09%\nXLK (기술) 0.83%\nXLRE (부동산) 0.29%\n*미국 하락 업종\nXLV (헬스케어) -0.70%\nXLP (필수 소비재) -0.64%\nXLY (경기 소비재) -0.41%\nXLC (통신서비스) -0.38%\n"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39302",
       "posted_at": "2026-12-10T07:44:52+09:00",
-      "views": 4500,
+      "views": 5380,
       "url": "https://t.me/Yeouido_Lab/39302",
       "text": "[한올바이오파마(009420)/ BUY(유지)/ TP 77,000원(상향)/ 다올투자증권 박종현]\n★ SPOT: 시간은 우리편\n▶\n[투자의견] TP 77,000원 상향: GD 출시 2028E로 조정, RA TAM 확대 재산정\nRoivant Investor Day에서 IMVT-1402 첫 출시 시점 2028년 말~2029년 초 처음 제시, GD 출시 가정 2029E→2028E 말로 조정. D2T RA 미국 TAM은 회사 제시 8만~13만명 기준 8.3만명→10.5만명으로 재산정\n잔여 마일스톤·금리 하락(할인율 11.8%→11.5%) "
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61904",
-      "posted_at": "2026-12-10T07:41:10+09:00",
-      "views": 883,
-      "url": "https://t.me/kwusa/61904",
-      "text": "[키움 미국전략/주식 김승혁]\n🌏\nUS Daily (12/10)\n(12/9 종가기준)\n-주요 지수 수익률\nS&P500 7,258.07 / 0.01%\nNASDAQ 종합 24,063.38 / 0.16%\n다우산업 50,735.17 / -0.01%\n러셀2000 2,734.86 / 0.68%\n필라델피아 반도체 9,228.15 / 3.29%\n-섹터별 수익률\nHigh 3: 반도체 및 장비 (3.31%), 내구소비재/의류 (1.79%), 자본재 (1.47%)\nLow 3: 자동차 및 부품 (-3.96%), 소프트웨어 (-2.78%), 통신 (-1."
-    },
-    {
-      "channel": "faststocknewsusa",
-      "name": "급등일보 미국주식 속보",
-      "post_id": "25246",
-      "posted_at": "2026-12-10T07:37:32+09:00",
-      "views": 5800,
-      "url": "https://t.me/FastStockNewsUSA/25246",
-      "text": "[엔비디아, 젠슨 황 외 임원들에게도 성과급 지급 예정] 엔비디아(NVDA.O)는 12월 10일, 젠슨 황 CEO의 사임 이후 임시 CEO로서 추가적인 책임을 수행해 온 콜레트 크레스 최고재무책임자(CFO)에게 현금 25만 달러와 엔비디아 주식 2천만 달러어치를 지급한다고 발표했습니다. 이 주식 보상은 2년에 걸쳐 분기별로 지급될 예정입니다. 또한, 회사는 크레스를 비롯해 니콜라스 파커 최고사업책임자(CBO), 데보라 쇼퀴스트 운영 담당 부사장, 팀 테이트 법률 고문 등 4명의 임원에게 총 1천5백만 달러 상당의 성과급을 지급하기로"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39301",
       "posted_at": "2026-12-10T07:36:38+09:00",
-      "views": 3740,
+      "views": 4430,
       "url": "https://t.me/Yeouido_Lab/39301",
       "text": "DS투자증권 \"미 국방수권법·보스턴다이나믹스 청문회, 로봇 규제는 탈중국으로 수렴\"…로봇 비중확대, 톱픽 로보티즈·한국피아이엠, 삼현·현대모비스 주목\n2026.12.10 | DS투자증권 (자동차·2차전지·로봇 최태용)\n➤ 핵심\n12/8 공개된 FY27 국방수권법(NDAA) 단일안은 우려국 로봇의 국방부 조달 금지 대상을 휴머노이드에서 4족 보행 로봇·AMR·AGV 등 지상 로봇 전체로 넓혔음. 대신 시행은 제정 1년 뒤로 늦춰, 12월 중 제정되면\n2027년 12월\n부터 적용됨. 12/9 하원 청문회에서 보스턴다이나믹스는 탈중국 규"
     },
@@ -1338,7 +1725,7 @@
       "name": "가치투자클럽",
       "post_id": "48014",
       "posted_at": "2026-12-10T07:26:41+09:00",
-      "views": 5100,
+      "views": 5950,
       "url": "https://t.me/corevalue/48014",
       "text": "DS투자증권 자동차/2차전지/로봇 최태용 Analyst\n[자동차/로봇] 미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴\n■ 미국 국방수권법 단일안, 지상 로봇 전체로 확대하되 현실화 및 중국 업체 지명 조사 요구\n- 우려국 기업 제조·조립 지상 로봇 국방부 조달 금지, 7월 하원안 휴머노이드 → 4족 보행 로봇, AMR, AGV 확대\n- 유니트리, 딥로보틱스 등 6개사 통신 장비 안보 위험 1년 내 판정, 민간 판매 금지(FCC 금지 목록 등재) 근거 가능\n- 12월 중 제정 시 27년 12월부터 국방부 조달 금지 적용\n"
     },
@@ -1347,7 +1734,7 @@
       "name": "가치투자클럽",
       "post_id": "48013",
       "posted_at": "2026-12-10T07:26:08+09:00",
-      "views": 4770,
+      "views": 5680,
       "url": "https://t.me/corevalue/48013",
       "text": "[한투증권 염동찬]\n연말 삼성전자 배당 관련 코멘트\n안녕하세요 한국투자증권 염동찬입니다. 전일 연말 숏커버와 배당락에 대한 자료를 작성했습니다.\n결론적으로 현 시점에서 연말까지 삼성전자가 SK하이닉스보다 유리하다는 내용입니다.\n먼저 배당 측면입니다.\n2023년에 배당금 지급 선진화가 도입되면서 기업들은 배당 기준일을 12월 말이 아니라 배당금이 결정된 이후로 연기할 수 있게 되었습니다.\n단, 해당 제도를 도입하기 위해서는 정관의 변경이 필요한데요.\n정관을 변경한 기업의 경우 배당기준일 이전 2주 전에만 공시를 하면됩니다.\n정관을 변"
     },
@@ -1356,43 +1743,25 @@
       "name": "가치투자클럽",
       "post_id": "48012",
       "posted_at": "2026-12-10T07:24:18+09:00",
-      "views": 4890,
+      "views": 6250,
       "url": "https://t.me/corevalue/48012",
       "text": "https://naver.me/GtYERFY3"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61903",
-      "posted_at": "2026-12-10T07:17:07+09:00",
-      "views": 1160,
-      "url": "https://t.me/kwusa/61903",
-      "text": "제목 : [실적공시] 어도비, 연간 매출 가이던스 실망…시간외 급락                                                                              *연합인포맥스*\n어도비(NAS: ADBE)는 FY26 4분기(’26년 9~11월) 영업실적을 다음과 같이 발표했다.   ▲ 매출 68.7억 달러(+11% 이하 YoY)를 기록했다. 이는 컨센서스를 0.4억 달러 상회한 것이다.   ▲ 비GAAP EPS 6.38달러(+16.0%)를 기록했다. 이는 컨센서스를 0.05달러 상회한 것이"
     },
     {
       "channel": "corevalue",
       "name": "가치투자클럽",
       "post_id": "48011",
       "posted_at": "2026-12-10T07:15:40+09:00",
-      "views": 5230,
+      "views": 6510,
       "url": "https://t.me/corevalue/48011",
       "text": "https://naver.me/xONpHEA9"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66496",
-      "posted_at": "2026-12-10T07:04:15+09:00",
-      "views": 3950,
-      "url": "https://t.me/gaoshoukorea/66496",
-      "text": "https://n.news.naver.com/article/023/0004014527?sid=101"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39300",
       "posted_at": "2026-12-10T06:51:18+09:00",
-      "views": 3710,
+      "views": 4490,
       "url": "https://t.me/Yeouido_Lab/39300",
       "text": "[삼성 문준호의 반.전] 브로드컴 실적/가이던스 요약\n■ FY 4Q26 실적\n- 전체 매출액 354.42억 달러\n: +97% y-y, +20% q-q\n: 컨센서스 349.09억 달러 상회\n- Semiconductor Solutions 매출액 265.34억 달러\n: +140% y-y, +27% q-q\n: 컨센서스 261.23억 달러 상회\n- AI 반도체 매출액 223억 달러\n: +243% y-y, +34% q-q\n: 컨센서스 217.22억 달러 상회\n- Infrastructure Software 매출액 89.08억 달러\n: +28% "
     },
@@ -1401,7 +1770,7 @@
       "name": "루팡",
       "post_id": "21515",
       "posted_at": "2026-12-10T06:44:34+09:00",
-      "views": 12100,
+      "views": 13400,
       "url": "https://t.me/bornlupin/21515",
       "text": "엔비디아( $NVDA), 미국 증권거래위원회(SEC)에 분기보고서(10-Q)를 공식 제출."
     },
@@ -1410,7 +1779,7 @@
       "name": "시황맨의 주식이야기",
       "post_id": "9316",
       "posted_at": "2026-12-10T06:38:36+09:00",
-      "views": 8850,
+      "views": 10400,
       "url": "https://t.me/shmstory/9316",
       "text": "모닝 브리핑. FOMC 결과, 시장 반응과 전망 총정리. 출렁거리게 만든 워시  발언. 엔비디아 보고서 논란 마무리. 예고된 호재 실제 오늘 등판. 우리 증시 영향과 향후 전망\n방송 요약\nFOMC 결과 시장 반응 총정리.\n점도표 매파적 변화. 실제 가능성은\n경제 전망. 이전과 달라진 점\n출렁거리게 만든 워시  발언.\n엔비디아 보고서 논란 마무리 수순.\n예고된 호재 실제 오늘 등판.\n불확실성 3개 이상 해소된 오늘 주목할 포인트\nFOMC 등 우리 증시 영향과 향후 전망\n외국인, 기관이 손실 감수하고 매수 중 종목들\nhttps://yo"
     },
@@ -1419,7 +1788,7 @@
       "name": "루팡",
       "post_id": "21514",
       "posted_at": "2026-12-10T06:28:43+09:00",
-      "views": 11900,
+      "views": 13200,
       "url": "https://t.me/bornlupin/21514",
       "text": "도널드 J. 트럼프\n연준(Fed)은 미국 역사상 가장 위대한 경제가 될 수 있는 우리 경제를 망치기 위해 할 수 있는 모든 일을 하고 있다.\n연준은 금리를 인상할 것이 아니라 인하해야 한다. 금리 인하로 절감되는 막대한 자금을 국가 부채 상환에 사용해야 한다. 그렇게 하면 이자 비용은 줄어들고 우리 경제는 폭발적으로 성장할 것이다. 그 절감액은 엄청난 규모다.\n그런데 연준은 오히려 “경제가 정말 강하군. 그러니 망쳐버리자”라고 말하고 있다.\n그들은 인플레이션에 대한 과도한 공포에 사로잡혀 있으며, 경제적 성공이 인플레이션을 유발하는"
     },
@@ -1428,7 +1797,7 @@
       "name": "루팡",
       "post_id": "21513",
       "posted_at": "2026-12-10T06:24:23+09:00",
-      "views": 10300,
+      "views": 11600,
       "url": "https://t.me/bornlupin/21513",
       "text": "브로드컴(\n$AVGO\n) 2026회계연도 4분기 실적 (시간외 +1.7%)\n매출: 354억 달러 (예상 348.8억 달러), YoY +97%\n조정 EPS: 3.91달러 (예상 3.81달러), YoY +100%\nAI 반도체 매출: 223억 달러, YoY +245%\n1분기 가이던스:\n매출: 약 387억 달러 (예상 372.1억 달러), YoY +100%\nAI 반도체 매출: 260억 달러\nNon-GAAP 영업이익: 예상 매출의 약 66%\n사업부문별 순매출:\n반도체 솔루션: 265억 달러, YoY +140%\n인프라 소프트웨어: 89억 달러"
     },
@@ -1437,7 +1806,7 @@
       "name": "시황맨의 주식이야기",
       "post_id": "9315",
       "posted_at": "2026-12-10T06:08:40+09:00",
-      "views": 8660,
+      "views": 9920,
       "url": "https://t.me/shmstory/9315",
       "text": "12월 10일 시황. 널 뛰기 FOMC. 마이크론 자사주 기대\n◎ 해외 증시\nFOMC 이 후 변동성 끝에 혼조 마감\n장중 낙폭 키웠으나 막판 급격하게 반등\n특히 마이크론 등 반도체 급등하며 지수 견인\n산업재, 소재, 부동산 등 6 업종 상승\n커뮤니-서비스, 임의소비재 등 5업종은 하락\n12월 FOMC는 만장일치로 금리 인상 결정\n인플레 여전히 높아 인상이 2% 돌리는데 도움\n경제 활동 강력한 속도로 확장. 실업률 거의 안 변해\n내수, 생산성 증가, 자본 투자가 뒷받침\n9월 대비 바뀐 일부 문구 변경\n뒷받침할 것 → 뒷받침하는데 도움"
     },
@@ -1446,52 +1815,25 @@
       "name": "YM리서치",
       "post_id": "6599",
       "posted_at": "2026-12-10T05:27:48+09:00",
-      "views": 6410,
+      "views": 7330,
       "url": "https://t.me/ym_research/6599",
       "text": "[속보] 워시 \"AI 활용한 악의적 행위자의 美금융시스템 교란 우려\"\nhttps://www.yna.co.kr/amp/view/AKR20261210010400072"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66495",
-      "posted_at": "2026-12-10T04:58:56+09:00",
-      "views": 4660,
-      "url": "https://t.me/gaoshoukorea/66495",
-      "text": "브로드컴 부탁해"
-    },
-    {
-      "channel": "gaoshoukorea",
-      "name": "재야의 고수들",
-      "post_id": "66494",
-      "posted_at": "2026-12-10T04:35:38+09:00",
-      "views": 4610,
-      "url": "https://t.me/gaoshoukorea/66494",
-      "text": "미 하원, 정부 셧다운 방지를 위한 임시 예산안 통과"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39299",
       "posted_at": "2026-12-09T23:38:55+09:00",
-      "views": 5140,
+      "views": 5850,
       "url": "https://t.me/Yeouido_Lab/39299",
       "text": "NVIDIA IS ON TRACK TO FILE ITS 10-Q BEFORE THE 5:30 P.M. DEADLINE, SEMAFOR REPORTSB\n..."
-    },
-    {
-      "channel": "growthresearch",
-      "name": "그로쓰리서치",
-      "post_id": "31910",
-      "posted_at": "2026-12-09T23:27:11+09:00",
-      "views": 3540,
-      "url": "https://t.me/growthresearch/31910",
-      "text": "💻\n[단독] 구글, 업무용 제미나이 에이전트 글로벌 출시… 오픈AI·앤트로픽 모델도 쓴다\n[Axios]\n📌\n주요 내용\n구글, 기업용 제미나이 에이전트 12월 9일(현지) 글로벌 출시\n구글 제미나이 외에 앤트로픽 클로드, 오픈AI 모델도 선택 가능\n오픈AI 모델은 다음 주부터 프리뷰 제공, 작업에 따라 에이전트가 모델 자동 선택\n📌\n무엇을 하는 에이전트인가\n10월 처음 공개, 여러 단계 업무를 클라우드에서 처리\n직원이 노트북을 닫은 뒤에도 작업 계속 진행\n구글 워크스페이스에 내장, MS 365·세일즈포스·슬랙 등 외부 업무 소프트웨어"
     },
     {
       "channel": "bornlupin",
       "name": "루팡",
       "post_id": "21512",
       "posted_at": "2026-12-09T23:14:23+09:00",
-      "views": 9630,
+      "views": 10100,
       "url": "https://t.me/bornlupin/21512",
       "text": "Canaccord, 엔비디아\n$NVDA\n, '매수(Buy)' 의견, 목표주가 180달러 커버리지 개시\n현재 주가에 반영된 할인 폭이 당사가 측정한 리스크보다 훨씬 큽니다.\n선행 주가수익비율(Forward P/E) 약 7배 수준에서, 경영진이 2028 회계연도(FY28) 매출 성장률을 약 75%로 제시한 점을 감안하면 위험 대비 보상(Risk/Reward) 비율이 긍정적인 쪽으로 기울어져 있다고 판단\n합니다. 매출총이익률(Gross Margin)은 4분기에 71~72%에서 바닥을 찍은 뒤\nFY28에는 72~73%로 회복될 전망입니다."
     },
@@ -1500,79 +1842,16 @@
       "name": "루팡",
       "post_id": "21511",
       "posted_at": "2026-12-09T23:09:30+09:00",
-      "views": 17700,
+      "views": 19300,
       "url": "https://t.me/bornlupin/21511",
       "text": "[단독] 구글 기업용 AI 에이전트, 오픈AI·앤트로픽 모델도 활용 가능\n- Axios\n구글의 기업용 제미나이(Gemini) AI 에이전트가 수요일 글로벌 출시됩니다.\n주목할 점은\n구글 자체 모델뿐만 아니라 경쟁사인 오픈AI(OpenAI)와 앤트로픽(Anthropic)의 AI 모델도 함께 활용할 수 있다는 것\n입니다.\n기반이 되는 AI 모델을 구글이 직접 공급하지 않더라도\n, 기업이 AI를 활용하는 중심 플랫폼 역할을 선점하겠다는 구글의 전략적 승부수입니다.\n클라우드 기반 백그라운드 작업:\n지난 10월 처음 공개된 제미나이 에이전트"
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21510",
-      "posted_at": "2026-12-09T23:06:03+09:00",
-      "views": 8150,
-      "url": "https://t.me/bornlupin/21510",
-      "text": "오펜하이머(Oppenheimer), 앤트로픽\n$ANT\n, 투자의견 Outperform, 목표주가 $150\n투자자 미팅과 연간 수천만 달러 중반 규모를 지출하는 고객사와의 전문가 인터뷰를 진행한 결과, 투자자들은 대체로 매출 전망치가 달성 가능한 수준이라고 평가.\n2027년 예상 매출: 1,390억 달러\n2028년 예상 매출: 2,750억 달러\n2028년 예상 영업이익률: 21.5%\n2027~2028년 누적 CAPEX: 103억 달러\n투자자들의 주요 의문은 2028년 영업이익률 21.5% 달성 가능성과 2027~2028년 누적 CAP"
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21509",
-      "posted_at": "2026-12-09T22:46:49+09:00",
-      "views": 13200,
-      "url": "https://t.me/bornlupin/21509",
-      "text": "TrendForce, 2027년 10대 기술 트렌드 전망\nAI가 주도하는 새로운 기술 산업의 변화\n1. GPU와 ASIC의 경쟁 가속화\nGPU와 맞춤형 AI 반도체(ASIC) 간 경쟁 심화\nAI 반도체의 액체냉각 채택률 60% 돌파 전망\n2. AI 메모리 아키텍처 재편\nAI 연산에 최적화된 메모리 구조로 전환\nHBM4 본격적인 대규모 도입\n3. AI 데이터센터 전력 인프라 고도화\nAI 서버 랙의 전력 공급 시스템 업그레이드\n배터리 에너지저장장치(BESS)를 활용한 데이터센터 연산 인프라 구축 가속화\n4. 실리콘 포토닉스 및 광통신 "
-    },
-    {
-      "channel": "growthresearch",
-      "name": "그로쓰리서치",
-      "post_id": "31909",
-      "posted_at": "2026-12-09T22:46:38+09:00",
-      "views": 3300,
-      "url": "https://t.me/growthresearch/31909",
-      "text": "💻\n\"양자컴퓨터로 암호화폐 개인키 21초 만에\"… 구글 연구진, 블록 생성 시간 안에 공격 가능성 제시\nhttps://arxiv.org/abs/2612.13694\n📌\n주요 내용\n구글 양자AI 연구진 등 5명, 12월 8일 arXiv에 논문 공개\n주요 암호화폐가 쓰는 타원곡선(secp256k1) 개인키 복구 시간을 약 21초로 단축하는 방법 제시\n양자 네트워크로 연결한 13대 이하, 또는 일반 네트워크로 연결한 37대 이하의 양자컴퓨터면 충분하다는 추정\n📌\n핵심 아이디어: 미리 준비해 두고 나눠서 계산\n쇼어 알고리즘을 공개키를 알기 "
-    },
-    {
-      "channel": "growthresearch",
-      "name": "그로쓰리서치",
-      "post_id": "31908",
-      "posted_at": "2026-12-09T22:26:31+09:00",
-      "views": 2910,
-      "url": "https://t.me/growthresearch/31908",
-      "text": "🧬\n로슈, MS 미엘린 재생 신약 개발사 프로젠토스 인수… 최대 14.5억 달러\nhttps://www.fiercebiotech.com/biotech/roche-adds-ms-ledger-145b-early-stage-progentos-buy\n💊\n주요 내용\n로슈, 미국 바이오텍 프로젠토스(Progentos Therapeutics) 인수, 총 규모 최대 14.5억 달러\n선급금은 비공개, 나머지는 개발·허가·상업화 마일스톤\n로슈가 PRO-1562 1상을 넘겨받아 개발, 프로젠토스 팀은 기술 이전 지원\n💊\nPRO-1562: 손상된 미엘린 "
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21508",
-      "posted_at": "2026-12-09T22:12:30+09:00",
-      "views": 8820,
-      "url": "https://t.me/bornlupin/21508",
-      "text": "UBS \"자사주 매입 급증, 2027년 중반까지 AI 인프라 주식 지지할 것\"\nUBS는 2028년 AI 투자 지출에 대한 우려로 기업들의 이익 전망치 하향 조정이 예상되지만,\n자사주 매입 급증이 2027년 중반까지 AI 인프라 및 전반적인 AI 관련주의 주가를 지지할 것\n이라고 분석했다.\n1. 2027년 자사주 매입 대폭 확대\n하이퍼스케일러를 제외한 기업들의 영업현금흐름 및 잉여현금흐름(FCF)은 전년 대비 4,000억~5,000억 달러 증가.\n시장 컨센서스 기준 2027년 순자사주 매입 규모는 2,000억~4,000억 달러 증가할"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61902",
-      "posted_at": "2026-12-09T21:22:23+09:00",
-      "views": 1590,
-      "url": "https://t.me/kwusa/61902",
-      "text": "2026년 12월 09일(수)\n#뉴욕증시\n#장전시황\nhttps://blog.naver.com/101ancha/224510343621\n#FOMC\n#기준금리\n#엔비디아\n#분기보고서\n#애플\n#서비스장애"
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48010",
-      "posted_at": "2026-12-09T20:15:13+09:00",
-      "views": 6840,
-      "url": "https://t.me/corevalue/48010",
-      "text": "12월 9일 애프터마켓 상승/하락율 상위\nhttps://cafe.naver.com/orbisasset/10410"
     },
     {
       "channel": "yeouido_lab",
       "name": "Yeouido Lab",
       "post_id": "39297",
       "posted_at": "2026-12-09T19:44:06+09:00",
-      "views": 5280,
+      "views": 5750,
       "url": "https://t.me/Yeouido_Lab/39297",
       "text": "<묻따 디앤디>\n오늘 공시는 디앤디가 멧세라를 상대로 우리 기술 내놔를 시전한것. 시장에 유동성이 풍부해서 돈이 많으면 별거 아니네 하면서 줍줍하려는 형님들이 많았을텐데 지금은 시장이 망해버려서 그런가 다들 에겐이 되어버려서 소심해짐. 지난번에 화이자 우선순위에서 빠졌을때 주가가 5~6만원이었는데 지금 3만원대. 어떻게 보면 같은 사안으로 2번 쳐맞는중.\n희망회로를 굴리자면 어차피 칼을 뽑아야 되는거 DD01 LO 기대감 부각되면서 상승중에 발표하면 주주들이 통수 맞았다는 생각이 들텐데 차라리 지금 발표하는게 낫다고 판단해서 진행했"
     },
@@ -1581,252 +1860,27 @@
       "name": "Yeouido Lab",
       "post_id": "39298",
       "posted_at": "2026-12-09T19:44:06+09:00",
-      "views": 5720,
+      "views": 6160,
       "url": "https://t.me/Yeouido_Lab/39298",
       "text": "한미도 머크 반환우려로 2방 맞고 심지어 기대도 없던 에페로도 2방 맞음 ㅋㅋ"
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48009",
-      "posted_at": "2026-12-09T19:08:23+09:00",
-      "views": 7370,
-      "url": "https://t.me/corevalue/48009",
-      "text": "https://naver.me/x1uWYl0O\n디딤"
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48008",
-      "posted_at": "2026-12-09T19:02:20+09:00",
-      "views": 7570,
-      "url": "https://t.me/corevalue/48008",
-      "text": "엔켐, 재무 부담 장기화에… 결국 회생절차 개시 신청  https://naver.me/GXF1IuOq  오정강 대표의 개인회사 아틀라스팔천은 중앙첨단소재 주식을 100억원에 인수해 이를 엔켐과 광무에 총 507억원을 받고 팜. 아틀라스팔천은 주주 및 임원에게 119억원을 빌려줬고 이를 전액 대손충당금으로 처리  씨아이테크→협진→광무→중앙첨단소재→상지건설"
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48007",
-      "posted_at": "2026-12-09T18:43:34+09:00",
-      "views": 12800,
-      "url": "https://t.me/corevalue/48007",
-      "text": "엔켐, 재무 부담 장기화에… 결국 회생절차 개시 신청\nhttps://naver.me/GXF1IuOq\n오정강 대표의 개인회사 아틀라스팔천은 중앙첨단소재 주식을 100억원에 인수해 이를 엔켐과 광무에 총 507억원을 받고 팜. 아틀라스팔천은 주주 및 임원에게 119억원을 빌려줬고 이를 전액 대손충당금으로 처리\n씨아이테크→협진→광무→중앙첨단소재→상지건설"
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21507",
-      "posted_at": "2026-12-09T17:04:06+09:00",
-      "views": 7630,
-      "url": "https://t.me/bornlupin/21507",
-      "text": "세일포인트($SAIL) FY2027 3분기 어닝콜 (12/8)   1. 주요 실적 • 전체 ARR: 13억 달러(YoY +25%) • SaaS ARR: 9.16억 달러(+37%, 성장 가속) • 순신규 ARR: 6,900만 달러(+19%, 환율 영향 제외 +27%) • 순신규 SaaS ARR 성장률: +49%(환율 영향 제외 +54%) • 매출: 3.29억 달러(+17%) • SaaS 매출 성장률: +34% 이상 • 조정 영업이익률: 18.9% • 잉여현금흐름(FCF):…"
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21506",
-      "posted_at": "2026-12-09T17:03:37+09:00",
-      "views": 7780,
-      "url": "https://t.me/bornlupin/21506",
-      "text": "세일포인트(\n$SAIL\n) FY2027 3분기 어닝콜 (12/8)\n1. 주요 실적\n• 전체 ARR: 13억 달러(YoY +25%)\n• SaaS ARR: 9.16억 달러(+37%, 성장 가속)\n• 순신규 ARR: 6,900만 달러(+19%, 환율 영향 제외 +27%)\n• 순신규 SaaS ARR 성장률: +49%(환율 영향 제외 +54%)\n• 매출: 3.29억 달러(+17%)\n• SaaS 매출 성장률: +34% 이상\n• 조정 영업이익률: 18.9%\n• 잉여현금흐름(FCF): 4,700만 달러\n• RPO: 20억 달러 이상(+29%)\n•"
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39296",
-      "posted_at": "2026-12-09T16:43:11+09:00",
-      "views": 6040,
-      "url": "https://t.me/Yeouido_Lab/39296",
-      "text": "https://n.news.naver.com/article/277/0005854185?cds=news_edit\n거래시간 좀 줄여줘요"
     },
     {
       "channel": "shmstory",
       "name": "시황맨의 주식이야기",
       "post_id": "9314",
       "posted_at": "2026-12-09T16:12:09+09:00",
-      "views": 9090,
+      "views": 9500,
       "url": "https://t.me/shmstory/9314",
       "text": "주식 시황. 증시 흔든 악재 두 개. FOMC부터 엔비디아까지 빅이벤트 몰린 내일 전망. 이틀간 수급 대충돌 전망. 현재 순환매, 주도주 흐름 정리. 주가 누르기 방지법 더 갈까\n방송 요약\n증시 흔든 악재 두 개.\nFOMC 앞두고 변수들과 시장 예상\n엔비디아 재무 문제. 불확실성 해소?\n빅이벤트 몰린 날 전망은\n이틀간 수급 대충돌 전망. 오늘 움직임은\n현재 순환매, 주도주 흐름 정리.\n코스피, 코스닥 지수 상황 분석\n주가 누르기 방지법 더 갈까\n외국인도 신기해 하는 코스피 상태\nhttps://youtu.be/HwICsV7oXUI"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61901",
-      "posted_at": "2026-12-09T16:10:59+09:00",
-      "views": 4230,
-      "url": "https://t.me/kwusa/61901",
-      "text": "[키움 미국주식 박기현]\n셰니어 에너지 (\nLNG.US\n): 2027년 실적 확보 성공, 다음 주가 동력은 자사주 한도 증액\n▶\n북미 1위 LNG 수출사, 안정적 수수료 모델 보유\n-생산능력 기준 미국 최대 LNG 생산업체로, Sabine Pass(SPL)와 Corpus Christi(CCL)에서 56~58MTPA 규모 설비 운영\n-생산 물량 대부분은 원가 전가와 고정 액화 수수료가 결합된 10년 이상 장기계약(SPA)으로 공급\n-잔여 물량은 자체 마케팅 조직 CMI가 글로벌 단기·스팟 시장에 판매해 추가 스프레드 마진 창출\n▶\n3"
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39295",
-      "posted_at": "2026-12-09T16:07:53+09:00",
-      "views": 4990,
-      "url": "https://t.me/Yeouido_Lab/39295",
-      "text": "🧬\n디앤디파마텍, 화이자(멧세라)에 경구용 비만치료제 기술이전계약 전체 해지 요청\n💊\n핵심 요약\n2023~2024년 멧세라와 맺은\n경구용 비만치료제 기술이전계약 전체\n에 대해 해지 요청 공시\n아직\n요청 단계\n이며, 해지 여부와 세부 조건은 화이자와의 협의에 따라 바뀔 수 있음\n주사용 삼중작용제\nDD15(GGGi)\n계약은 해지 대상이 아님. 화이자도 조건 변경 없이 개발을 이어가겠다는 입장\n💊\n해지 요청 배경\n화이자가 멧세라 인수 후 전체 포트폴리오를 다시 검토하면서 기술이전 품목 일부의 개발 우선순위를 조정하고\n계약 수정을 제안\n함"
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48006",
-      "posted_at": "2026-12-09T16:01:58+09:00",
-      "views": 7350,
-      "url": "https://t.me/corevalue/48006",
-      "text": "[자동차부품(NEUTRAL) - 로봇에서 저성장 탈출의 기회를 찾다]\n- 현대차/기아의 실적 둔화로 모빌리티 부품사도 실적 기대 난망. 중국 전기차와의 가격 경쟁과 자율주행 기술 지연으로, 현대차/기아의 실적 둔화는 구조적.\n- 한편, 삼성전자의 로봇 사업 진출과, 미중의 로봇을 안보와 연결시키는 정책이 로봇 Value Chain으로 피봇하는 모빌리티 부품사에게 새로운 기회를 제공.\n- 대부분 Valuation 저평가 상태로, 정부 정책과 신사업에 필요한 자금 조달(국민성장펀드 등)을 위해 적극적인 IR 활동 예상. Top-pick"
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39294",
-      "posted_at": "2026-12-09T15:50:36+09:00",
-      "views": 4740,
-      "url": "https://t.me/Yeouido_Lab/39294",
-      "text": "속보: 제이미 다이먼 JP모건 CEO와 데이비드 솔로몬 골드만삭스 CEO가 수요일 열리는 백악관 AI·핵심 인프라 보안 라운드테이블에 참석한다.\n두 사람 외에도 IBM, 페덱스, 프롤로지스, 서던컴퍼니, 캘리포니아워터서비스그룹, 이스트먼케미칼 CEO가 참석해 기업 CEO만 8명이다.\n미국 독립지역은행협회(ICBA)의 레베카 로메로 레이니 회장 등 업계 단체 대표들도 함께한다.\n회의는 트럼프 대통령의 슈퍼인텔리전스 태스크포스가 주관한다. 제이 클레이턴 국가정보국(DNI) 국장과 스콧 쿠퍼 인사관리처(OPM) 처장이 공동의장을 맡고, "
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48005",
-      "posted_at": "2026-12-09T15:48:16+09:00",
-      "views": 8770,
-      "url": "https://t.me/corevalue/48005",
-      "text": ""
-    },
-    {
-      "channel": "corevalue",
-      "name": "가치투자클럽",
-      "post_id": "48004",
-      "posted_at": "2026-12-09T15:29:39+09:00",
-      "views": 6090,
-      "url": "https://t.me/corevalue/48004",
-      "text": "[한투증권 로보틱스 | 최건] 로보틱스 업종 Comment: 부품사 쟁탈전과 미-중 휴머노이드 경쟁 심화\n결론 >> 로보틱스 업종 비중확대 의견 유지, 국내 공급망 구축 및 미-중 경쟁 심화에 따른 수혜 전망\n: 12/9 로보틱스 업종은 시장 대비 Outperform. 네오오토(+19%), 씨메스로보틱스(+13%), 삼현(+12%), 현대모비스(+11%) 등\n: 상승의 이유는 크게 3가지 1) FY27 미국 국방수권법안(NDAA) 전문 공개, 2) 국내 휴머노이드 부품 공급망 확보 경쟁 가속화 3) 보스턴다이내믹스 미 하원 외교위 "
     },
     {
       "channel": "shmstory",
       "name": "시황맨의 주식이야기",
       "post_id": "9313",
       "posted_at": "2026-12-09T15:10:22+09:00",
-      "views": 13600,
+      "views": 14000,
       "url": "https://t.me/shmstory/9313",
       "text": "마감 시황. 슈퍼 목요일 전 걱정 반영한 증시\n해외발 일정 경계감에 하락\nFOMC 전 금리 정책 확인 심리\n인상 유력하나 최근 고용 지표 변수\n부진한 고용에 초매파적 대응 어렵다는 분석\n또 최근 인플레 지표 완화 가능성 제기\n클리블랜드 나우캐스팅 11월 CPI 하락 가능성\n반면 강력한 메세지 나올 경우 AI주 타격 우려\n실제 보여지는 물가 지표는 여전히 높은 편\n최근 연준 인사들 강한 메세지에 경계 심리\n일단 결론 보자는 신중함 작용\n미 증시 반도체주 주가 부진한 점도 부담\n스티펠. 마이크론 1,500→1,000 하향\n매수 의견 유"
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39293",
-      "posted_at": "2026-12-09T14:58:25+09:00",
-      "views": 8350,
-      "url": "https://t.me/Yeouido_Lab/39293",
-      "text": "시총보다 큰 매수 주문 또…'허수 호가' 의심에 당국 주시\nhttps://n.news.naver.com/mnews/article/008/0005452940\n시가총액이 1000억원대인 코스닥 상장사 코난테크놀로지의 호가창에 지난 8일 4000억원이 넘는 매수 주문이 쌓였다. 지난달 30일 인탑스와 지난 4일 신성델타테크에 이어 열흘도 안 돼 세 번째로 나타난 '시총보다 큰 매수 잔량'이다. 실제 사지 않을 허수성 주문이라면 시세조종에 해당할 수 있어 한국거래소와 금융당국이 동향을 주시하고 있다.\n9일 금융투자업계에 따르면 코스닥 상장"
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39292",
-      "posted_at": "2026-12-09T14:43:08+09:00",
-      "views": 5540,
-      "url": "https://t.me/Yeouido_Lab/39292",
-      "text": "메타바이오메드는 지난 3일 지투지바이오가 공고한 자사 보통주 공개매수 건에 대해 이사회가 ‘지투지바이오의 공개매수를 반대한다’는 공식 의견표명서를 공시했다고 밝혔습니다.\n메타바이오메드 이사회는 “이번 공개매수가 자사의 본질가치를 현저히 저평가하고 있을 뿐만 아니라 공개매수 이후의 경영계획조차 확정되지 않아, 주주가 감수해야 할 위험이 그 대가에 비해 과도하다고 판단했다”고 밝혔습니다. 이사회는 총 6가지 반대 사유 중 특히 △소재 사업 확장성 저해 △핵심 고객 이탈 △재무 부담 전가 등 3가지 핵심 리스크를 집중적으로 지적했습니다."
-    },
-    {
-      "channel": "yeouido_lab",
-      "name": "Yeouido Lab",
-      "post_id": "39291",
-      "posted_at": "2026-12-09T14:12:29+09:00",
-      "views": 7120,
-      "url": "https://t.me/Yeouido_Lab/39291",
-      "text": "물론 저 돈을 벌겠다는 사람은 거의없겠지만 ㅋㅋㅋ"
-    },
-    {
-      "channel": "bornlupin",
-      "name": "루팡",
-      "post_id": "21505",
-      "posted_at": "2026-12-09T11:51:44+09:00",
-      "views": 13400,
-      "url": "https://t.me/bornlupin/21505",
-      "text": "도널드 트럼프\n연방준비제도(Fed) 이사회 위원들에게\n이러한 수치들은 미국이 감당할 수 있는 수준이 아닙니다.\n미국보다 훨씬 낮은 금리를 적용받는 국가들이 성공할 수 있도록 허용하고 뒷받침하는 나라가 바로 미국입니다. 이는 터무니없고 매우 불공평합니다!\n제가 펜 한 번만 휘두르면 그들은 모두 사업을 접게 될 것이고, 그들의 흑자도 사라질 것입니다.\n미국은 세계 어느 나라보다도 가장 낮은 금리를 적용받아야 합니다.\n과거에는 실제로 그랬습니다.\n우리가 좋은 경제지표를 발표하고 부를 창출할 때마다 금리 인상으로 인해 그 부가 즉각 사라집"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61899",
-      "posted_at": "2026-12-09T07:46:51+09:00",
-      "views": 1790,
-      "url": "https://t.me/kwusa/61899",
-      "text": "[키움 글로벌 ETF 김진영]\n🌏\n글로벌 ETF Daily (12/9)\n(12/8 종가기준)\n(Daily Return)\n📈\n주요 ETF 수익률 (전일대비)\n*시장 대표 ETF\nQQQ 0.86%\nSPY 0.45%\nDIA 0.61%\nIWM -0.35%\n*미국 상승 업종\nXLC (통신서비스) 1.69%\nXLK (기술) 1.48%\nXLE (에너지) 0.27%\nXLF (금융) 0.21%\n*미국 하락 업종\nXLB (원자재) -1.14%\nXLU (유틸리티) -1.00%\nXLP (필수 소비재) -0.51%\nXLRE (부동산) -0.27%\n🔥\n주목"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61898",
-      "posted_at": "2026-12-09T07:46:28+09:00",
-      "views": 1240,
-      "url": "https://t.me/kwusa/61898",
-      "text": "[키움 미국전략/주식 김승혁]\n🌏\nUS Daily (12/9)\n(12/8 종가기준)\n-주요 지수 수익률\nS&P500 7,257.08 / 0.48%\nNASDAQ 종합 24,026.11 / 0.84%\n다우산업 50,738.80 / 0.63%\n러셀2000 2,716.50 / -0.32%\n필라델피아 반도체 8,933.82 / -0.65%\n-섹터별 수익률\nHigh 3: 소프트웨어 (3.94%), 하드웨어 (1.45%), 통신 (1.24%)\nLow 3: 운송 (-1.52%), 소재 (-1.14%), 내구소비재/의류 (-1.12%)\n-세부 업종"
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61897",
-      "posted_at": "2026-12-09T07:41:28+09:00",
-      "views": 1390,
-      "url": "https://t.me/kwusa/61897",
-      "text": "★ 쿠팡 (\nCPNG.US\n): 구체화되고 있는 실적 정상화\n[키움 음식료/유통 박상준]\n1) 가격 전가력을 보여주는 배달비 인상\n- 쿠팡이츠의 배달비를 약 3년 만에 인상. 와우회원 대상 한집배달 이용료를 기존 건당 1,000원에서 지역별 890~1,490원으로 차등 적용\n- 이용자 비중이 높은 서울/수도권 중심으로 높은 요금이 적용될 가능성이 높기 때문에, 배달비 인상에 따른 매출 증가 효과 기대\n- 배달비 인상을 통해 물류비 등 전반적인 비용 상승 부담을 가격 인상으로 전가할 수 있는 능력과 수익성 하락 압력에 대한 방어력 입"
-    },
-    {
-      "channel": "shmstory",
-      "name": "시황맨의 주식이야기",
-      "post_id": "9312",
-      "posted_at": "2026-12-09T06:06:35+09:00",
-      "views": 9570,
-      "url": "https://t.me/shmstory/9312",
-      "text": "12월 9일 시황. 소프트웨어 매수, 하드웨어 매도\n◎ 해외 증시\n소프트웨어주 강세 효과에 3대 지수 상승\nFOMC 앞두고 신중한 가운데 업종 장세 전개\n테크, 커뮤니-서비스 등 5업종 상승\n소재, 유틸리티, 부동산 등 6 업종은 하락\n아마존, 메타, MS 등이 오르며 지수 견인\n일부 반도체, 테슬라 등은 매물 출회\n보안 문제에 SW 관심 높아지며 매수세 유입\nMS, 아마존, 메타 등 테크네 SW 성향 종목 강세\n아마존. 4족 보행 배송 로봇 시범 운영\n보안 관련 종목들도 매물 소화 후 상승 시도\n댄 아이브스, 암호화 우려에 보안 "
-    },
-    {
-      "channel": "kwusa",
-      "name": "키움증권 미국주식 톡톡",
-      "post_id": "61896",
-      "posted_at": "2026-12-08T21:19:01+09:00",
-      "views": 1830,
-      "url": "https://t.me/kwusa/61896",
-      "text": "2026년 12월 08일(화)\n#뉴욕증시\n#장전시황\nhttps://blog.naver.com/101ancha/224509014565\n#FOMC\n#1일차\n#엔비디아\n#반도체\n#AI인프라\n#반등세"
-    },
-    {
-      "channel": "ym_research",
-      "name": "YM리서치",
-      "post_id": "6598",
-      "posted_at": "2026-12-08T17:00:36+09:00",
-      "views": 8740,
-      "url": "https://t.me/ym_research/6598",
-      "text": "금융사 해킹 과징금 '50억→매출 3%' 전금법, 또 처리 불발\nhttps://www.mt.co.kr/politics/2026/12/08/2026120816292595500\n전금법 개정안은 유동수 정무위원장과 김용만 더불어민주당 의원이 각각 발의했다. 두 법안 모두 과징금 상한을 50억원에서 매출의 3%로 상향하는 내용이다.\n→ 예탁원도 털리고, 증권사/은행 다 털린 마당에 일단 '방어는 가능한지, 어떻게 해야 하는지'에 초점을 맞추고 나서, 벌을 얼마나 줄 지 논의해도 되지 않을까.\ni) 재밌는게 해킹은 가해자(턴 놈)는 욕을 안"
-    },
-    {
-      "channel": "ym_research",
-      "name": "YM리서치",
-      "post_id": "6597",
-      "posted_at": "2026-12-08T16:46:16+09:00",
-      "views": 4830,
-      "url": "https://t.me/ym_research/6597",
-      "text": "💥\n삼성증권 이용자들 필독 및 주의\n💥"
-    },
-    {
-      "channel": "shmstory",
-      "name": "시황맨의 주식이야기",
-      "post_id": "9311",
-      "posted_at": "2026-12-08T16:17:21+09:00",
-      "views": 9440,
-      "url": "https://t.me/shmstory/9311",
-      "text": "주식 시황. 증시 끌어 올린 결정적 호재. 번스타인 반도체 때리기 실체는. AI, 코인 문제 실시간 상황 정리. 일단 먼저 뜨기 시작한 업종. 당장 오늘 밤 확인할 변수와 특징주\n방송 요약\n밀리던 증시 끌어 올린 결정적 호재.\n번스타인 반도체 때리기 실체는.\nAI, 코인 문제 실시간 상황 정리.\n일단 먼저 뜨기 시작한 업종.\n외국인 어제는 반격 힌트. 오늘은\n주요 특징주와 수급 분석\n코스피, 코스닥 추세 정리\n당장 오늘 밤 확인할 변수\nhttps://youtu.be/0vdUMi3DN6E"
-    },
-    {
-      "channel": "shmstory",
-      "name": "시황맨의 주식이야기",
-      "post_id": "9310",
-      "posted_at": "2026-12-08T15:03:25+09:00",
-      "views": 13000,
-      "url": "https://t.me/shmstory/9310",
-      "text": "마감 시황. AI 공포 완화. 누르기 방지법 효과에 상승\n장 초반 약세 딛고 3거래일만에 상승\n정책 관련주, 테크 동반 상승하는 모습\n초반은 미 증시 약세 영향에 하락 출발\n엔비디아 등 기술주 목표가 하향 보고서\n블룸버그 인텔리전스. AI 자본 지출 전망 하향\n번스타인. 반도체 가격 1년 내 정점 전망\n현물가 하락 + 중국 업체 주문 축소\n삼성전자 44만원 → 23만원\nSK하이닉스 270만원 → 160만원\n마이크론 1,300달러 → 760달러\n반면 반복된 재료라는 점에 저가 매수 가동\n전일 삼성전자가 반도체 가격 올린 점도\n4분기 "
     }
   ]
 }
