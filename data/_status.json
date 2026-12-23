@@ -1,22 +1,22 @@
 {
-  "run_at": "2026-12-23T17:40:36.964134+09:00",
+  "run_at": "2026-12-24T01:29:22.080923+09:00",
   "sources": {
     "dart": {
       "ok": true,
-      "fetched": 352,
-      "new": 352,
-      "last_success": "2026-12-23T17:40:36.964134+09:00",
+      "fetched": 358,
+      "new": 34,
+      "last_success": "2026-12-24T01:29:22.080923+09:00",
       "error": null
     },
     "edgar": {
       "ok": true,
-      "fetched": 233,
-      "new": 0,
-      "last_success": "2026-12-23T17:40:36.964134+09:00",
+      "fetched": 237,
+      "new": 122,
+      "last_success": "2026-12-24T01:29:22.080923+09:00",
       "error": null
     }
   },
-  "file": "feed_20261223_1740.jsonl",
-  "last_success": "2026-12-23T17:40:36.964134+09:00",
-  "new_total": 352
+  "file": "feed_20261224_0129.jsonl",
+  "last_success": "2026-12-24T01:29:22.080923+09:00",
+  "new_total": 156
 }
